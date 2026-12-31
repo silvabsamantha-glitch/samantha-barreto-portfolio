@@ -12,10 +12,7 @@
 <script src="assets/movimento.js"></script>
 <style>
   /* Página interna de validação da etapa 2. Sai antes do merge na main. */
-  .topo { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 20px var(--pad-h); }
-  .topo-nome { font-family: var(--fonte-titulo); font-size: 24px; }
-  .controles { display: flex; align-items: center; gap: 4px; }
-  section { padding: 56px 0; border-top: 1px solid var(--borda); }
+  main > section { padding: 56px 0; min-height: 70vh; border-top: 1px solid var(--borda); }
   .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 16px; margin-top: 28px; }
   .amostra { display: flex; flex-direction: column; gap: 4px; padding: 16px; border: 1px solid var(--borda); border-radius: 18px; }
   .cor { height: 56px; border-radius: 12px; border: 1px solid var(--borda); }
@@ -36,18 +33,30 @@
 <body>
 <a class="skip-link" href="#conteudo" data-pt="Pular para o conteúdo principal" data-en="Skip to main content">Pular para o conteúdo principal</a>
 
-<header class="topo">
-  <span class="topo-nome">Samantha Barreto</span>
-  <div class="controles">
-    <button type="button" class="v1-icone-btn" data-calmo-toggle aria-pressed="false" aria-label="Menos movimento: desligado">
-      <svg class="v1-icone so-movimento" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12.5c4-4 8-4 12 0s8 4 12 0M4 20c4-4 8-4 12 0s8 4 12 0"/></svg>
-      <svg class="v1-icone so-calmo" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12.5c7-1 15-1 22 0M5 20c7 1 15 1 22 0"/></svg>
+<header class="v1-topo">
+  <div class="v1-topo-in">
+    <a class="v1-topo-nome" href="index.html" aria-label="Samantha Barreto, página inicial" data-label-pt="Samantha Barreto, página inicial" data-label-en="Samantha Barreto, home page"><span class="longo">Samantha Barreto</span><span class="curto">Samantha</span></a>
+    <nav class="v1-topo-nav" aria-label="Navegação principal" data-label-pt="Navegação principal" data-label-en="Main navigation">
+      <ul>
+        <li><a href="sobre.html" data-pt="Sobre" data-en="About">Sobre</a></li>
+        <li><a href="#t-cores" data-pt="Cases" data-en="Case studies">Cases</a></li>
+        <li><a href="#t-letras" data-pt="Freelas" data-en="Freelance">Freelas</a></li>
+        <li data-so-largo><a href="#t-papel" data-pt="Processo" data-en="Process">Processo</a></li>
+        <li><a href="notas/index.html" data-href-cel="https://samanthabarreto1.substack.com" data-pt="Notas" data-en="Notes">Notas</a></li>
+        <li><a href="#t-icones" data-pt="Contato" data-en="Contact">Contato</a></li>
+      </ul>
+    </nav>
+    <button type="button" class="v1-icone-btn v1-menu-btn" aria-expanded="false" aria-controls="v1-menu" aria-label="Abrir menu" data-label-pt="Abrir menu" data-label-en="Open menu" hidden>
+      <svg class="v1-icone so-fechado" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10c7-2 15-2 22 0M5 17c7 1 15 1 22 0M5 24c7-2 15-2 22 0"/></svg>
+      <svg class="v1-icone so-aberto" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 7c6 5 12 12 18 18M25 7C19 12 13 19 7 25"/></svg>
     </button>
-    <button type="button" class="v1-icone-btn" data-theme-toggle aria-pressed="false" aria-label="Mudar para o modo noite">
-      <svg class="v1-icone so-dia" viewBox="0 0 32 32" aria-hidden="true"><path d="M19 4a12 12 0 1 0 9 17 10 10 0 1 1-9-17z"/></svg>
-      <svg class="v1-icone so-noite" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 10.5a5.5 5.5 0 1 0 0.1 0zM16 3.5v3M16 25.5v3M3.5 16h3M25.5 16h3M7.2 7.2l2.1 2.1M22.7 22.7l2.1 2.1M24.8 7.2l-2.1 2.1M9.3 22.7l-2.1 2.1"/></svg>
-    </button>
-    <div class="v1-idioma" role="group" aria-label="Idioma do site / Site language">
+    <div class="v1-controles">
+      <button type="button" class="v1-icone-btn v1-calmo-topo" data-calmo-toggle aria-pressed="false" aria-label="Menos movimento: desligado"><svg class="v1-icone so-movimento" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12.5c4-4 8-4 12 0s8 4 12 0M4 20c4-4 8-4 12 0s8 4 12 0"/></svg><svg class="v1-icone so-calmo" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12.5c7-1 15-1 22 0M5 20c7 1 15 1 22 0"/></svg></button>
+      <button type="button" class="v1-icone-btn" data-theme-toggle aria-pressed="false" aria-label="Mudar para o modo noite">
+        <svg class="v1-icone so-dia" viewBox="0 0 32 32" aria-hidden="true"><path d="M19 4a12 12 0 1 0 9 17 10 10 0 1 1-9-17z"/></svg>
+        <svg class="v1-icone so-noite" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 10.5a5.5 5.5 0 1 0 0.1 0zM16 3.5v3M16 25.5v3M3.5 16h3M25.5 16h3M7.2 7.2l2.1 2.1M22.7 22.7l2.1 2.1M24.8 7.2l-2.1 2.1M9.3 22.7l-2.1 2.1"/></svg>
+      </button>
+      <div class="v1-idioma" role="group" aria-label="Idioma do site" data-label-pt="Idioma do site" data-label-en="Site language">
       <button type="button" class="lang-btn active" data-lang="pt" lang="pt-BR" aria-pressed="true" aria-label="PT, português do Brasil">
         <svg viewBox="0 0 24 24" aria-hidden="true"><defs><clipPath id="br"><circle cx="12" cy="12" r="11"/></clipPath></defs><g clip-path="url(#br)"><rect width="24" height="24" fill="#009C3B"/><path d="M12 3.5L21.5 12 12 20.5 2.5 12z" fill="#FFDF00"/><circle cx="12" cy="12" r="4.6" fill="#002776"/><path d="M7.6 11.2c3-0.9 6-0.6 8.8 0.9" stroke="#FFFFFF" stroke-width="1" fill="none"/></g><circle cx="12" cy="12" r="11" fill="none" stroke="rgba(0,0,0,0.25)" stroke-width="0.8"/></svg><span>PT</span>
       </button>
@@ -55,18 +64,28 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><defs><clipPath id="us"><circle cx="12" cy="12" r="11"/></clipPath></defs><g clip-path="url(#us)"><rect width="24" height="24" fill="#FFFFFF"/><rect y="0" width="24" height="1.85" fill="#B22234"/><rect y="3.7" width="24" height="1.85" fill="#B22234"/><rect y="7.4" width="24" height="1.85" fill="#B22234"/><rect y="11.1" width="24" height="1.85" fill="#B22234"/><rect y="14.8" width="24" height="1.85" fill="#B22234"/><rect y="18.5" width="24" height="1.85" fill="#B22234"/><rect y="22.2" width="24" height="1.85" fill="#B22234"/><rect width="12" height="12.95" fill="#3C3B6E"/><circle cx="3.5" cy="3.5" r="0.75" fill="#FFF"/><circle cx="6.5" cy="3.5" r="0.75" fill="#FFF"/><circle cx="9.5" cy="3.5" r="0.75" fill="#FFF"/><circle cx="5" cy="6.5" r="0.75" fill="#FFF"/><circle cx="8" cy="6.5" r="0.75" fill="#FFF"/><circle cx="3.5" cy="9.5" r="0.75" fill="#FFF"/><circle cx="6.5" cy="9.5" r="0.75" fill="#FFF"/><circle cx="9.5" cy="9.5" r="0.75" fill="#FFF"/></g><circle cx="12" cy="12" r="11" fill="none" stroke="rgba(0,0,0,0.25)" stroke-width="0.8"/></svg><span>EN</span>
       </button>
     </div>
+    </div>
+  </div>
+  <div id="v1-menu" class="v1-menu" hidden>
+    <div class="v1-listras" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="v1-menu-in">
+      <nav class="v1-menu-links" aria-label="Mais seções"><ul></ul></nav>
+      <div class="v1-menu-pref" hidden>
+        <p data-pt="Preferência de leitura" data-en="Reading preference">Preferência de leitura</p>
+        <ul><li><span aria-hidden="true" data-pt="Menos movimento" data-en="Reduce motion">Menos movimento</span><button type="button" class="v1-icone-btn" data-calmo-toggle aria-pressed="false" aria-label="Menos movimento: desligado"><svg class="v1-icone so-movimento" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12.5c4-4 8-4 12 0s8 4 12 0M4 20c4-4 8-4 12 0s8 4 12 0"/></svg><svg class="v1-icone so-calmo" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12.5c7-1 15-1 22 0M5 20c7 1 15 1 22 0"/></svg></button></li></ul>
+      </div>
+    </div>
   </div>
 </header>
-<div class="v1-listras" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
 
 <main id="conteudo" class="v1-wrap">
-  <section aria-labelledby="t-intro" style="border-top: 0">
+  <section id="s-t-intro" data-rail="inicio" data-rail-pt="Início" data-rail-en="Home" aria-labelledby="t-intro" style="border-top: 0">
     <p class="v1-rotulo" data-pt="Etapa 2 do redesign" data-en="Redesign, step 2">Etapa 2 do redesign</p>
     <h1 id="t-intro" class="v1-nome">Samantha<br><span style="padding-left: 0.4em">Barreto</span></h1>
     <p class="v1-sec" style="max-width: 46ch; margin-top: 24px" data-pt="Página interna para validar a base visual da V1: cores, letras, papel e controles. Ela sai do site antes de a v6 ir para o ar." data-en="Internal page to review the V1 visual foundation: colors, type, paper and controls. It will be removed before v6 goes live.">Página interna para validar a base visual da V1: cores, letras, papel e controles. Ela sai do site antes de a v6 ir para o ar.</p>
   </section>
 
-  <section aria-labelledby="t-cores">
+  <section id="s-t-cores" data-rail="cases" data-rail-pt="Cores" data-rail-en="Colors" aria-labelledby="t-cores">
     <h2 id="t-cores" class="v1-titulo" data-pt="Cores do modo atual" data-en="Colors in the current mode">Cores do modo atual</h2>
     <p class="v1-sec" data-pt="Use o sol e a lua lá em cima para comparar os dois modos." data-en="Use the sun and moon at the top to compare both modes.">Use o sol e a lua lá em cima para comparar os dois modos.</p>
     <div class="grade">
@@ -92,13 +111,13 @@
     </ul>
   </section>
 
-  <section aria-labelledby="t-letras">
+  <section id="s-t-letras" data-rail="freelas" data-rail-pt="Letras" data-rail-en="Type" aria-labelledby="t-letras">
     <h2 id="t-letras" class="v1-titulo" data-pt="Letras" data-en="Type">Letras</h2>
     <p style="max-width: 60ch; margin-top: 20px" data-pt="Este parágrafo usa Fraunces, a letra do texto corrido, com 20px e entrelinha confortável. Os títulos usam Young Serif, que é provisória até a fonte feita a partir da minha letra ficar pronta." data-en="This paragraph is set in Fraunces, the body typeface, at 20px with comfortable line spacing. Headings use Young Serif, a placeholder until the typeface based on my own handwriting is ready.">Este parágrafo usa Fraunces, a letra do texto corrido, com 20px e entrelinha confortável. Os títulos usam Young Serif, que é provisória até a fonte feita a partir da minha letra ficar pronta.</p>
     <p class="v1-rotulo" style="margin-top: 16px" data-pt="Rótulo em itálico, acima dos títulos" data-en="Italic label, above headings">Rótulo em itálico, acima dos títulos</p>
   </section>
 
-  <section aria-labelledby="t-papel">
+  <section id="s-t-papel" data-rail="processo" data-rail-pt="Papel" data-rail-en="Paper" aria-labelledby="t-papel">
     <h2 id="t-papel" class="v1-titulo" data-pt="Papel e botões" data-en="Paper and buttons">Papel e botões</h2>
     <article class="v1-papel cartao">
       <span class="v1-fita" style="left: 30px" aria-hidden="true"></span>
@@ -112,7 +131,7 @@
     </div>
   </section>
 
-  <section aria-labelledby="t-icones">
+  <section id="s-t-icones" data-rail="contato" data-rail-pt="Ícones" data-rail-en="Icons" aria-labelledby="t-icones">
     <h2 id="t-icones" class="v1-titulo" data-pt="Ícones e movimento" data-en="Icons and motion">Ícones e movimento</h2>
     <ul class="icones">
       <li><svg class="v1-icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10c7-2 15-2 22 0M5 17c7 1 15 1 22 0M5 24c7-2 15-2 22 0"/></svg><span>Menu</span></li>
@@ -124,6 +143,15 @@
   </section>
 </main>
 
+<button type="button" class="v1-topo-volta" aria-label="Voltar ao início da página" data-label-pt="Voltar ao início da página" data-label-en="Back to top of page">
+  <svg viewBox="0 0 56 56" width="56" height="56" fill="none" aria-hidden="true">
+    <circle class="anel-fundo" cx="28" cy="28" r="24" stroke-width="2"/>
+    <circle class="anel" cx="28" cy="28" r="24" stroke="#E07A2E" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="150.8" stroke-dashoffset="150.8" transform="rotate(-90 28 28)"/>
+    <g transform="translate(13 13) rotate(-90 15 15) scale(0.94)" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17c6-1 14-1 21-1M20 10l7 6-7 6"/></g>
+    <g transform="translate(34.5 9) scale(0.36)" stroke="#C2412D" stroke-width="2.4" stroke-linejoin="round"><path d="M16 3l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/></g>
+  </svg>
+</button>
+<script src="assets/v1-nav.js"></script>
 <script src="assets/shared.js"></script>
 </body>
 </html>

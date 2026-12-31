@@ -68,7 +68,7 @@ Cantos orgânicos dos cartões: `border-radius: 38px 18px 42px 16px / 28px 36px 
 - **Texto:** Fraunces com `'SOFT' 50, 'WONK' 0`, peso 350, 20px no corpo.
 - Títulos de seção: `clamp(40px, 5vw, 64px)`. Nome no hero: `clamp(52px, 11vw, 140px)`.
 
-## V1.4 Navegação e controles [a implementar]
+## V1.4 Navegação e controles [em revisão]
 
 - **Cabeçalho:** nome à esquerda, seções no centro, controles à direita. As seções
   ficam visíveis enquanto couberem. Só o que não cabe vai para o menu, e quando
@@ -138,6 +138,11 @@ Cartões mostram título e 1 número; descrições e tags ficam para as páginas
 - `assets/theme.js`: continua controlando o tema (chave `sb_theme`). Agora também atende
   botões V1 com `[data-theme-toggle]`, cujos ícones de lua e sol ficam no HTML
   (`.so-dia` / `.so-noite`). O botão V0 (`#theme-toggle-btn`, ☾/☀) segue funcionando igual.
+- `assets/v1-nav.js`: cabeçalho (mede o espaço real e manda para o menu só o que não cabe:
+  primeiro o "Menos movimento", depois os links do último para o primeiro), menu com Esc e
+  clique fora, barra lateral gerada a partir de `section[data-rail]`, voltar ao topo com anel
+  de progresso e rótulos bilíngues via `data-label-pt`/`data-label-en`. Carregar **antes** de `shared.js`.
+- Até 360px, a pílula PT|EN esconde as bandeiras e mantém o texto, para o cabeçalho caber.
 - `assets/shared.css` e `assets/shared.js`: intocados. As páginas V0 seguem neles até serem refeitas.
 - `estilo-v1.html`: página interna de validação da base visual. **Sai antes do merge na `main`.**
 

@@ -328,3 +328,223 @@ html.v1 .back-to-top { display: none !important; }
 }
 .v1-idioma .lang-btn.active { background: var(--ink); color: var(--bg); }
 .v1-idioma .lang-btn svg { width: 18px; height: 18px; flex: 0 0 auto; }
+
+/* ============================================================
+   V1 · Navegação (etapa 3): cabeçalho, menu, barra lateral, voltar ao topo
+   Comportamento em assets/v1-nav.js. PRESERVAR.md § V1.4.
+   ============================================================ */
+
+/* ── Cabeçalho ───────────────────────────────────────────────── */
+.v1-topo {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--bg);
+  border-bottom: 1px solid var(--borda);
+  transition: background-color var(--t-cor);
+}
+.v1-topo-in {
+  max-width: var(--largura-max);
+  margin: 0 auto;
+  padding: 6px var(--pad-h);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.v1-topo-nome {
+  flex: 0 0 auto;
+  font-style: italic;
+  font-size: 22px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.v1-topo-nome .curto { display: none; }
+@media (max-width: 480px) {
+  .v1-topo-nome .longo { display: none; }
+  .v1-topo-nome .curto { display: inline; }
+}
+.v1-topo-nav {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.v1-topo-nav ul {
+  display: flex;
+  gap: 0 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 18px;
+}
+.v1-topo-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+}
+.v1-topo-nav a:hover,
+.v1-menu a:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1.5px; }
+.v1-topo-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+.v1-topo [hidden] { display: none !important; }
+.v1-controles {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.v1-menu-btn {
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  margin-right: -8px;
+}
+.v1-menu-btn .v1-icone { width: 30px; height: 30px; }
+.v1-menu-btn[aria-expanded="true"] .so-fechado,
+.v1-menu-btn[aria-expanded="false"] .so-aberto { display: none; }
+@media (max-width: 600px) {
+  .v1-topo-in { gap: 8px; }
+}
+
+/* ── Painel do menu ──────────────────────────────────────────── */
+.v1-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  max-height: calc(100vh - 60px);
+  overflow-y: auto;
+  background: var(--bg);
+  border: 1px solid var(--borda);
+  border-top: 0;
+  box-shadow: var(--sombra-painel);
+}
+@media (min-width: 600px) {
+  .v1-menu {
+    left: auto;
+    right: max(var(--pad-h), calc((100vw - var(--largura-max)) / 2 + var(--pad-h)));
+    width: 360px;
+    border-radius: 0 0 28px 28px;
+  }
+}
+.v1-menu-in { padding: 8px 28px 24px; }
+.v1-menu ul { margin: 0; padding: 0; list-style: none; }
+.v1-menu-links { font-family: var(--fonte-titulo); font-size: 28px; line-height: 1.2; }
+.v1-menu-links a {
+  display: flex;
+  align-items: center;
+  min-height: 56px;
+  border-bottom: 1px solid var(--borda);
+  text-decoration: none;
+}
+.v1-menu-pref p { margin: 24px 0 4px; font-style: italic; font-size: 17px; color: var(--sec); }
+.v1-menu-pref li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 60px;
+  border-bottom: 1px solid var(--borda);
+}
+
+/* ── Barra lateral de seções (a partir de 1000px) ────────────── */
+.v1-rail { display: none; }
+@media (min-width: 1000px) {
+  .v1-rail {
+    display: block;
+    position: fixed;
+    right: 0;
+    top: 50%;
+    z-index: 35;
+    transform: translateY(-50%);
+  }
+}
+.v1-rail ol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.v1-rail a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 44px;
+  padding-left: 16px;
+  text-decoration: none;
+}
+.v1-rail .aba {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+  max-width: 10px;
+  width: auto;
+  min-width: 10px;
+  height: 26px;
+  padding: 0;
+  border-radius: 999px 0 0 999px;
+  background: var(--cor);
+  color: var(--s-txt);
+  font-family: var(--fonte-titulo);
+  font-size: 24px;
+  line-height: 1;
+  transition: max-width 0.45s var(--ease), min-width 0.45s var(--ease), height 0.45s var(--ease), padding 0.45s var(--ease);
+}
+.v1-rail .aba.clara { color: var(--s-txt-cases); }
+.v1-rail .aba > span { opacity: 0; transition: opacity var(--t-rapida); }
+.v1-rail a[aria-current="location"] .aba { min-width: 18px; max-width: 18px; height: 110px; }
+.v1-rail a:hover .aba,
+.v1-rail a:focus-visible .aba {
+  max-width: 320px;
+  height: 48px;
+  padding: 0 22px 0 18px;
+}
+.v1-rail a:hover .aba > span,
+.v1-rail a:focus-visible .aba > span { opacity: 1; }
+.v1-rail a:focus-visible { outline-offset: 0; }
+
+/* ── Voltar ao topo ──────────────────────────────────────────── */
+.v1-topo-volta {
+  position: fixed;
+  right: 18px;
+  bottom: 20px;
+  z-index: 30;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  background: var(--papel);
+  color: var(--ink-papel);
+  border: 0;
+  border-radius: 50%;
+  box-shadow: 0 10px 24px rgba(5, 8, 18, 0.35);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(16px);
+  transition: opacity var(--t-rapida), transform var(--t-rapida), visibility var(--t-rapida);
+}
+.v1-topo-volta.visivel { opacity: 1; visibility: visible; transform: none; }
+.v1-topo-volta svg { position: absolute; inset: 0; }
+.v1-topo-volta .anel-fundo { stroke: rgba(42, 38, 34, 0.18); }
+@media (min-width: 1000px) { .v1-topo-volta { right: 84px; } }
+
+/* Celulares estreitos: o cabeçalho precisa caber inteiro (nada vaza para os lados). */
+@media (max-width: 400px) {
+  .v1-topo-in { gap: 4px; padding-left: 14px; padding-right: 14px; }
+  .v1-menu-btn { margin-right: 0; }
+  .v1-idioma .lang-btn { gap: 5px; padding: 0 9px 0 7px; }
+}
+@media (max-width: 360px) {
+  /* Até 360px, a pílula fica só com "PT" e "EN": o texto é a pista mais clara. */
+  .v1-idioma .lang-btn svg { display: none; }
+  .v1-idioma .lang-btn { padding: 0 10px; }
+}
