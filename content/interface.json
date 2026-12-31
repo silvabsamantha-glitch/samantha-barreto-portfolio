@@ -41,7 +41,7 @@
   },
   "notasStates": {
     "loading": { "pt": "Carregando notas do Substack…", "en": "Loading notes from Substack…" },
-    "empty": { "pt": "[SA: preencher] ainda não há notas publicadas por aqui. Enquanto isso, acompanhe direto no Substack.", "en": "[SA: preencher] no notes published here yet. In the meantime, follow along directly on Substack." },
+    "empty": { "pt": "Ainda não há notas publicadas por aqui. Enquanto isso, acompanhe direto no Substack.", "en": "No notes published here yet. In the meantime, follow along directly on Substack." },
     "error": { "pt": "Não consegui carregar as notas agora. Você pode lê-las direto no Substack enquanto isso.", "en": "I couldn't load the notes right now. You can read them directly on Substack in the meantime." },
     "substackLinkLabel": { "pt": "Ver no Substack →", "en": "View on Substack →" }
   },

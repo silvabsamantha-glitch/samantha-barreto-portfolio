@@ -649,3 +649,4 @@ html.v1 body { position: relative; }
 html.light-mode .v1-pontos span { opacity: calc(var(--o) * 0.55); }
 .v1-home, .v1-topo, .v1-rodape { isolation: isolate; }
 .v1-conversa [hidden], .v1-etapa-conteudo[hidden] { display: none !important; }
+.v1-ferramentas text.inicial { font-family: var(--fonte-titulo); font-size: 22px; fill: var(--ink-papel); }

@@ -109,11 +109,10 @@ Início, Cases, Freelas, Sobre (resumo), 1 depoimento com "Ler mais depoimentos"
 Cartões mostram título e 1 número; descrições e tags ficam para as páginas internas.
 
 ### Pendências das páginas internas antes do merge na `main`
-- Notas: o aviso de "sem notas" (`interface.json` › notas › empty) ainda começa com "[SA: preencher]".
 - Case 06: a página ainda diz "Em piloto"; o card da home e o acervo já dizem que as skills foram liberadas.
 
 ### Pendências da home antes do merge na `main`
-- Ferramentas: os discos mostram "[logo]" no lugar do logo de cada ferramenta.
+- Ferramentas: os discos mostram a inicial de cada ferramenta. Para usar os logos oficiais, subir os arquivos e trocar o rótulo.
 - "Ler mais depoimentos" (celular) aponta para `sobre.html#depoimentos`, que nasce na etapa 6.
 - Notas: os cards só aparecem com a Netlify Function no ar; sem posts, aparece o aviso de espera.
 
@@ -173,7 +172,7 @@ Cartões mostram título e 1 número; descrições e tags ficam para as páginas
   **Freelas** (`index.freelas`: rótulo, título, abertura e 4 cartões). No menu: `interface.nav.freelas`.
   As métricas dos cards 06 e 10 usam o campo Métricas que os cases já tinham. Sem esses campos no
   `config.yml`, o Decap apagaria o conteúdo ao salvar a Home: não remover.
-- `estilo-v1.html`: página interna de validação da base visual. **Sai antes do merge na `main`.**
+- `estilo-v1.html`: página interna de validação da base visual, removida antes do merge.
 
 
 ---
