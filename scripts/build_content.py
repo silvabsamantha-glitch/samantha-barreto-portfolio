@@ -133,6 +133,14 @@ def resolve_path(root_obj, segments):
     node = root_obj
     for seg in segments:
         if isinstance(node, list):
+            if not seg.isdigit():
+                # Listas `textos`/`comum` (scripts/mapear_textos.py): o item é
+                # achado pelo id fixo, então reordenar no painel não troca
+                # textos de lugar.
+                node = next((it for it in node if isinstance(it, dict) and it.get("id") == seg), None)
+                if node is None:
+                    return None
+                continue
             idx = int(seg)
             if idx >= len(node):
                 return None
@@ -171,6 +179,10 @@ def resolve_field(data_field, context, case_json):
     if value is None:
         return None, None
     kind = "text"
+    if isinstance(value, dict) and value.get("tipo") in ("alt", "label", "placeholder"):
+        return {"alt": "alt", "label": "label", "placeholder": "placeholder"}[value["tipo"]], value
+    if isinstance(value, dict) and value.get("tipo") == "texto":
+        return kind, value
     if rest[-1] == "alt":
         kind = "alt"
     elif rest[-1] == "metaDescription":
@@ -250,6 +262,23 @@ def build_replacements(entry, kind, value, company):
                 text, _ = patch_attr(text, "data-alt-pt", value["pt"])
             if "en" in value:
                 text, _ = patch_attr(text, "data-alt-en", value["en"])
+        spans.append((entry["start"], entry["starttag_end"], text))
+        return spans
+
+    if kind == "label":
+        # Rótulo lido por scripts (data-label-pt/en) e por leitores de tela.
+        text = SOURCE_SLICE(entry)
+        text, _ = patch_attr(text, "data-label-pt", value["pt"])
+        text, _ = patch_attr(text, "data-label-en", value["en"])
+        text, _ = patch_attr(text, "aria-label", value["pt"])
+        spans.append((entry["start"], entry["starttag_end"], text))
+        return spans
+
+    if kind == "placeholder":
+        text = SOURCE_SLICE(entry)
+        text, _ = patch_attr(text, "data-pt-placeholder", value["pt"])
+        text, _ = patch_attr(text, "data-en-placeholder", value["en"])
+        text, _ = patch_attr(text, "placeholder", value["pt"])
         spans.append((entry["start"], entry["starttag_end"], text))
         return spans
 

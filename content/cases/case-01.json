@@ -153,5 +153,385 @@
       "pt": "A Niara mostrou que a personalidade de um assistente virtual vai além de uma escolha estética. Quando construída a partir de pesquisa, alinhada ao contexto da empresa e aplicada de forma consistente, ela fortalece a confiança das pessoas usuárias, facilita a adoção do produto e torna cada interação mais natural. Este projeto reforçou a importância de transformar descobertas de pesquisa em decisões de design que geram valor tanto para quem utiliza o produto quanto para o negócio.",
       "en": "Niara demonstrated that a virtual assistant's personality is much more than a visual or branding choice. When grounded in research, aligned with the company's context, and consistently applied, it strengthens user trust, encourages product adoption, and makes every interaction feel more natural. This project reinforced the importance of turning research insights into design decisions that create value for both users and the business."
     }
-  }
+  },
+  "textos": [
+    {
+      "id": "t001",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Meu papel",
+      "pt": "Meu papel",
+      "en": "My role"
+    },
+    {
+      "id": "t002",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Time",
+      "pt": "Time",
+      "en": "Team"
+    },
+    {
+      "id": "t003",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Restrições",
+      "pt": "Restrições",
+      "en": "Constraints"
+    },
+    {
+      "id": "t004",
+      "tipo": "texto",
+      "rotulo": "01: O contexto · Texto: 01: O contexto",
+      "pt": "01: O contexto",
+      "en": "01: Context"
+    },
+    {
+      "id": "t005",
+      "tipo": "texto",
+      "rotulo": "01: O contexto · Parágrafo: A instituição tinha um assistente virtual de RH maduro em u…",
+      "pt": "A instituição tinha um assistente virtual de RH maduro em uso. O problema era que ninguém sabia bem quem ele era. Os colaboradores confundiam com outros bots do banco, o tom era genérico e o objetivo principal, aumentar o share digital de atendimento, estava longe de ser atingido.",
+      "en": "The institution had a mature HR virtual assistant in use. The problem was that nobody really knew who it was. Employees confused it with other bank bots, the tone was generic and the main goal — increasing digital service share — was far from being reached."
+    },
+    {
+      "id": "t006",
+      "tipo": "texto",
+      "rotulo": "01: O contexto · Parágrafo: O desafio era criar uma voz, um nome e uma personalidade a…",
+      "pt": "O desafio era criar uma voz, um nome e uma personalidade a partir do zero, sem perder os resultados que o bot já tinha. E fazer isso <strong>ouvindo as pessoas que usavam o sistema todos os dias</strong>, não só o time de produto.",
+      "en": "The challenge was to build a voice, a name and a personality from scratch, without losing the results the bot already had. And to do that <strong>by listening to the people who used the system every day</strong>, not just the product team."
+    },
+    {
+      "id": "t007",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: 02: O processo de pesquisa",
+      "pt": "02: O processo de pesquisa",
+      "en": "02: The research process"
+    },
+    {
+      "id": "t008",
+      "tipo": "alt",
+      "rotulo": "02: O processo de pesquisa · Texto alternativo de imagem: Processo de pesquisa da Niara",
+      "pt": "Processo de pesquisa da Niara",
+      "en": "Niara's research process diagram"
+    },
+    {
+      "id": "t009",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Parágrafo: O processo que deu vida a Niara",
+      "pt": "O processo que deu vida a Niara",
+      "en": "The process that brought Niara to life"
+    },
+    {
+      "id": "t010",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Parágrafo: Antes de escrever uma linha de conteúdo, fui ouvir. O proce…",
+      "pt": "Antes de escrever uma linha de conteúdo, fui ouvir. O processo levou semanas e envolveu mais de 600 colaboradores em diferentes formatos.",
+      "en": "Before writing a single line of content, I went to listen. The process took weeks and involved more than 600 employees across different formats."
+    },
+    {
+      "id": "t011",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: colaboradores ouvidos",
+      "pt": "colaboradores ouvidos",
+      "en": "employees interviewed"
+    },
+    {
+      "id": "t012",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: de testes de conteúdo",
+      "pt": "de testes de conteúdo",
+      "en": "of content testing"
+    },
+    {
+      "id": "t013",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: de Design Sprint",
+      "pt": "de Design Sprint",
+      "en": "of Design Sprint"
+    },
+    {
+      "id": "t014",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: de entrevistas em profundidade",
+      "pt": "de entrevistas em profundidade",
+      "en": "of in-depth interviews"
+    },
+    {
+      "id": "t015",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: Território verbal",
+      "pt": "Território verbal",
+      "en": "Verbal territory"
+    },
+    {
+      "id": "t016",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: Mapeamos quais palavras e atitudes os colaboradores associa…",
+      "pt": "Mapeamos quais palavras e atitudes os colaboradores associavam a um assistente de RH ideal, e o que não queriam de forma alguma.",
+      "en": "We mapped which words and attitudes employees associated with an ideal HR assistant — and what they absolutely didn't want."
+    },
+    {
+      "id": "t017",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: Card sorting",
+      "pt": "Card sorting",
+      "en": "Card sorting"
+    },
+    {
+      "id": "t018",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: Atributos de personalidade organizados do mais ao menos des…",
+      "pt": "Atributos de personalidade organizados do mais ao menos desejado. A surpresa estava no que eles rejeitaram.",
+      "en": "Personality attributes ranked from most to least desired. The surprise was in what they rejected."
+    },
+    {
+      "id": "t019",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: Testes de conteúdo",
+      "pt": "Testes de conteúdo",
+      "en": "Content testing"
+    },
+    {
+      "id": "t020",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: Versões diferentes de uma mesma mensagem testadas com colab…",
+      "pt": "Versões diferentes de uma mesma mensagem testadas com colaboradores reais. Medimos clareza, tom percebido e intenção de usar de novo.",
+      "en": "Different versions of the same message tested with real employees. We measured clarity, perceived tone and willingness to use again."
+    },
+    {
+      "id": "t021",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: Entrevistas em profundidade",
+      "pt": "Entrevistas em profundidade",
+      "en": "In-depth interviews"
+    },
+    {
+      "id": "t022",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: Conversas longas para entender o estado mental no momento d…",
+      "pt": "Conversas longas para entender o estado mental no momento de uso: estressado, com pressa, buscando resposta rápida.",
+      "en": "Long conversations to understand the mental state at the moment of use: stressed, in a hurry, looking for a quick answer."
+    },
+    {
+      "id": "t023",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Parágrafo: O principal aprendizado da pesquisa foi que o tom existente…",
+      "pt": "O principal aprendizado da pesquisa foi que o tom existente, de pegar na mão e ensinar passo a passo, não fazia sentido para a realidade dos colaboradores. Eles precisavam de <strong>informação simples, concisa e rápida</strong>. Agilidade sem perder o cuidado.",
+      "en": "The main insight from the research was that the existing tone — hand-holding and teaching step by step — didn't fit employees' reality. They needed <strong>simple, concise, and fast information</strong>. Agility without losing care."
+    },
+    {
+      "id": "t024",
+      "tipo": "texto",
+      "rotulo": "03: Assim nasceu a Niara · Texto: 03: Assim nasceu a Niara",
+      "pt": "03: Assim nasceu a Niara",
+      "en": "03: This is how Niara was born"
+    },
+    {
+      "id": "t025",
+      "tipo": "texto",
+      "rotulo": "03: Assim nasceu a Niara · Texto: Colaborador pergunta sobre férias. A Niara consulta o saldo…",
+      "pt": "Colaborador pergunta sobre férias. A Niara consulta o saldo, informa os dias disponíveis e o prazo mínimo, e direciona para o portal de RH para a solicitação formal.",
+      "en": "Employee asks about vacation. Niara checks the balance, informs available days and minimum notice, and directs them to the HR portal for the formal request."
+    },
+    {
+      "id": "t026",
+      "tipo": "texto",
+      "rotulo": "03: Assim nasceu a Niara · Parágrafo: A Niara em ação",
+      "pt": "A Niara em ação",
+      "en": "Niara in action"
+    },
+    {
+      "id": "t027",
+      "tipo": "texto",
+      "rotulo": "03: Assim nasceu a Niara · Parágrafo: Aquela pessoa que sabe a resposta, fala direto e ainda te d…",
+      "pt": "Aquela pessoa que sabe a resposta, fala direto e ainda te deixa com uma boa sensação no final.",
+      "en": "The person who knows the answer, speaks directly and still leaves you feeling good at the end."
+    },
+    {
+      "id": "t028",
+      "tipo": "texto",
+      "rotulo": "03: Assim nasceu a Niara · Texto: Descrição da Niara no guia de tom de voz",
+      "pt": "Descrição da Niara no guia de tom de voz",
+      "en": "Niara's description in the voice & tone guide"
+    },
+    {
+      "id": "t029",
+      "tipo": "texto",
+      "rotulo": "03: Assim nasceu a Niara · Parágrafo: Além da personalidade, identificamos a necessidade de um ro…",
+      "pt": "Além da personalidade, identificamos a necessidade de um rosto e um nome para o assistente. Niara nasceu de um processo colaborativo entre design, conteúdo e os próprios colaboradores que participaram das pesquisas.",
+      "en": "Beyond personality, we identified the need for a face and a name for the assistant. Niara was born through a collaborative process between design, content and the very employees who took part in the research."
+    },
+    {
+      "id": "t030",
+      "tipo": "texto",
+      "rotulo": "03: Assim nasceu a Niara · Parágrafo: Com a personalidade definida, desenvolvemos o guia de tom d…",
+      "pt": "Com a personalidade definida, desenvolvemos o guia de tom de voz, as personas de quem usa o bot e toda a curadoria de conteúdo que garantiu a consistência da voz ao longo do tempo.",
+      "en": "With personality defined, we developed the voice & tone guide, personas drawn from real users, and the entire content curation framework that ensured voice consistency over time."
+    },
+    {
+      "id": "t031",
+      "tipo": "texto",
+      "rotulo": "04: O resultado · Texto: 04: O resultado",
+      "pt": "04: O resultado",
+      "en": "04: Results"
+    },
+    {
+      "id": "t032",
+      "tipo": "texto",
+      "rotulo": "04: O resultado · Texto: volume de conversas",
+      "pt": "volume de conversas",
+      "en": "conversation volume"
+    },
+    {
+      "id": "t033",
+      "tipo": "texto",
+      "rotulo": "04: O resultado · Texto: share de atendimento digital",
+      "pt": "share de atendimento digital",
+      "en": "digital service share"
+    },
+    {
+      "id": "t034",
+      "tipo": "texto",
+      "rotulo": "04: O resultado · Texto: resolutividade",
+      "pt": "resolutividade",
+      "en": "resolution rate"
+    },
+    {
+      "id": "t035",
+      "tipo": "texto",
+      "rotulo": "04: O resultado · Texto: acurácia",
+      "pt": "acurácia",
+      "en": "accuracy"
+    },
+    {
+      "id": "t036",
+      "tipo": "texto",
+      "rotulo": "04: O resultado · Texto: falso positivo",
+      "pt": "falso positivo",
+      "en": "false positive"
+    },
+    {
+      "id": "t037",
+      "tipo": "texto",
+      "rotulo": "04: O resultado · Parágrafo: Esses resultados vieram depois do processo completo de pers…",
+      "pt": "Esses resultados vieram depois do processo completo de personalidade, tom de voz e curadoria, inclusive após o desligamento da URA de atendimento. O share digital não só se manteve como cresceu.",
+      "en": "These results came after the full process of personality, voice & tone and curation — including after the IVR service was discontinued. The digital share not only held but grew."
+    },
+    {
+      "id": "t038",
+      "tipo": "texto",
+      "rotulo": "04: O resultado · Parágrafo: Quando um assistente tem personalidade de verdade, as pesso…",
+      "pt": "Quando um assistente tem personalidade de verdade, as pessoas param de tratá-lo como uma máquina. E quando param de tratar como máquina, confiam mais. E quando confiam mais, usam mais.",
+      "en": "When an assistant has real personality, people stop treating it like a machine. And when they stop treating it like a machine, they trust it more. And when they trust it more, they use it more."
+    },
+    {
+      "id": "t039",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: 05: Decisões de design",
+      "pt": "05: Decisões de design",
+      "en": "05: Design decisions"
+    },
+    {
+      "id": "t040",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: Por que o tom de \"pegar na mão\" não funcionava?",
+      "pt": "Por que o tom de \"pegar na mão\" não funcionava?",
+      "en": "Why didn't the hand-holding tone work?"
+    },
+    {
+      "id": "t041",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: Os colaboradores já sabiam usar o sistema. O que eles preci…",
+      "pt": "Os colaboradores já sabiam usar o sistema. O que eles precisavam era de resposta rápida, não de tutorial. Um tom didático demais comunica desconfiança na capacidade do usuário.",
+      "en": "Employees already knew how to use the system. What they needed was a quick answer, not a tutorial. An overly didactic tone communicates distrust in the user's own ability."
+    },
+    {
+      "id": "t042",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: Por que um nome e um rosto fazem diferença em um chatbot co…",
+      "pt": "Por que um nome e um rosto fazem diferença em um chatbot corporativo?",
+      "en": "Why do a name and a face matter in a corporate chatbot?"
+    },
+    {
+      "id": "t043",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: Identidade cria consistência. Quando o assistente tem nome…",
+      "pt": "Identidade cria consistência. Quando o assistente tem nome e personalidade definida, toda decisão de conteúdo tem um critério claro: a Niara falaria assim? Se não, reescreve. Sem nome e personalidade, cada texto vira uma opinião diferente.",
+      "en": "Identity creates consistency. When the assistant has a name and a defined personality, every content decision has a clear criterion: would Niara say this? If not, rewrite it. Without name and personality, every text becomes a different opinion."
+    },
+    {
+      "id": "t044",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: Como garantir consistência de voz com o crescimento do esco…",
+      "pt": "Como garantir consistência de voz com o crescimento do escopo?",
+      "en": "How do you ensure voice consistency as the scope grows?"
+    },
+    {
+      "id": "t045",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: Guia de tom de voz documentado, personas criadas a partir d…",
+      "pt": "Guia de tom de voz documentado, personas criadas a partir de pesquisa real e ciclos de curadoria regulares. A voz não pode depender de quem está escrevendo naquele dia.",
+      "en": "A documented voice & tone guide, personas built from real research and regular curation cycles. The voice cannot depend on who's writing that day."
+    },
+    {
+      "id": "t046",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: 600+",
+      "pt": "600+",
+      "en": "600+"
+    },
+    {
+      "id": "t047",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: 40h",
+      "pt": "40h",
+      "en": "40h"
+    },
+    {
+      "id": "t048",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: 24h",
+      "pt": "24h",
+      "en": "24h"
+    },
+    {
+      "id": "t049",
+      "tipo": "texto",
+      "rotulo": "02: O processo de pesquisa · Texto: 16h",
+      "pt": "16h",
+      "en": "16h"
+    },
+    {
+      "id": "t050",
+      "tipo": "texto",
+      "rotulo": "04: O resultado · Texto: +64%",
+      "pt": "+64%",
+      "en": "+64%"
+    },
+    {
+      "id": "t051",
+      "tipo": "texto",
+      "rotulo": "04: O resultado · Texto: +25%",
+      "pt": "+25%",
+      "en": "+25%"
+    },
+    {
+      "id": "t052",
+      "tipo": "texto",
+      "rotulo": "04: O resultado · Texto: +6pp",
+      "pt": "+6pp",
+      "en": "+6pp"
+    },
+    {
+      "id": "t053",
+      "tipo": "texto",
+      "rotulo": "04: O resultado · Texto: +9pp",
+      "pt": "+9pp",
+      "en": "+9pp"
+    },
+    {
+      "id": "t054",
+      "tipo": "texto",
+      "rotulo": "04: O resultado · Texto: −11,5pp",
+      "pt": "−11,5pp",
+      "en": "−11,5pp"
+    }
+  ]
 }

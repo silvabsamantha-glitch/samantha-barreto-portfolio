@@ -96,5 +96,266 @@
       "pt": "Este projeto nasceu da percepção de que a qualidade de uma comunicação é definida antes da primeira palavra ser escrita. Em vez de criar mais um template, a proposta estruturou um processo que ajuda equipes a começarem pela intenção, pelo contexto e pelas necessidades das pessoas usuárias. Mais do que um assistente, o Bot de Content First busca transformar uma boa prática em um hábito compartilhado.",
       "en": "This project was born from the belief that the quality of communication is determined before the first word is written. Rather than creating another template, it introduces a process that helps teams start with user intent, context, and real needs. More than an assistant, the Content First Bot aims to turn a best practice into a shared habit."
     }
-  }
+  },
+  "textos": [
+    {
+      "id": "t001",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Prototipado · Em testes",
+      "pt": "Prototipado · Em testes",
+      "en": "Prototyped · In testing"
+    },
+    {
+      "id": "t002",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Meu papel",
+      "pt": "Meu papel",
+      "en": "My role"
+    },
+    {
+      "id": "t003",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Time",
+      "pt": "Time",
+      "en": "Team"
+    },
+    {
+      "id": "t004",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Restrições",
+      "pt": "Restrições",
+      "en": "Constraints"
+    },
+    {
+      "id": "t005",
+      "tipo": "texto",
+      "rotulo": "01: O problema que eu via todo dia · Texto: 01: O problema que eu via todo dia",
+      "pt": "01: O problema que eu via todo dia",
+      "en": "01: The problem I saw every day"
+    },
+    {
+      "id": "t006",
+      "tipo": "texto",
+      "rotulo": "01: O problema que eu via todo dia · Parágrafo: Na Meridian, as comunicações frequentemente começavam pela…",
+      "pt": "Na Meridian, as comunicações frequentemente começavam pela pergunta errada. Não era algo que alguém fazia de propósito. Era o padrão estabelecido, a forma natural de trabalhar.",
+      "en": "At Meridian, communications frequently started with the wrong question. It wasn't something anyone did on purpose. It was the established pattern, the natural way of working."
+    },
+    {
+      "id": "t007",
+      "tipo": "texto",
+      "rotulo": "01: O problema que eu via todo dia · Parágrafo: \"Vamos fazer um push para reengajar clientes inativos.\"",
+      "pt": "\"Vamos fazer um push para reengajar clientes inativos.\"",
+      "en": "\"We should send pushes to re-engage inactive customers.\""
+    },
+    {
+      "id": "t008",
+      "tipo": "texto",
+      "rotulo": "01: O problema que eu via todo dia · Parágrafo: O canal foi definido antes de qualquer pergunta sobre o cli…",
+      "pt": "O canal foi definido antes de qualquer pergunta sobre o cliente. Quem é essa pessoa? Onde está na jornada? O que sente? O que precisa saber? Nenhuma dessas perguntas foi feita.",
+      "en": "The channel was defined before any question about the customer. Who is this person? Where are they in the journey? What do they feel? What do they need to know? None of these questions were asked."
+    },
+    {
+      "id": "t009",
+      "tipo": "texto",
+      "rotulo": "01: O problema que eu via todo dia · Parágrafo: \"Clientes que abriram conta mas não fizeram o primeiro apor…",
+      "pt": "\"Clientes que abriram conta mas não fizeram o primeiro aporte estão com medo de errar o primeiro passo. Precisam de clareza e encorajamento, não de pressão.\"",
+      "en": "\"Customers who opened an account but have not made their first deposit are afraid of getting the first step wrong. They need clarity and encouragement, not pressure.\""
+    },
+    {
+      "id": "t010",
+      "tipo": "texto",
+      "rotulo": "01: O problema que eu via todo dia · Parágrafo: A intenção e o contexto do cliente definem o conteúdo. O ca…",
+      "pt": "A intenção e o contexto do cliente definem o conteúdo. O canal vem por último, não no começo.",
+      "en": "The customer's intention and context define the content. The channel comes last, not at the start."
+    },
+    {
+      "id": "t011",
+      "tipo": "texto",
+      "rotulo": "02: O framework Content First · Texto: 02: O framework Content First",
+      "pt": "02: O framework Content First",
+      "en": "02: The Content First framework"
+    },
+    {
+      "id": "t012",
+      "tipo": "texto",
+      "rotulo": "02: O framework Content First · Título: 5 perguntas em sequência obrigatória",
+      "pt": "5 perguntas em sequência obrigatória",
+      "en": "5 questions in mandatory sequence"
+    },
+    {
+      "id": "t013",
+      "tipo": "texto",
+      "rotulo": "02: O framework Content First · Parágrafo: A ordem não é sugestão. É a lógica do processo. Cada respos…",
+      "pt": "A ordem não é sugestão. É a lógica do processo. Cada resposta alimenta a próxima.",
+      "en": "The order is not a suggestion. It's the process logic. Each answer feeds the next."
+    },
+    {
+      "id": "t014",
+      "tipo": "texto",
+      "rotulo": "02: O framework Content First · Texto: O quê",
+      "pt": "O quê",
+      "en": "What"
+    },
+    {
+      "id": "t015",
+      "tipo": "texto",
+      "rotulo": "02: O framework Content First · Texto: Qual é a informação central? Não o canal. O conteúdo.",
+      "pt": "Qual é a informação central? Não o canal. O conteúdo.",
+      "en": "What is the core information? Not the channel. The content."
+    },
+    {
+      "id": "t016",
+      "tipo": "texto",
+      "rotulo": "02: O framework Content First · Texto: Como",
+      "pt": "Como",
+      "en": "How"
+    },
+    {
+      "id": "t017",
+      "tipo": "texto",
+      "rotulo": "02: O framework Content First · Texto: Qual registro? Desafiador, Acolhedor ou Educativo?",
+      "pt": "Qual registro? Desafiador, Acolhedor ou Educativo?",
+      "en": "Which register? Challenger, Supportive, or Educational?"
+    },
+    {
+      "id": "t018",
+      "tipo": "texto",
+      "rotulo": "02: O framework Content First · Texto: Contexto",
+      "pt": "Contexto",
+      "en": "Context"
+    },
+    {
+      "id": "t019",
+      "tipo": "texto",
+      "rotulo": "02: O framework Content First · Texto: O que o cliente já sabe? O que acabou de acontecer?",
+      "pt": "O que o cliente já sabe? O que acabou de acontecer?",
+      "en": "What does the customer already know? What just happened?"
+    },
+    {
+      "id": "t020",
+      "tipo": "texto",
+      "rotulo": "02: O framework Content First · Texto: Momento",
+      "pt": "Momento",
+      "en": "Moment"
+    },
+    {
+      "id": "t021",
+      "tipo": "texto",
+      "rotulo": "02: O framework Content First · Texto: Onde está na jornada? Pré-decisão, ação ou pós?",
+      "pt": "Onde está na jornada? Pré-decisão, ação ou pós?",
+      "en": "Where are they in the journey? Pre-decision, action, or post?"
+    },
+    {
+      "id": "t022",
+      "tipo": "texto",
+      "rotulo": "02: O framework Content First · Texto: Canal",
+      "pt": "Canal",
+      "en": "Channel"
+    },
+    {
+      "id": "t023",
+      "tipo": "texto",
+      "rotulo": "02: O framework Content First · Texto: Só aqui: onde esse conteúdo faz mais sentido?",
+      "pt": "Só aqui: onde esse conteúdo faz mais sentido?",
+      "en": "Only here: where does this content make the most sense?"
+    },
+    {
+      "id": "t024",
+      "tipo": "texto",
+      "rotulo": "02: O framework Content First · Texto: Vem por último, intencionalmente.",
+      "pt": "Vem por último, intencionalmente.",
+      "en": "Last, intentionally."
+    },
+    {
+      "id": "t025",
+      "tipo": "texto",
+      "rotulo": "03: Por que um bot e não um documento · Texto: 03: Por que um bot e não um documento",
+      "pt": "03: Por que um bot e não um documento",
+      "en": "03: Why a bot and not a document"
+    },
+    {
+      "id": "t026",
+      "tipo": "texto",
+      "rotulo": "03: Por que um bot e não um documento · Texto: A PM pergunta qual canal usar. O bot não responde com o can…",
+      "pt": "A PM pergunta qual canal usar. O bot não responde com o canal direto, faz três perguntas de intenção primeiro e só então recomenda: e-mail contextual no D+2 com tom motivacional.",
+      "en": "The PM asks which channel to use. The bot doesn't answer with the channel directly — it asks three intention questions first, then recommends: contextual email on D+2 with a motivational tone."
+    },
+    {
+      "id": "t027",
+      "tipo": "texto",
+      "rotulo": "03: Por que um bot e não um documento · Parágrafo: Para ver a experiência completa com animações e imagens int…",
+      "pt": "Para ver a experiência completa com animações e imagens interativas, acesse pelo computador.",
+      "en": "To see the full experience with animations and interactive images, open on desktop."
+    },
+    {
+      "id": "t028",
+      "tipo": "texto",
+      "rotulo": "03: Por que um bot e não um documento · Parágrafo: O ContentFirst Bot em ação",
+      "pt": "O ContentFirst Bot em ação",
+      "en": "The ContentFirst Bot in action"
+    },
+    {
+      "id": "t029",
+      "tipo": "texto",
+      "rotulo": "03: Por que um bot e não um documento · Texto: Por que um bot e não um checklist ou guia?",
+      "pt": "Por que um bot e não um checklist ou guia?",
+      "en": "Why a bot and not a checklist or guide?"
+    },
+    {
+      "id": "t030",
+      "tipo": "texto",
+      "rotulo": "03: Por que um bot e não um documento · Texto: Um documento exige que a pessoa lembre de consultá-lo. Um c…",
+      "pt": "Um documento exige que a pessoa lembre de consultá-lo. Um checklist não conecta as respostas entre si. O bot força a sequência certa: você não chega ao canal antes de definir a intenção, e entrega uma saída estruturada pronta para refinar. A lógica está embutida no processo, não na disciplina de quem usa.",
+      "en": "A document requires people to remember to consult it. A checklist doesn't connect the answers. The bot enforces the right sequence: you can't reach the channel before defining the intention, and it delivers a structured output ready to refine. The logic is embedded in the process, not in the user's discipline."
+    },
+    {
+      "id": "t031",
+      "tipo": "texto",
+      "rotulo": "03: Por que um bot e não um documento · Texto: Por que o canal vem por último?",
+      "pt": "Por que o canal vem por último?",
+      "en": "Why does the channel come last?"
+    },
+    {
+      "id": "t032",
+      "tipo": "texto",
+      "rotulo": "03: Por que um bot e não um documento · Texto: Começar pelo canal é o padrão mais comum em comunicação dig…",
+      "pt": "Começar pelo canal é o padrão mais comum em comunicação digital. Ele força o conteúdo a se adaptar às limitações do canal antes de definir o que precisa ser dito. Inverter essa lógica muda o resultado: o canal passa a ser uma consequência da intenção, não uma restrição de partida.",
+      "en": "Starting with the channel is the most common pattern in digital communication. It forces content to adapt to channel limitations before defining what needs to be said. Reversing this logic changes the result: the channel becomes a consequence of the intention, not a starting constraint."
+    },
+    {
+      "id": "t033",
+      "tipo": "texto",
+      "rotulo": "03: Por que um bot e não um documento · Texto: Por que é uma iniciativa própria?",
+      "pt": "Por que é uma iniciativa própria?",
+      "en": "Why is it a personal initiative?"
+    },
+    {
+      "id": "t034",
+      "tipo": "texto",
+      "rotulo": "03: Por que um bot e não um documento · Texto: Nasceu de uma fricção real que eu observava no dia a dia. E…",
+      "pt": "Nasceu de uma fricção real que eu observava no dia a dia. Estruturei a solução, prototipei o bot e estou validando antes de propor como processo oficial do time. É design orientado por problema, não por demanda.",
+      "en": "It emerged from a real friction I observed daily. I structured the solution, prototyped the bot, and am validating it before proposing it as an official team process. It's problem-driven design, not demand-driven."
+    },
+    {
+      "id": "t035",
+      "tipo": "texto",
+      "rotulo": "04: Status atual · Texto: 04: Status atual",
+      "pt": "04: Status atual",
+      "en": "04: Current status"
+    },
+    {
+      "id": "t036",
+      "tipo": "texto",
+      "rotulo": "04: Status atual · Texto: Prototipado e em testes em 2026",
+      "pt": "Prototipado e em testes em 2026",
+      "en": "Prototyped and in testing in 2026"
+    },
+    {
+      "id": "t037",
+      "tipo": "texto",
+      "rotulo": "04: Status atual · Parágrafo: Iniciativa própria, ainda não é um processo oficial do time…",
+      "pt": "Iniciativa própria, ainda não é um processo oficial do time. Estou aplicando em comunicações reais para validar o framework, identificar casos-limite e iterar nas perguntas-guia. Próximo passo: propor como processo padrão de briefing de comunicações para o time de Content.",
+      "en": "Personal initiative, not yet an official team process. I'm applying it to real communications to validate the framework, identify edge cases, and iterate on the guiding questions. Next step: propose it as the standard communications briefing process for the Content team."
+    }
+  ]
 }

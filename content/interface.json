@@ -1,49 +1,219 @@
 {
-  "skipLink": { "pt": "Pular para o conteúdo principal", "en": "Skip to main content" },
+  "skipLink": {
+    "pt": "Pular para o conteúdo principal",
+    "en": "Skip to main content"
+  },
   "nav": {
-    "sobre": { "pt": "Sobre", "en": "About" },
-    "cases": { "pt": "Cases", "en": "Work" },
-    "freelas": { "pt": "Freelas", "en": "Freelance" },
-    "processo": { "pt": "Processo", "en": "Process" },
-    "notas": { "pt": "Notas", "en": "Notes" },
-    "contato": { "pt": "Contato", "en": "Contact" }
+    "sobre": {
+      "pt": "Sobre",
+      "en": "About"
+    },
+    "cases": {
+      "pt": "Cases",
+      "en": "Work"
+    },
+    "freelas": {
+      "pt": "Freelas",
+      "en": "Freelance"
+    },
+    "processo": {
+      "pt": "Processo",
+      "en": "Process"
+    },
+    "notas": {
+      "pt": "Notas",
+      "en": "Notes"
+    },
+    "contato": {
+      "pt": "Contato",
+      "en": "Contact"
+    }
   },
   "menu": {
-    "openLabel": { "pt": "Abrir menu", "en": "Open menu" },
-    "closeLabel": { "pt": "Fechar menu", "en": "Close menu" }
+    "openLabel": {
+      "pt": "Abrir menu",
+      "en": "Open menu"
+    },
+    "closeLabel": {
+      "pt": "Fechar menu",
+      "en": "Close menu"
+    }
   },
-  "caseBack": { "pt": "← Voltar ao início", "en": "← Back to home" },
+  "caseBack": {
+    "pt": "← Voltar ao início",
+    "en": "← Back to home"
+  },
   "caseNav": {
-    "previous": { "pt": "← Case anterior", "en": "← Previous case" },
-    "next": { "pt": "Próximo case →", "en": "Next case →" },
-    "allProjectsBefore": { "pt": "← Todos os projetos", "en": "← All projects" },
-    "allProjectsAfter": { "pt": "Todos os projetos →", "en": "All projects →" },
-    "allProjectsLabel": { "pt": "Todos os projetos", "en": "All projects" }
+    "previous": {
+      "pt": "← Case anterior",
+      "en": "← Previous case"
+    },
+    "next": {
+      "pt": "Próximo case →",
+      "en": "Next case →"
+    },
+    "allProjectsBefore": {
+      "pt": "← Todos os projetos",
+      "en": "← All projects"
+    },
+    "allProjectsAfter": {
+      "pt": "Todos os projetos →",
+      "en": "All projects →"
+    },
+    "allProjectsLabel": {
+      "pt": "Todos os projetos",
+      "en": "All projects"
+    }
   },
   "footer": {
-    "copyrightMain": { "pt": "© 2026 Samantha Barreto · Diadema, SP", "en": "© 2026 Samantha Barreto · Diadema, SP" },
-    "copyrightCase": { "pt": "© 2026 Samantha Barreto", "en": "© 2026 Samantha Barreto" },
-    "languages": { "pt": "Inglês fluente · Espanhol intermediário", "en": "Fluent English · Intermediate Spanish" },
-    "allProjectsLink": { "pt": "Ver todos os projetos", "en": "View all projects" }
+    "copyrightMain": {
+      "pt": "© 2026 Samantha Barreto · Diadema, SP",
+      "en": "© 2026 Samantha Barreto · Diadema, SP"
+    },
+    "copyrightCase": {
+      "pt": "© 2026 Samantha Barreto",
+      "en": "© 2026 Samantha Barreto"
+    },
+    "languages": {
+      "pt": "Inglês fluente · Espanhol intermediário",
+      "en": "Fluent English · Intermediate Spanish"
+    },
+    "allProjectsLink": {
+      "pt": "Ver todos os projetos",
+      "en": "View all projects"
+    }
   },
   "casesFilter": {
-    "srLabel": { "pt": "Filtrar cases por tema", "en": "Filter cases by theme" },
-    "all": { "pt": "Todos", "en": "All" },
-    "ia": { "pt": "IA Generativa", "en": "Generative AI" },
-    "conversacional": { "pt": "Conversacional", "en": "Conversational" },
-    "uxWriting": { "pt": "UX Writing", "en": "UX Writing" },
-    "tomDeVoz": { "pt": "Tom de Voz", "en": "Tone of Voice" },
-    "statusAll": { "pt": "Mostrando todos os cases.", "en": "Showing all cases." },
-    "statusIa": { "pt": "Mostrando cases de IA Generativa.", "en": "Showing Generative AI cases." },
-    "statusConversacional": { "pt": "Mostrando cases de Conversacional.", "en": "Showing Conversational cases." },
-    "statusUxWriting": { "pt": "Mostrando cases de UX Writing.", "en": "Showing UX Writing cases." },
-    "statusTomDeVoz": { "pt": "Mostrando cases de Tom de Voz.", "en": "Showing Tone of Voice cases." }
+    "srLabel": {
+      "pt": "Filtrar cases por tema",
+      "en": "Filter cases by theme"
+    },
+    "all": {
+      "pt": "Todos",
+      "en": "All"
+    },
+    "ia": {
+      "pt": "IA Generativa",
+      "en": "Generative AI"
+    },
+    "conversacional": {
+      "pt": "Conversacional",
+      "en": "Conversational"
+    },
+    "uxWriting": {
+      "pt": "UX Writing",
+      "en": "UX Writing"
+    },
+    "tomDeVoz": {
+      "pt": "Tom de Voz",
+      "en": "Tone of Voice"
+    },
+    "statusAll": {
+      "pt": "Mostrando todos os cases.",
+      "en": "Showing all cases."
+    },
+    "statusIa": {
+      "pt": "Mostrando cases de IA Generativa.",
+      "en": "Showing Generative AI cases."
+    },
+    "statusConversacional": {
+      "pt": "Mostrando cases de Conversacional.",
+      "en": "Showing Conversational cases."
+    },
+    "statusUxWriting": {
+      "pt": "Mostrando cases de UX Writing.",
+      "en": "Showing UX Writing cases."
+    },
+    "statusTomDeVoz": {
+      "pt": "Mostrando cases de Tom de Voz.",
+      "en": "Showing Tone of Voice cases."
+    }
   },
   "notasStates": {
-    "loading": { "pt": "Carregando notas do Substack…", "en": "Loading notes from Substack…" },
-    "empty": { "pt": "Ainda não há notas publicadas por aqui. Enquanto isso, acompanhe direto no Substack.", "en": "No notes published here yet. In the meantime, follow along directly on Substack." },
-    "error": { "pt": "Não consegui carregar as notas agora. Você pode lê-las direto no Substack enquanto isso.", "en": "I couldn't load the notes right now. You can read them directly on Substack in the meantime." },
-    "substackLinkLabel": { "pt": "Ver no Substack →", "en": "View on Substack →" }
+    "loading": {
+      "pt": "Carregando notas do Substack…",
+      "en": "Loading notes from Substack…"
+    },
+    "empty": {
+      "pt": "Ainda não há notas publicadas por aqui. Enquanto isso, acompanhe direto no Substack.",
+      "en": "No notes published here yet. In the meantime, follow along directly on Substack."
+    },
+    "error": {
+      "pt": "Não consegui carregar as notas agora. Você pode lê-las direto no Substack enquanto isso.",
+      "en": "I couldn't load the notes right now. You can read them directly on Substack in the meantime."
+    },
+    "substackLinkLabel": {
+      "pt": "Ver no Substack →",
+      "en": "View on Substack →"
+    }
   },
-  "desktopNote": { "pt": "Para ver a experiência completa com animações e imagens interativas, acesse pelo computador.", "en": "For the full experience with animations and interactive images, open on desktop." }
+  "desktopNote": {
+    "pt": "Para ver a experiência completa com animações e imagens interativas, acesse pelo computador.",
+    "en": "For the full experience with animations and interactive images, open on desktop."
+  },
+  "comum": [
+    {
+      "id": "t001",
+      "tipo": "label",
+      "rotulo": "Cabeçalho, menu e rodapé · Rótulo para leitor de tela: Samantha Barreto, início da página",
+      "pt": "Samantha Barreto, início da página",
+      "en": "Samantha Barreto, back to top"
+    },
+    {
+      "id": "t002",
+      "tipo": "label",
+      "rotulo": "Cabeçalho, menu e rodapé · Rótulo para leitor de tela: Navegação principal",
+      "pt": "Navegação principal",
+      "en": "Main navigation"
+    },
+    {
+      "id": "t003",
+      "tipo": "label",
+      "rotulo": "Cabeçalho, menu e rodapé · Rótulo para leitor de tela: Abrir menu",
+      "pt": "Abrir menu",
+      "en": "Open menu"
+    },
+    {
+      "id": "t004",
+      "tipo": "label",
+      "rotulo": "Cabeçalho, menu e rodapé · Rótulo para leitor de tela: Idioma do site",
+      "pt": "Idioma do site",
+      "en": "Site language"
+    },
+    {
+      "id": "t005",
+      "tipo": "texto",
+      "rotulo": "Cabeçalho, menu e rodapé · Parágrafo: Preferência de leitura",
+      "pt": "Preferência de leitura",
+      "en": "Reading preference"
+    },
+    {
+      "id": "t006",
+      "tipo": "texto",
+      "rotulo": "Cabeçalho, menu e rodapé · Texto: Menos movimento",
+      "pt": "Menos movimento",
+      "en": "Reduce motion"
+    },
+    {
+      "id": "t007",
+      "tipo": "texto",
+      "rotulo": "Cabeçalho, menu e rodapé · Link: Ver todos os projetos",
+      "pt": "Ver todos os projetos",
+      "en": "View all projects"
+    },
+    {
+      "id": "t008",
+      "tipo": "label",
+      "rotulo": "Cabeçalho, menu e rodapé · Rótulo para leitor de tela: Voltar ao início da página",
+      "pt": "Voltar ao início da página",
+      "en": "Back to top of page"
+    },
+    {
+      "id": "t009",
+      "tipo": "label",
+      "rotulo": "Cabeçalho, menu e rodapé · Rótulo para leitor de tela: Samantha Barreto, página inicial",
+      "pt": "Samantha Barreto, página inicial",
+      "en": "Samantha Barreto, home page"
+    }
+  ]
 }

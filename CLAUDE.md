@@ -28,6 +28,13 @@ Leia antes de qualquer sessão de execução, nesta ordem:
    `data-pt-placeholder`/`data-alt-pt` quando aplicável), seguindo exatamente o
    padrão descrito em `PRESERVAR.md` § V0.3. O inglês é localizado para os
    Estados Unidos, não traduzido palavra por palavra.
+   **Todo texto também precisa estar no Decap.** Depois de criar ou mudar
+   HTML, rode `python3 scripts/mapear_textos.py`: ele liga cada texto novo ao
+   painel (listas `textos` de cada página e `comum` em `interface.json`) com
+   um id fixo. Depois rode `python3 scripts/build_content.py`. Textos com
+   links ou botões dentro ficam em um `<span>` próprio, para a tradução não
+   apagar o que está dentro. A conversa da Aurora fica em `assets/conversa.json`,
+   também editável no painel.
 
 4. **Acessibilidade: WCAG 2.1 AAA onde for aplicável, AA como régua mínima.**
    Contraste de texto 7:1 (4,5:1 para texto grande), foco visível (`:focus-visible`),

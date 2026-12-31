@@ -131,5 +131,294 @@
       "pt": "Aurora nasceu para resolver um problema pessoal, mas acabou se tornando a maior prova da minha forma de pensar Design Conversacional. Mais do que automatizar tarefas, o projeto demonstra como pesquisa, arquitetura de informação, engenharia de prompts e experiência conversacional podem trabalhar juntas para criar sistemas realmente úteis. Ao me tornar a principal usuária da solução que projetei, transformei cada interação em uma oportunidade contínua de testar, aprender e evoluir.",
       "en": "Aurora started as a personal solution, but it became the clearest expression of how I approach Conversational Design. More than automating tasks, the project demonstrates how research, information architecture, prompt engineering, and conversational experience can work together to build systems that are genuinely useful. By becoming the primary user of the solution I designed, every interaction became an opportunity to test, learn, and continuously improve."
     }
-  }
+  },
+  "textos": [
+    {
+      "id": "t001",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Meu papel",
+      "pt": "Meu papel",
+      "en": "My role"
+    },
+    {
+      "id": "t002",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Time",
+      "pt": "Time",
+      "en": "Team"
+    },
+    {
+      "id": "t003",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Restrições",
+      "pt": "Restrições",
+      "en": "Constraints"
+    },
+    {
+      "id": "t004",
+      "tipo": "texto",
+      "rotulo": "01: A virada · Texto: 01: A virada",
+      "pt": "01: A virada",
+      "en": "01: The turning point"
+    },
+    {
+      "id": "t005",
+      "tipo": "texto",
+      "rotulo": "01: A virada · Parágrafo: Passo boa parte do meu tempo desenhando conversas para outr…",
+      "pt": "Passo boa parte do meu tempo desenhando conversas para outras pessoas. A Aurora foi a primeira vez que desenhei uma para mim.",
+      "en": "I spend a good part of my time designing conversations for other people. Aurora was the first time I designed one for myself."
+    },
+    {
+      "id": "t006",
+      "tipo": "texto",
+      "rotulo": "01: A virada · Texto: Mensagem no Telegram é recebida pela Aurora, classificada p…",
+      "pt": "Mensagem no Telegram é recebida pela Aurora, classificada por um agente de IA e registrada automaticamente na planilha certa.",
+      "en": "A Telegram message is received by Aurora, classified by an AI agent and automatically logged in the right spreadsheet."
+    },
+    {
+      "id": "t007",
+      "tipo": "texto",
+      "rotulo": "01: A virada · Parágrafo: A Aurora em ação no Telegram",
+      "pt": "A Aurora em ação no Telegram",
+      "en": "Aurora in action on Telegram"
+    },
+    {
+      "id": "t008",
+      "tipo": "texto",
+      "rotulo": "02: O problema · Texto: 02: O problema",
+      "pt": "02: O problema",
+      "en": "02: The problem"
+    },
+    {
+      "id": "t009",
+      "tipo": "texto",
+      "rotulo": "02: O problema · Parágrafo: Eu queria um sistema que organizasse tarefas, finanças e ro…",
+      "pt": "Eu queria um sistema que organizasse tarefas, finanças e rotina sem depender de eu abrir mais um app. A interface precisava ser a que eu já uso o dia inteiro: uma conversa.",
+      "en": "I wanted a system that organized tasks, finances and routine without depending on me opening yet another app. The interface needed to be the one I already use all day: a conversation."
+    },
+    {
+      "id": "t010",
+      "tipo": "texto",
+      "rotulo": "03: A solução · Texto: 03: A solução",
+      "pt": "03: A solução",
+      "en": "03: The solution"
+    },
+    {
+      "id": "t011",
+      "tipo": "texto",
+      "rotulo": "03: A solução · Parágrafo: Aurora é um sistema multiagente construído com Make, Google…",
+      "pt": "Aurora é um sistema multiagente construído com Make, Google Sheets, a API do Claude e Telegram. Eu mando uma mensagem em linguagem natural e um agente classifica a intenção, estrutura a informação em JSON e grava na planilha certa. Sem app novo, sem formulário, sem fricção.",
+      "en": "Aurora is a multi-agent system built with Make, Google Sheets, the Claude API and Telegram. I send a message in natural language and an agent classifies the intent, structures the information as JSON and writes it to the right spreadsheet. No new app, no form, no friction."
+    },
+    {
+      "id": "t012",
+      "tipo": "texto",
+      "rotulo": "03: A solução · Parágrafo: Em linhas gerais, a arquitetura segue este caminho:",
+      "pt": "Em linhas gerais, a arquitetura segue este caminho:",
+      "en": "Broadly, the architecture follows this path:"
+    },
+    {
+      "id": "t013",
+      "tipo": "texto",
+      "rotulo": "03: A solução · Texto: Entrada",
+      "pt": "Entrada",
+      "en": "Input"
+    },
+    {
+      "id": "t014",
+      "tipo": "texto",
+      "rotulo": "03: A solução · Texto: Orquestração",
+      "pt": "Orquestração",
+      "en": "Orchestration"
+    },
+    {
+      "id": "t015",
+      "tipo": "texto",
+      "rotulo": "03: A solução · Texto: Classificação",
+      "pt": "Classificação",
+      "en": "Classification"
+    },
+    {
+      "id": "t016",
+      "tipo": "texto",
+      "rotulo": "03: A solução · Texto: API do Claude",
+      "pt": "API do Claude",
+      "en": "Claude API"
+    },
+    {
+      "id": "t017",
+      "tipo": "texto",
+      "rotulo": "03: A solução · Texto: Memória",
+      "pt": "Memória",
+      "en": "Memory"
+    },
+    {
+      "id": "t018",
+      "tipo": "texto",
+      "rotulo": "03: A solução · Texto: Retorno",
+      "pt": "Retorno",
+      "en": "Return"
+    },
+    {
+      "id": "t019",
+      "tipo": "texto",
+      "rotulo": "03: A solução · Texto: Automações",
+      "pt": "Automações",
+      "en": "Automations"
+    },
+    {
+      "id": "t020",
+      "tipo": "texto",
+      "rotulo": "04: Onde o Conversational Design entra · Texto: 04: Onde o Conversational Design entra",
+      "pt": "04: Onde o Conversational Design entra",
+      "en": "04: Where Conversational Design comes in"
+    },
+    {
+      "id": "t021",
+      "tipo": "texto",
+      "rotulo": "04: Onde o Conversational Design entra · Parágrafo: A parte mais difícil não foi a automação, foi o design da c…",
+      "pt": "A parte mais difícil não foi a automação, foi o design da conversa e do contrato de conteúdo entre os agentes. Desenhei o prompt de cada agente como desenho um bot profissional: intenções, entidades, formato de saída e fallbacks definidos antes de qualquer fluxo.",
+      "en": "The hardest part wasn't the automation, it was designing the conversation and the content contract between agents. I designed each agent's prompt the way I design a professional bot: intents, entities, output format and fallbacks defined before any flow."
+    },
+    {
+      "id": "t022",
+      "tipo": "texto",
+      "rotulo": "04: Onde o Conversational Design entra · Parágrafo: Forçar um modelo de linguagem a responder em JSON estrito e…",
+      "pt": "Forçar um modelo de linguagem a responder em JSON estrito exigiu técnica de pre-fill e regras explícitas de formato. Na prática, um guia de tom de voz para máquinas.",
+      "en": "Forcing a language model to respond in strict JSON required pre-fill technique and explicit format rules. In practice, a voice and tone guide for machines."
+    },
+    {
+      "id": "t023",
+      "tipo": "texto",
+      "rotulo": "05: Desafios resolvidos · Texto: 05: Desafios resolvidos",
+      "pt": "05: Desafios resolvidos",
+      "en": "05: Challenges solved"
+    },
+    {
+      "id": "t024",
+      "tipo": "texto",
+      "rotulo": "05: Desafios resolvidos · Texto: Redesign da planilha",
+      "pt": "Redesign da planilha",
+      "en": "Spreadsheet redesign"
+    },
+    {
+      "id": "t025",
+      "tipo": "texto",
+      "rotulo": "05: Desafios resolvidos · Texto: A primeira estrutura não escalou. Foi uma decisão de arquit…",
+      "pt": "A primeira estrutura não escalou. Foi uma decisão de arquitetura, não um ajuste pontual.",
+      "en": "The first structure didn't scale. It was an architecture decision, not a minor tweak."
+    },
+    {
+      "id": "t026",
+      "tipo": "texto",
+      "rotulo": "05: Desafios resolvidos · Texto: Sanitização de conteúdo",
+      "pt": "Sanitização de conteúdo",
+      "en": "Content sanitization"
+    },
+    {
+      "id": "t027",
+      "tipo": "texto",
+      "rotulo": "05: Desafios resolvidos · Texto: Certos caracteres quebravam o corpo JSON enviado pelo Make.…",
+      "pt": "Certos caracteres quebravam o corpo JSON enviado pelo Make. Foi preciso tratar o conteúdo na integração antes do envio.",
+      "en": "Certain characters broke the JSON body sent by Make. The content had to be sanitized in the integration before sending."
+    },
+    {
+      "id": "t028",
+      "tipo": "texto",
+      "rotulo": "05: Desafios resolvidos · Texto: Configuração de webhook",
+      "pt": "Configuração de webhook",
+      "en": "Webhook setup"
+    },
+    {
+      "id": "t029",
+      "tipo": "texto",
+      "rotulo": "05: Desafios resolvidos · Texto: Conexão entre Telegram e Make ajustada para manter o fluxo…",
+      "pt": "Conexão entre Telegram e Make ajustada para manter o fluxo estável, sem mensagens perdidas ou duplicadas.",
+      "en": "Connection between Telegram and Make adjusted to keep the flow stable, without lost or duplicated messages."
+    },
+    {
+      "id": "t030",
+      "tipo": "texto",
+      "rotulo": "06: O resultado · Texto: 06: O resultado",
+      "pt": "06: O resultado",
+      "en": "06: The result"
+    },
+    {
+      "id": "t031",
+      "tipo": "texto",
+      "rotulo": "06: O resultado · Texto: agentes em produção",
+      "pt": "agentes em produção",
+      "en": "agents in production"
+    },
+    {
+      "id": "t032",
+      "tipo": "texto",
+      "rotulo": "06: O resultado · Texto: cenários automatizados",
+      "pt": "cenários automatizados",
+      "en": "automated scenarios"
+    },
+    {
+      "id": "t033",
+      "tipo": "texto",
+      "rotulo": "06: O resultado · Texto: Sem código",
+      "pt": "Sem código",
+      "en": "No-code"
+    },
+    {
+      "id": "t034",
+      "tipo": "texto",
+      "rotulo": "06: O resultado · Texto: construído sem programação tradicional",
+      "pt": "construído sem programação tradicional",
+      "en": "built without traditional programming"
+    },
+    {
+      "id": "t035",
+      "tipo": "texto",
+      "rotulo": "06: O resultado · Parágrafo: Um sistema em uso real, todos os dias, que transformou conh…",
+      "pt": "Um sistema em uso real, todos os dias, que transformou conhecimento de design conversacional em engenharia de produto pessoal. Virou meu laboratório para entender agentes de IA na prática: modelo, memória, ferramentas e orquestração deixaram de ser teoria.",
+      "en": "A system in real use, every day, that turned conversational design knowledge into personal product engineering. It became my lab for understanding AI agents in practice: model, memory, tools and orchestration stopped being theory."
+    },
+    {
+      "id": "t036",
+      "tipo": "texto",
+      "rotulo": "06: O resultado · Parágrafo: Desenhar conversa para humanos e desenhar conversa entre si…",
+      "pt": "Desenhar conversa para humanos e desenhar conversa entre sistemas usa o mesmo músculo: intenção primeiro, formato depois, sempre com fallback.",
+      "en": "Designing conversation for humans and designing conversation between systems uses the same muscle: intent first, format second, always with a fallback."
+    },
+    {
+      "id": "t037",
+      "tipo": "texto",
+      "rotulo": "03: A solução · Texto: Telegram",
+      "pt": "Telegram",
+      "en": "Telegram"
+    },
+    {
+      "id": "t038",
+      "tipo": "texto",
+      "rotulo": "03: A solução · Texto: Make",
+      "pt": "Make",
+      "en": "Make"
+    },
+    {
+      "id": "t039",
+      "tipo": "texto",
+      "rotulo": "03: A solução · Texto: Google Sheets",
+      "pt": "Google Sheets",
+      "en": "Google Sheets"
+    },
+    {
+      "id": "t040",
+      "tipo": "texto",
+      "rotulo": "06: O resultado · Texto: 2",
+      "pt": "2",
+      "en": "2"
+    },
+    {
+      "id": "t041",
+      "tipo": "texto",
+      "rotulo": "06: O resultado · Texto: 3",
+      "pt": "3",
+      "en": "3"
+    }
+  ]
 }

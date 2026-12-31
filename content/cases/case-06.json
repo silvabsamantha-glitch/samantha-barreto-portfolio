@@ -118,5 +118,763 @@
       "pt": "Este projeto demonstra que uma voz de marca consistente não nasce apenas de um guia de escrita, mas de um sistema capaz de orientar decisões em diferentes contextos. Ao reunir princípios, exemplos e diretrizes em um único assistente, a proposta transforma conhecimento disperso em uma ferramenta prática para apoiar o time de Content Design, promovendo consistência, autonomia e escalabilidade.",
       "en": "This project demonstrates that a consistent brand voice goes beyond a writing guide, it requires a system that supports decision-making across different contexts. By bringing together principles, examples, and guidelines into a single assistant, the solution turns scattered knowledge into a practical tool that empowers the Content Design team while promoting consistency, autonomy, and scalability."
     }
-  }
+  },
+  "textos": [
+    {
+      "id": "t001",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Liberado para o time de Design",
+      "pt": "Liberado para o time de Design",
+      "en": "Released to the Design team"
+    },
+    {
+      "id": "t002",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Meu papel",
+      "pt": "Meu papel",
+      "en": "My role"
+    },
+    {
+      "id": "t003",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Time",
+      "pt": "Time",
+      "en": "Team"
+    },
+    {
+      "id": "t004",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Restrições",
+      "pt": "Restrições",
+      "en": "Constraints"
+    },
+    {
+      "id": "t005",
+      "tipo": "texto",
+      "rotulo": "01: O contexto · Texto: 01: O contexto",
+      "pt": "01: O contexto",
+      "en": "01: The context"
+    },
+    {
+      "id": "t006",
+      "tipo": "texto",
+      "rotulo": "01: O contexto · Parágrafo: A Meridian atende três segmentos de clientes com perfis, vo…",
+      "pt": "A Meridian atende três segmentos de clientes com perfis, vocabulários e estados mentais muito diferentes. Todos os times escreviam para esses segmentos sem uma referência consolidada de voz. O resultado eram inconsistências entre canais, segmentos e times.",
+      "en": "Meridian serves three customer segments with very different profiles, vocabularies, and mental states. All product teams were writing copy for these segments without a consolidated voice reference. The result was inconsistency across channels, segments, and teams."
+    },
+    {
+      "id": "t007",
+      "tipo": "texto",
+      "rotulo": "01: O contexto · Parágrafo: Um mesmo estado de erro soava protocolar em um canal e info…",
+      "pt": "Um mesmo estado de erro soava protocolar em um canal e informal em outro. O time de Content não conseguia revisar tudo.",
+      "en": "The same error state could sound formal in one channel and informal in another. The Content team couldn't review everything."
+    },
+    {
+      "id": "t008",
+      "tipo": "texto",
+      "rotulo": "02: O problema raiz · Texto: 02: O problema raiz",
+      "pt": "02: O problema raiz",
+      "en": "02: The root problem"
+    },
+    {
+      "id": "t009",
+      "tipo": "texto",
+      "rotulo": "02: O problema raiz · Texto: Sintoma visível",
+      "pt": "Sintoma visível",
+      "en": "Visible symptom"
+    },
+    {
+      "id": "t010",
+      "tipo": "texto",
+      "rotulo": "02: O problema raiz · Parágrafo: Designers e PMs escreviam sem referência consolidada de voz…",
+      "pt": "Designers e PMs escreviam sem referência consolidada de voz. O mesmo erro soava diferente dependendo do canal.",
+      "en": "Designers and PMs wrote copy without a consolidated reference. The same error sounded formal in one channel and informal in another."
+    },
+    {
+      "id": "t011",
+      "tipo": "texto",
+      "rotulo": "02: O problema raiz · Texto: Raiz do problema",
+      "pt": "Raiz do problema",
+      "en": "Root cause"
+    },
+    {
+      "id": "t012",
+      "tipo": "texto",
+      "rotulo": "02: O problema raiz · Parágrafo: Não existia uma arquitetura de voz que qualquer designer pu…",
+      "pt": "Não existia uma arquitetura de voz que qualquer designer pudesse consultar e aplicar sem depender do time de Content.",
+      "en": "There was no actionable voice architecture. Something a Designer without content expertise could consult and apply on their own."
+    },
+    {
+      "id": "t013",
+      "tipo": "texto",
+      "rotulo": "02: O problema raiz · Parágrafo: A solução não era mais um guia de tom de voz. Guias existem…",
+      "pt": "A solução não era mais um guia de tom de voz. Guias existem e ficam guardados sem ninguém ler. A solução era um assistente que incorporasse a voz e devolvesse respostas, não documentos.",
+      "en": "The solution wasn't just a tone of voice guide. Guides exist and sit around unread. The solution was an assistant that embodied the voice and returned answers, not documents."
+    },
+    {
+      "id": "t014",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: 03: A arquitetura de voz",
+      "pt": "03: A arquitetura de voz",
+      "en": "03: The voice architecture"
+    },
+    {
+      "id": "t015",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Título: 3 registros de comunicação",
+      "pt": "3 registros de comunicação",
+      "en": "3 communication registers"
+    },
+    {
+      "id": "t016",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Parágrafo: Trabalhei em co-design com o líder de Design e outra Conten…",
+      "pt": "Trabalhei em co-design com o líder de Design e outra Content Designer para estruturar os registros. Cada um calibrado para um estado mental diferente do cliente.",
+      "en": "I worked in co-design with the Design Lead and another Content Designer to structure the registers. Each calibrated for a different customer mental state."
+    },
+    {
+      "id": "t017",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Desafiador",
+      "pt": "Desafiador",
+      "en": "Challenger"
+    },
+    {
+      "id": "t018",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Para o cliente que está pronto para agir. Direto, confiante…",
+      "pt": "Para o cliente que está pronto para agir. Direto, confiante, sem explicações desnecessárias.",
+      "en": "For the customer who is ready to act. Direct, confident, no unnecessary explanations."
+    },
+    {
+      "id": "t019",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: \"Seu portfólio perdeu 3% ontem. Veja o que mudou.\"",
+      "pt": "\"Seu portfólio perdeu 3% ontem. Veja o que mudou.\"",
+      "en": "\"Your portfolio lost 3% yesterday. See what changed.\""
+    },
+    {
+      "id": "t020",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Acolhedor",
+      "pt": "Acolhedor",
+      "en": "Supportive"
+    },
+    {
+      "id": "t021",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Para o momento de incerteza. Presente, humano, sem jargão f…",
+      "pt": "Para o momento de incerteza. Presente, humano, sem jargão financeiro.",
+      "en": "For the moment of uncertainty. Present, human, no financial jargon."
+    },
+    {
+      "id": "t022",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: \"Mercados caem. É normal. Seus objetivos continuam no lugar…",
+      "pt": "\"Mercados caem. É normal. Seus objetivos continuam no lugar.\"",
+      "en": "\"Markets fall. It\\"
+    },
+    {
+      "id": "t023",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Educativo",
+      "pt": "Educativo",
+      "en": "Educational"
+    },
+    {
+      "id": "t024",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Para o cliente que precisa entender antes de agir. Claro, s…",
+      "pt": "Para o cliente que precisa entender antes de agir. Claro, sem pressa, sem condescendência.",
+      "en": "For the customer who needs to understand before acting. Clear, unhurried, no condescension."
+    },
+    {
+      "id": "t025",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: \"CDI é a taxa que os bancos usam entre si. Seus fundos segu…",
+      "pt": "\"CDI é a taxa que os bancos usam entre si. Seus fundos seguem ela.\"",
+      "en": "\"CDI is the rate banks use among themselves. Your funds track it.\""
+    },
+    {
+      "id": "t026",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Título: Calibração por segmento",
+      "pt": "Calibração por segmento",
+      "en": "Segment calibration"
+    },
+    {
+      "id": "t027",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Iniciante",
+      "pt": "Iniciante",
+      "en": "Beginner"
+    },
+    {
+      "id": "t028",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Primeiros passos. Precisa de clareza e acolhimento antes de…",
+      "pt": "Primeiros passos. Precisa de clareza e acolhimento antes de qualquer coisa.",
+      "en": "First steps. Needs clarity and support above all else."
+    },
+    {
+      "id": "t029",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Sem jargão",
+      "pt": "Sem jargão",
+      "en": "No jargon"
+    },
+    {
+      "id": "t030",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Contexto sempre",
+      "pt": "Contexto sempre",
+      "en": "Context always"
+    },
+    {
+      "id": "t031",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Tom acolhedor",
+      "pt": "Tom acolhedor",
+      "en": "Supportive tone"
+    },
+    {
+      "id": "t032",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Crescimento",
+      "pt": "Crescimento",
+      "en": "Growth"
+    },
+    {
+      "id": "t033",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Já investe, quer crescer. Precisa de dados e contexto para…",
+      "pt": "Já investe, quer crescer. Precisa de dados e contexto para decidir.",
+      "en": "Already invests, wants to grow. Needs data and context to decide."
+    },
+    {
+      "id": "t034",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Dados primeiro",
+      "pt": "Dados primeiro",
+      "en": "Data first"
+    },
+    {
+      "id": "t035",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Tom direto",
+      "pt": "Tom direto",
+      "en": "Direct tone"
+    },
+    {
+      "id": "t036",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Patrimônio",
+      "pt": "Patrimônio",
+      "en": "Wealth"
+    },
+    {
+      "id": "t037",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Quer o essencial e acesso ao assessor. Zero redundância.",
+      "pt": "Quer o essencial e acesso ao assessor. Zero redundância.",
+      "en": "Wants the essentials and access to their advisor. Zero redundancy."
+    },
+    {
+      "id": "t038",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Extremamente direto",
+      "pt": "Extremamente direto",
+      "en": "Extremely direct"
+    },
+    {
+      "id": "t039",
+      "tipo": "texto",
+      "rotulo": "03: A arquitetura de voz · Texto: Assessor disponível",
+      "pt": "Assessor disponível",
+      "en": "Advisor available"
+    },
+    {
+      "id": "t040",
+      "tipo": "texto",
+      "rotulo": "04: Como construímos · Texto: 04: Como construímos",
+      "pt": "04: Como construímos",
+      "en": "04: How we built it"
+    },
+    {
+      "id": "t041",
+      "tipo": "texto",
+      "rotulo": "04: Como construímos · Texto: O VozBot recebe a solicitação e entrega três versões de pus…",
+      "pt": "O VozBot recebe a solicitação e entrega três versões de push calibradas por segmento: Iniciante (tom leve), Crescimento (direto e orientado a dados) e Patrimônio (refinado).",
+      "en": "VozBot receives the request and delivers three push versions calibrated by segment: Beginner (light tone), Growth (direct and data-driven) and Wealth (refined)."
+    },
+    {
+      "id": "t042",
+      "tipo": "texto",
+      "rotulo": "04: Como construímos · Parágrafo: Para ver a experiência completa com animações e imagens int…",
+      "pt": "Para ver a experiência completa com animações e imagens interativas, acesse pelo computador.",
+      "en": "To see the full experience with animations and interactive images, open on desktop."
+    },
+    {
+      "id": "t043",
+      "tipo": "texto",
+      "rotulo": "04: Como construímos · Parágrafo: O VozBot em ação",
+      "pt": "O VozBot em ação",
+      "en": "VozBot in action"
+    },
+    {
+      "id": "t044",
+      "tipo": "texto",
+      "rotulo": "04: Como construímos · Texto: Diagnóstico de inconsistências",
+      "pt": "Diagnóstico de inconsistências",
+      "en": "Inconsistency diagnosis"
+    },
+    {
+      "id": "t045",
+      "tipo": "texto",
+      "rotulo": "04: Como construímos · Texto: Auditoria de textos por canal, mapeando os padrões de erro…",
+      "pt": "Auditoria de textos por canal, mapeando os padrões de erro mais frequentes: urgência fabricada, jargão técnico fora de contexto, tom de varejo em produto financeiro sofisticado.",
+      "en": "Text audit by channel, mapping the most frequent error patterns: manufactured urgency, technical jargon out of context, retail tone on a sophisticated financial product."
+    },
+    {
+      "id": "t046",
+      "tipo": "texto",
+      "rotulo": "04: Como construímos · Texto: Arquitetura de voz",
+      "pt": "Arquitetura de voz",
+      "en": "Voice architecture"
+    },
+    {
+      "id": "t047",
+      "tipo": "texto",
+      "rotulo": "04: Como construímos · Texto: Definição dos 3 registros de comunicação e dos 4 pilares de…",
+      "pt": "Definição dos 3 registros de comunicação e dos 4 pilares de voz permanentes, que não mudam por canal ou contexto. Com exemplos reais de antes e depois por situação.",
+      "en": "Definition of the 3 communication registers and 4 permanent voice pillars that don't change by channel or context. With real before/after examples per situation."
+    },
+    {
+      "id": "t048",
+      "tipo": "texto",
+      "rotulo": "04: Como construímos · Texto: Base de conhecimento",
+      "pt": "Base de conhecimento",
+      "en": "Knowledge base"
+    },
+    {
+      "id": "t049",
+      "tipo": "texto",
+      "rotulo": "04: Como construímos · Texto: Foundation Document com vocabulário recomendado e proibido,…",
+      "pt": "Foundation Document com vocabulário recomendado e proibido, checklists de revisão, padrões por canal e critérios de quando escalar para um Content Designer.",
+      "en": "Foundation Document with recommended and prohibited vocabulary, review checklists, channel-specific patterns and criteria for when to escalate to a Content Designer."
+    },
+    {
+      "id": "t050",
+      "tipo": "texto",
+      "rotulo": "04: Como construímos · Texto: Piloto com Designers",
+      "pt": "Piloto com Designers",
+      "en": "Pilot with Designers"
+    },
+    {
+      "id": "t051",
+      "tipo": "texto",
+      "rotulo": "04: Como construímos · Texto: Testes com Designers que não têm Content dedicado no squad.…",
+      "pt": "Testes com Designers que não têm Content dedicado no squad. Coleta de feedback qualitativo, ajustes de calibração e definição de casos-limite.",
+      "en": "Testing with Designers who don't have dedicated Content in their squad. Qualitative feedback collection, calibration adjustments and edge case definition."
+    },
+    {
+      "id": "t052",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: 05: Decisões de design",
+      "pt": "05: Decisões de design",
+      "en": "05: Design decisions"
+    },
+    {
+      "id": "t053",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: Por que 3 registros e não um tom único?",
+      "pt": "Por que 3 registros e não um tom único?",
+      "en": "Why 3 registers and not a single tone?"
+    },
+    {
+      "id": "t054",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: O mesmo cliente, em estados mentais diferentes, precisa de…",
+      "pt": "O mesmo cliente, em estados mentais diferentes, precisa de comunicação diferente. Um tom único forçaria todas as situações em um único registro: ou frio demais ou informal demais.",
+      "en": "The same customer, in different mental states, needs different communication. A single tone would force all situations into one register: either too cold or too informal."
+    },
+    {
+      "id": "t055",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: Por que o assistente avalia mas não aprova?",
+      "pt": "Por que o assistente avalia mas não aprova?",
+      "en": "Why does the assistant evaluate but not approve?"
+    },
+    {
+      "id": "t056",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: Decisões que envolvem contexto regulatório, crise ou lançam…",
+      "pt": "Decisões que envolvem contexto regulatório, crise ou lançamento de produto exigem julgamento humano. Delimitar o escopo do assistente foi uma decisão intencional, não uma limitação técnica.",
+      "en": "Decisions involving regulatory context, crisis, or product launches require human judgment. Delimiting the assistant's scope was an intentional decision, not a technical limitation."
+    },
+    {
+      "id": "t057",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: Como o mesmo fato muda por segmento?",
+      "pt": "Como o mesmo fato muda por segmento?",
+      "en": "How does the same fact change by segment?"
+    },
+    {
+      "id": "t058",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: Uma queda de mercado é comunicada sem jargão e com acolhime…",
+      "pt": "Uma queda de mercado é comunicada sem jargão e com acolhimento para o Iniciante. Com dados e contexto para o Crescimento. Diretamente ao ponto com acesso ao assessor para o Patrimônio. O fato é o mesmo. O ângulo muda completamente.",
+      "en": "A market drop is communicated without jargon and with support for the Beginner. With data and context for Growth. Directly to the point with advisor access for Wealth. The fact is the same. The angle changes completely."
+    },
+    {
+      "id": "t059",
+      "tipo": "texto",
+      "rotulo": "06: O ponto de partida · Texto: 06: O ponto de partida",
+      "pt": "06: O ponto de partida",
+      "en": "06: The starting point"
+    },
+    {
+      "id": "t060",
+      "tipo": "texto",
+      "rotulo": "06: O ponto de partida · Título: Uma régua única para tudo o que a Meridian escreve, dentro…",
+      "pt": "Uma régua única para tudo o que a Meridian escreve, dentro do Claude",
+      "en": "A single standard for everything Meridian writes, inside Claude"
+    },
+    {
+      "id": "t061",
+      "tipo": "texto",
+      "rotulo": "06: O ponto de partida · Parágrafo: A ideia era aproximar a avaliação da IA dos critérios usado…",
+      "pt": "A ideia era aproximar a avaliação da IA dos critérios usados pelo time de conteúdo, com base nas diretrizes de voz e tom e de comunicação.",
+      "en": "The idea was to bring the AI's evaluation closer to the criteria the content team uses, grounded in the voice and tone and communication guidelines."
+    },
+    {
+      "id": "t062",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: 07: O caminho",
+      "pt": "07: O caminho",
+      "en": "07: The path"
+    },
+    {
+      "id": "t063",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Título: Seis meses de preparo",
+      "pt": "Seis meses de preparo",
+      "en": "Six months of groundwork"
+    },
+    {
+      "id": "t064",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Parágrafo: De um teste de fim de semana a duas skills liberadas para o…",
+      "pt": "De um teste de fim de semana a duas skills liberadas para o time de Design.",
+      "en": "From a weekend experiment to two skills released to the Design team."
+    },
+    {
+      "id": "t065",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: mar",
+      "pt": "mar",
+      "en": "Mar"
+    },
+    {
+      "id": "t066",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: Origem",
+      "pt": "Origem",
+      "en": "Origin"
+    },
+    {
+      "id": "t067",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: abr",
+      "pt": "abr",
+      "en": "Apr"
+    },
+    {
+      "id": "t068",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: Protótipo",
+      "pt": "Protótipo",
+      "en": "Prototype"
+    },
+    {
+      "id": "t069",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: mai",
+      "pt": "mai",
+      "en": "May"
+    },
+    {
+      "id": "t070",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: Base",
+      "pt": "Base",
+      "en": "Knowledge base"
+    },
+    {
+      "id": "t071",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: jun a jul",
+      "pt": "jun a jul",
+      "en": "Jun to Jul"
+    },
+    {
+      "id": "t072",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: Copy Tester",
+      "pt": "Copy Tester",
+      "en": "Copy Tester"
+    },
+    {
+      "id": "t073",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: ago",
+      "pt": "ago",
+      "en": "Aug"
+    },
+    {
+      "id": "t074",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: Skills",
+      "pt": "Skills",
+      "en": "Skills"
+    },
+    {
+      "id": "t075",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: set",
+      "pt": "set",
+      "en": "Sep"
+    },
+    {
+      "id": "t076",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: Uso real",
+      "pt": "Uso real",
+      "en": "Real use"
+    },
+    {
+      "id": "t077",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: out",
+      "pt": "out",
+      "en": "Oct"
+    },
+    {
+      "id": "t078",
+      "tipo": "texto",
+      "rotulo": "07: O caminho · Texto: Lançamento",
+      "pt": "Lançamento",
+      "en": "Launch"
+    },
+    {
+      "id": "t079",
+      "tipo": "texto",
+      "rotulo": "08: Os testes · Texto: 08: Os testes",
+      "pt": "08: Os testes",
+      "en": "08: The tests"
+    },
+    {
+      "id": "t080",
+      "tipo": "texto",
+      "rotulo": "08: Os testes · Título: Antes de confiar no avaliador, testamos o avaliador",
+      "pt": "Antes de confiar no avaliador, testamos o avaliador",
+      "en": "Before trusting the evaluator, we tested the evaluator"
+    },
+    {
+      "id": "t081",
+      "tipo": "texto",
+      "rotulo": "08: Os testes · Texto: Textos reais",
+      "pt": "Textos reais",
+      "en": "Real copy"
+    },
+    {
+      "id": "t082",
+      "tipo": "texto",
+      "rotulo": "08: Os testes · Parágrafo: Avaliação de conteúdos de interface com critérios de Conten…",
+      "pt": "Avaliação de conteúdos de interface com critérios de Content Design.",
+      "en": "Evaluating interface copy against Content Design criteria."
+    },
+    {
+      "id": "t083",
+      "tipo": "texto",
+      "rotulo": "08: Os testes · Texto: O próprio bot",
+      "pt": "O próprio bot",
+      "en": "The bot itself"
+    },
+    {
+      "id": "t084",
+      "tipo": "texto",
+      "rotulo": "08: Os testes · Parágrafo: Investigação de como a IA avalia textos que ela mesma escre…",
+      "pt": "Investigação de como a IA avalia textos que ela mesma escreveu.",
+      "en": "Investigating how the AI evaluates copy it wrote itself."
+    },
+    {
+      "id": "t085",
+      "tipo": "texto",
+      "rotulo": "08: Os testes · Texto: O contexto",
+      "pt": "O contexto",
+      "en": "The context"
+    },
+    {
+      "id": "t086",
+      "tipo": "texto",
+      "rotulo": "08: Os testes · Parágrafo: Variação na forma do pedido para verificar sua influência n…",
+      "pt": "Variação na forma do pedido para verificar sua influência na avaliação.",
+      "en": "Varying how the request is phrased to check its influence on the evaluation."
+    },
+    {
+      "id": "t087",
+      "tipo": "texto",
+      "rotulo": "09: Como a skill trabalha · Texto: 09: Como a skill trabalha",
+      "pt": "09: Como a skill trabalha",
+      "en": "09: How the skill works"
+    },
+    {
+      "id": "t088",
+      "tipo": "texto",
+      "rotulo": "09: Como a skill trabalha · Título: A base são as diretrizes de conteúdo",
+      "pt": "A base são as diretrizes de conteúdo",
+      "en": "It all rests on the content guidelines"
+    },
+    {
+      "id": "t089",
+      "tipo": "texto",
+      "rotulo": "09: Como a skill trabalha · Texto: Entende o pedido",
+      "pt": "Entende o pedido",
+      "en": "Understands the request"
+    },
+    {
+      "id": "t090",
+      "tipo": "texto",
+      "rotulo": "09: Como a skill trabalha · Texto: Canal, público e objetivo orientam a escrita.",
+      "pt": "Canal, público e objetivo orientam a escrita.",
+      "en": "Channel, audience and goal guide the writing."
+    },
+    {
+      "id": "t091",
+      "tipo": "texto",
+      "rotulo": "09: Como a skill trabalha · Texto: Consulta a base",
+      "pt": "Consulta a base",
+      "en": "Checks the knowledge base"
+    },
+    {
+      "id": "t092",
+      "tipo": "texto",
+      "rotulo": "09: Como a skill trabalha · Texto: As diretrizes dão referência à criação e à revisão.",
+      "pt": "As diretrizes dão referência à criação e à revisão.",
+      "en": "The guidelines anchor both creation and review."
+    },
+    {
+      "id": "t093",
+      "tipo": "texto",
+      "rotulo": "09: Como a skill trabalha · Texto: Verifica restrições",
+      "pt": "Verifica restrições",
+      "en": "Checks constraints"
+    },
+    {
+      "id": "t094",
+      "tipo": "texto",
+      "rotulo": "09: Como a skill trabalha · Texto: As propostas consideram os limites da comunicação.",
+      "pt": "As propostas consideram os limites da comunicação.",
+      "en": "Proposals respect the boundaries of communication."
+    },
+    {
+      "id": "t095",
+      "tipo": "texto",
+      "rotulo": "09: Como a skill trabalha · Texto: Sugere alternativas",
+      "pt": "Sugere alternativas",
+      "en": "Suggests alternatives"
+    },
+    {
+      "id": "t096",
+      "tipo": "texto",
+      "rotulo": "09: Como a skill trabalha · Texto: As opções apoiam a avaliação e a decisão humana.",
+      "pt": "As opções apoiam a avaliação e a decisão humana.",
+      "en": "The options support evaluation and human decision-making."
+    },
+    {
+      "id": "t097",
+      "tipo": "texto",
+      "rotulo": "10: Lançamento · Texto: 10: Lançamento",
+      "pt": "10: Lançamento",
+      "en": "10: Launch"
+    },
+    {
+      "id": "t098",
+      "tipo": "texto",
+      "rotulo": "10: Lançamento · Texto: Liberado para o time de Design",
+      "pt": "Liberado para o time de Design",
+      "en": "Released to the Design team"
+    },
+    {
+      "id": "t099",
+      "tipo": "texto",
+      "rotulo": "10: Lançamento · Texto: para escrever do zero: push, e-mail, SMS, banner, microcopy…",
+      "pt": "para escrever do zero: push, e-mail, SMS, banner, microcopy, CTA e campanha.",
+      "en": "for writing from scratch: push, email, SMS, banner, microcopy, CTA and campaigns."
+    },
+    {
+      "id": "t100",
+      "tipo": "texto",
+      "rotulo": "10: Lançamento · Texto: para avaliar e melhorar um texto que já existe, com nota po…",
+      "pt": "para avaliar e melhorar um texto que já existe, com nota por critério e três versões.",
+      "en": "for evaluating and improving existing copy, with a score per criterion and three versions."
+    },
+    {
+      "id": "t101",
+      "tipo": "texto",
+      "rotulo": "10: Lançamento · Parágrafo: Como chegou até aqui: estruturação da base, desenvolvimento…",
+      "pt": "Como chegou até aqui: estruturação da base, desenvolvimento das skills e refinamento com testes e uso real. No trabalho do time, são duas frentes no Claude: apoio à criação e à revisão de conteúdo.",
+      "en": "How it got here: structuring the knowledge base, building the skills and refining them through tests and real use. In the team's day to day, that means two fronts in Claude: support for creating and for reviewing content."
+    },
+    {
+      "id": "t102",
+      "tipo": "texto",
+      "rotulo": "11: Aprendizados · Texto: 11: Aprendizados",
+      "pt": "11: Aprendizados",
+      "en": "11: Learnings"
+    },
+    {
+      "id": "t103",
+      "tipo": "texto",
+      "rotulo": "11: Aprendizados · Texto: Estruturar a base",
+      "pt": "Estruturar a base",
+      "en": "Structuring the base"
+    },
+    {
+      "id": "t104",
+      "tipo": "texto",
+      "rotulo": "11: Aprendizados · Parágrafo: Transformar diretrizes em instruções exigiu definir como a…",
+      "pt": "Transformar diretrizes em instruções exigiu definir como a IA deveria aplicar os critérios de conteúdo. Os testes de qualidade e viés ajudaram a avaliar o próprio avaliador antes de ampliar o uso.",
+      "en": "Turning guidelines into instructions required defining how the AI should apply content criteria. Quality and bias tests helped evaluate the evaluator itself before expanding its use."
+    },
+    {
+      "id": "t105",
+      "tipo": "texto",
+      "rotulo": "11: Aprendizados · Texto: Testar o comportamento",
+      "pt": "Testar o comportamento",
+      "en": "Testing the behavior"
+    },
+    {
+      "id": "t106",
+      "tipo": "texto",
+      "rotulo": "11: Aprendizados · Parágrafo: O uso real também faz parte da construção. Cada situação tr…",
+      "pt": "O uso real também faz parte da construção. Cada situação trouxe insumos para refinar as skills.",
+      "en": "Real use is part of the building, too. Every situation brought input to refine the skills."
+    },
+    {
+      "id": "t107",
+      "tipo": "texto",
+      "rotulo": "10: Lançamento · Texto: /criacao-de-conteudo",
+      "pt": "/criacao-de-conteudo",
+      "en": "/criacao-de-conteudo"
+    },
+    {
+      "id": "t108",
+      "tipo": "texto",
+      "rotulo": "10: Lançamento · Texto: /revisao-de-conteudo",
+      "pt": "/revisao-de-conteudo",
+      "en": "/revisao-de-conteudo"
+    }
+  ]
 }

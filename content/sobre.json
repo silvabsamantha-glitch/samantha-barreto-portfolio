@@ -1,32 +1,849 @@
 {
   "hero": {
     "roles": [
-      { "pt": "Content Designer", "en": "Content Designer" },
-      { "pt": "Conversational AI Designer", "en": "Conversational AI Designer" },
-      { "pt": "Designer Conversacional", "en": "Conversational Designer" },
-      { "pt": "IA Generativa · Fintech · 6+ anos", "en": "Generative AI · Fintech · 6+ years" }
+      {
+        "pt": "Content Designer",
+        "en": "Content Designer"
+      },
+      {
+        "pt": "Conversational AI Designer",
+        "en": "Conversational AI Designer"
+      },
+      {
+        "pt": "Designer Conversacional",
+        "en": "Conversational Designer"
+      },
+      {
+        "pt": "IA Generativa · Fintech · 6+ anos",
+        "en": "Generative AI · Fintech · 6+ years"
+      }
     ],
-    "bio": { "pt": "Apaixonada por tecnologia, escrita e por tudo que envolve gente de verdade. Minha especialidade está na interseção entre <strong>linguagem, comportamento e dados</strong>. É ali que eu desenho experiências que fazem sentido, que fluem e que não precisam ser explicadas duas vezes.", "en": "Passionate about technology, writing, and everything that involves real people. My specialty lies at the intersection of <strong>language, behavior, and data</strong>. That's where I design experiences that make sense, that flow, and that don't need to be explained twice." },
-    "location": { "pt": "Diadema, SP · Brasil", "en": "Diadema, SP · Brazil" },
-    "languages": { "pt": "Português nativo · Inglês fluente C2 · Espanhol intermediário", "en": "Native Portuguese · Fluent English C2 · Intermediate Spanish" }
+    "bio": {
+      "pt": "Apaixonada por tecnologia, escrita e por tudo que envolve gente de verdade. Minha especialidade está na interseção entre <strong>linguagem, comportamento e dados</strong>. É ali que eu desenho experiências que fazem sentido, que fluem e que não precisam ser explicadas duas vezes.",
+      "en": "Passionate about technology, writing, and everything that involves real people. My specialty lies at the intersection of <strong>language, behavior, and data</strong>. That's where I design experiences that make sense, that flow, and that don't need to be explained twice."
+    },
+    "location": {
+      "pt": "Diadema, SP · Brasil",
+      "en": "Diadema, SP · Brazil"
+    },
+    "languages": {
+      "pt": "Português nativo · Inglês fluente C2 · Espanhol intermediário",
+      "en": "Native Portuguese · Fluent English C2 · Intermediate Spanish"
+    }
   },
   "interests": {
-    "para1": { "pt": "Gatos, cachorros e qualquer animal que apareça. True crime e psicologia como formas de entender comportamento humano. Astrologia e astronomia, o micro e o macro do universo me fascinam igualmente.", "en": "Cats, dogs, and any animal that shows up. True crime and psychology as ways to understand human behavior. Astrology and astronomy, the micro and macro of the universe fascinate me equally." },
-    "para2": { "pt": "Viagens, Pilates, poesia, misticismo, espiritualidade e autoconhecimento. Acredito que entender a si mesma é o caminho mais curto para entender qualquer usuário.", "en": "Travel, Pilates, poetry, mysticism, spirituality, and self-knowledge. I believe that understanding yourself is the shortest path to understanding any user." },
+    "para1": {
+      "pt": "Gatos, cachorros e qualquer animal que apareça. True crime e psicologia como formas de entender comportamento humano. Astrologia e astronomia, o micro e o macro do universo me fascinam igualmente.",
+      "en": "Cats, dogs, and any animal that shows up. True crime and psychology as ways to understand human behavior. Astrology and astronomy, the micro and macro of the universe fascinate me equally."
+    },
+    "para2": {
+      "pt": "Viagens, Pilates, poesia, misticismo, espiritualidade e autoconhecimento. Acredito que entender a si mesma é o caminho mais curto para entender qualquer usuário.",
+      "en": "Travel, Pilates, poetry, mysticism, spirituality, and self-knowledge. I believe that understanding yourself is the shortest path to understanding any user."
+    },
     "pills": [
-      { "pt": "🐱 Gatos", "en": "🐱 Cats" },
-      { "pt": "🐶 Cachorros", "en": "🐶 Dogs" },
-      { "pt": "🔍 True Crime", "en": "🔍 True Crime" },
-      { "pt": "🧠 Psicologia", "en": "🧠 Psychology" },
-      { "pt": "♈ Astrologia", "en": "♈ Astrology" },
-      { "pt": "🌌 Astronomia", "en": "🌌 Astronomy" },
-      { "pt": "✈️ Viagens", "en": "✈️ Travel" },
-      { "pt": "🧘 Pilates", "en": "🧘 Pilates" },
-      { "pt": "📖 Poesia", "en": "📖 Poetry" },
-      { "pt": "🔮 Misticismo", "en": "🔮 Mysticism" },
-      { "pt": "🌿 Espiritualidade", "en": "🌿 Spirituality" },
-      { "pt": "🪞 Autoconhecimento", "en": "🪞 Self-knowledge" },
-      { "pt": "♾️ Autismo", "en": "♾️ Autism" }
+      {
+        "pt": "🐱 Gatos",
+        "en": "🐱 Cats"
+      },
+      {
+        "pt": "🐶 Cachorros",
+        "en": "🐶 Dogs"
+      },
+      {
+        "pt": "🔍 True Crime",
+        "en": "🔍 True Crime"
+      },
+      {
+        "pt": "🧠 Psicologia",
+        "en": "🧠 Psychology"
+      },
+      {
+        "pt": "♈ Astrologia",
+        "en": "♈ Astrology"
+      },
+      {
+        "pt": "🌌 Astronomia",
+        "en": "🌌 Astronomy"
+      },
+      {
+        "pt": "✈️ Viagens",
+        "en": "✈️ Travel"
+      },
+      {
+        "pt": "🧘 Pilates",
+        "en": "🧘 Pilates"
+      },
+      {
+        "pt": "📖 Poesia",
+        "en": "📖 Poetry"
+      },
+      {
+        "pt": "🔮 Misticismo",
+        "en": "🔮 Mysticism"
+      },
+      {
+        "pt": "🌿 Espiritualidade",
+        "en": "🌿 Spirituality"
+      },
+      {
+        "pt": "🪞 Autoconhecimento",
+        "en": "🪞 Self-knowledge"
+      },
+      {
+        "pt": "♾️ Autismo",
+        "en": "♾️ Autism"
+      }
     ]
-  }
+  },
+  "textos": [
+    {
+      "id": "t001",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Título principal: Sobre mim",
+      "pt": "Sobre mim",
+      "en": "About me"
+    },
+    {
+      "id": "t002",
+      "tipo": "texto",
+      "rotulo": "Experiência · Título: Experiência",
+      "pt": "Experiência",
+      "en": "Experience"
+    },
+    {
+      "id": "t003",
+      "tipo": "texto",
+      "rotulo": "Experiência · Parágrafo: Onde trabalhei e o que fiz em cada lugar.",
+      "pt": "Onde trabalhei e o que fiz em cada lugar.",
+      "en": "Where I've worked and what I did at each place."
+    },
+    {
+      "id": "t004",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Título: Habilidades",
+      "pt": "Habilidades",
+      "en": "Skills"
+    },
+    {
+      "id": "t005",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Parágrafo: Com o que eu trabalho no dia a dia.",
+      "pt": "Com o que eu trabalho no dia a dia.",
+      "en": "What I work with day to day."
+    },
+    {
+      "id": "t006",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Conversacional",
+      "pt": "Conversacional",
+      "en": "Conversational"
+    },
+    {
+      "id": "t007",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Chatbot, NLP e Intents, NLU, NLG, Fluxos",
+      "pt": "Chatbot, NLP e Intents, NLU, NLG, Fluxos",
+      "en": "Chatbot, NLP and Intents, NLU, NLG, Flows"
+    },
+    {
+      "id": "t008",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: IA Generativa",
+      "pt": "IA Generativa",
+      "en": "Generative AI"
+    },
+    {
+      "id": "t009",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Engenharia de Prompt, Base de conhecimento (KB), LLM, Curad…",
+      "pt": "Engenharia de Prompt, Base de conhecimento (KB), LLM, Curadoria",
+      "en": "Prompt Engineering, Knowledge Base (KB), LLM, Curation"
+    },
+    {
+      "id": "t010",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: UX Writing",
+      "pt": "UX Writing",
+      "en": "UX Writing"
+    },
+    {
+      "id": "t011",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Microcopy, Tom de Voz, Personas, Guidelines",
+      "pt": "Microcopy, Tom de Voz, Personas, Guidelines",
+      "en": "Microcopy, Tone of Voice, Personas, Guidelines"
+    },
+    {
+      "id": "t012",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Pesquisa",
+      "pt": "Pesquisa",
+      "en": "Research"
+    },
+    {
+      "id": "t013",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Entrevistas, Card Sorting, Testes de conteúdo, CSAT",
+      "pt": "Entrevistas, Card Sorting, Testes de conteúdo, CSAT",
+      "en": "Interviews, Card Sorting, Content testing, CSAT"
+    },
+    {
+      "id": "t014",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Métricas",
+      "pt": "Métricas",
+      "en": "Metrics"
+    },
+    {
+      "id": "t015",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: KPIs, Teste A/B, Análise de dados, Retenção",
+      "pt": "KPIs, Teste A/B, Análise de dados, Retenção",
+      "en": "KPIs, A/B Testing, Data analysis, Retention"
+    },
+    {
+      "id": "t016",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Metodologias",
+      "pt": "Metodologias",
+      "en": "Methodologies"
+    },
+    {
+      "id": "t017",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Scrum, Agile, Kanban, Content First, Estratégia de Conteúdo…",
+      "pt": "Scrum, Agile, Kanban, Content First, Estratégia de Conteúdo, Design de Tom e Voz, Design Conversacional",
+      "en": "Scrum, Agile, Kanban, Content First, Content Strategy, Tone of Voice Design, Conversational Design"
+    },
+    {
+      "id": "t018",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Idiomas",
+      "pt": "Idiomas",
+      "en": "Languages"
+    },
+    {
+      "id": "t019",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Português nativo, Inglês fluente, Espanhol intermediário",
+      "pt": "Português nativo, Inglês fluente, Espanhol intermediário",
+      "en": "Native Portuguese, Fluent English, Intermediate Spanish"
+    },
+    {
+      "id": "t020",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Subtítulo: Ferramentas",
+      "pt": "Ferramentas",
+      "en": "Tools"
+    },
+    {
+      "id": "t021",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Parágrafo: O que uso no dia a dia para pesquisar, desenhar, documentar…",
+      "pt": "O que uso no dia a dia para pesquisar, desenhar, documentar e acompanhar entregas.",
+      "en": "What I use every day to research, design, document and track deliverables."
+    },
+    {
+      "id": "t022",
+      "tipo": "texto",
+      "rotulo": "Fora do trabalho · Parágrafo: Fora do trabalho",
+      "pt": "Fora do trabalho",
+      "en": "Outside work"
+    },
+    {
+      "id": "t023",
+      "tipo": "texto",
+      "rotulo": "O que me move além das palavras. · Título: O que me move além das palavras.",
+      "pt": "O que me move além das palavras.",
+      "en": "What moves me beyond words."
+    },
+    {
+      "id": "t024",
+      "tipo": "label",
+      "rotulo": "O que me move além das palavras. · Rótulo para leitor de tela: Interesses",
+      "pt": "Interesses",
+      "en": "Interests"
+    },
+    {
+      "id": "t025",
+      "tipo": "texto",
+      "rotulo": "Formação · Parágrafo: Formação",
+      "pt": "Formação",
+      "en": "Education"
+    },
+    {
+      "id": "t026",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Título: Sempre aprendendo.",
+      "pt": "Sempre aprendendo.",
+      "en": "Always learning."
+    },
+    {
+      "id": "t027",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Pós-Graduação em UX Design",
+      "pt": "Pós-Graduação em UX Design",
+      "en": "Postgraduate in UX Design"
+    },
+    {
+      "id": "t028",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Universidade Presbiteriana Mackenzie · jan 2025, em andamen…",
+      "pt": "Universidade Presbiteriana Mackenzie · jan 2025, em andamento",
+      "en": "Mackenzie Presbyterian University · Jan 2025, ongoing"
+    },
+    {
+      "id": "t029",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Em andamento",
+      "pt": "Em andamento",
+      "en": "Ongoing"
+    },
+    {
+      "id": "t030",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Digital Product Design",
+      "pt": "Digital Product Design",
+      "en": "Digital Product Design"
+    },
+    {
+      "id": "t031",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Tera · em andamento",
+      "pt": "Tera · em andamento",
+      "en": "Tera · ongoing"
+    },
+    {
+      "id": "t032",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Em andamento",
+      "pt": "Em andamento",
+      "en": "Ongoing"
+    },
+    {
+      "id": "t033",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: ComunicaSimples: Escrita e Comunicação",
+      "pt": "ComunicaSimples: Escrita e Comunicação",
+      "en": "ComunicaSimples: Writing and Communication"
+    },
+    {
+      "id": "t034",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Heloísa Fischer · em andamento",
+      "pt": "Heloísa Fischer · em andamento",
+      "en": "Heloísa Fischer · ongoing"
+    },
+    {
+      "id": "t035",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Em andamento",
+      "pt": "Em andamento",
+      "en": "Ongoing"
+    },
+    {
+      "id": "t036",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: UX Writing",
+      "pt": "UX Writing",
+      "en": "UX Writing"
+    },
+    {
+      "id": "t037",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Mergo · 2019",
+      "pt": "Mergo · 2019",
+      "en": "Mergo · 2019"
+    },
+    {
+      "id": "t038",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Concluído",
+      "pt": "Concluído",
+      "en": "Completed"
+    },
+    {
+      "id": "t039",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Comunicação Social: Publicidade e Propaganda",
+      "pt": "Comunicação Social: Publicidade e Propaganda",
+      "en": "Social Communication: Advertising and Propaganda"
+    },
+    {
+      "id": "t040",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: FAM, Faculdade das Américas · 2016/2019",
+      "pt": "FAM, Faculdade das Américas · 2016/2019",
+      "en": "FAM, College of the Americas · 2016/2019"
+    },
+    {
+      "id": "t041",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Concluído",
+      "pt": "Concluído",
+      "en": "Completed"
+    },
+    {
+      "id": "t042",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Subtítulo: Credenciais e aprendizados formais",
+      "pt": "Credenciais e aprendizados formais",
+      "en": "Credentials and formal learning"
+    },
+    {
+      "id": "t043",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: EF SET English Certificate C2 Proficient",
+      "pt": "EF SET English Certificate C2 Proficient",
+      "en": "EF SET English Certificate C2 Proficient"
+    },
+    {
+      "id": "t044",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: mar 2024",
+      "pt": "mar 2024",
+      "en": "Mar 2024"
+    },
+    {
+      "id": "t045",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Enterprise Design Thinking Practitioner",
+      "pt": "Enterprise Design Thinking Practitioner",
+      "en": "Enterprise Design Thinking Practitioner"
+    },
+    {
+      "id": "t046",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: mai 2021",
+      "pt": "mai 2021",
+      "en": "May 2021"
+    },
+    {
+      "id": "t047",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Advancing Accessibility",
+      "pt": "Advancing Accessibility",
+      "en": "Advancing Accessibility"
+    },
+    {
+      "id": "t048",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: abr 2023",
+      "pt": "abr 2023",
+      "en": "Apr 2023"
+    },
+    {
+      "id": "t049",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Design & UX Essentials",
+      "pt": "Design & UX Essentials",
+      "en": "Design & UX Essentials"
+    },
+    {
+      "id": "t050",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: jan 2023",
+      "pt": "jan 2023",
+      "en": "Jan 2023"
+    },
+    {
+      "id": "t051",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: iOS Design Essentials",
+      "pt": "iOS Design Essentials",
+      "en": "iOS Design Essentials"
+    },
+    {
+      "id": "t052",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: abr 2023",
+      "pt": "abr 2023",
+      "en": "Apr 2023"
+    },
+    {
+      "id": "t053",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Comunicação e Oratória",
+      "pt": "Comunicação e Oratória",
+      "en": "Communication and Public Speaking"
+    },
+    {
+      "id": "t054",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: ago 2023",
+      "pt": "ago 2023",
+      "en": "Aug 2023"
+    },
+    {
+      "id": "t055",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Inteligência Emocional 2.0",
+      "pt": "Inteligência Emocional 2.0",
+      "en": "Emotional Intelligence 2.0"
+    },
+    {
+      "id": "t056",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: ago 2023",
+      "pt": "ago 2023",
+      "en": "Aug 2023"
+    },
+    {
+      "id": "t057",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Watson Assistant Foundations",
+      "pt": "Watson Assistant Foundations",
+      "en": "Watson Assistant Foundations"
+    },
+    {
+      "id": "t058",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: abr 2021",
+      "pt": "abr 2021",
+      "en": "Apr 2021"
+    },
+    {
+      "id": "t059",
+      "tipo": "texto",
+      "rotulo": "Causas · Parágrafo: Causas",
+      "pt": "Causas",
+      "en": "Causes"
+    },
+    {
+      "id": "t060",
+      "tipo": "texto",
+      "rotulo": "O que importa além do trabalho. · Título: O que importa além do trabalho.",
+      "pt": "O que importa além do trabalho.",
+      "en": "What matters beyond work."
+    },
+    {
+      "id": "t061",
+      "tipo": "texto",
+      "rotulo": "O que importa além do trabalho. · Item: Bem-estar Animal",
+      "pt": "Bem-estar Animal",
+      "en": "Animal Welfare"
+    },
+    {
+      "id": "t062",
+      "tipo": "texto",
+      "rotulo": "O que importa além do trabalho. · Item: Artes e Cultura",
+      "pt": "Artes e Cultura",
+      "en": "Arts and Culture"
+    },
+    {
+      "id": "t063",
+      "tipo": "texto",
+      "rotulo": "O que importa além do trabalho. · Item: Direitos Civis",
+      "pt": "Direitos Civis",
+      "en": "Civil Rights"
+    },
+    {
+      "id": "t064",
+      "tipo": "texto",
+      "rotulo": "O que importa além do trabalho. · Item: Educação",
+      "pt": "Educação",
+      "en": "Education"
+    },
+    {
+      "id": "t065",
+      "tipo": "texto",
+      "rotulo": "O que importa além do trabalho. · Item: Meio Ambiente",
+      "pt": "Meio Ambiente",
+      "en": "Environment"
+    },
+    {
+      "id": "t066",
+      "tipo": "texto",
+      "rotulo": "O que importa além do trabalho. · Item: Saúde",
+      "pt": "Saúde",
+      "en": "Health"
+    },
+    {
+      "id": "t067",
+      "tipo": "texto",
+      "rotulo": "O que importa além do trabalho. · Item: Direitos Humanos",
+      "pt": "Direitos Humanos",
+      "en": "Human Rights"
+    },
+    {
+      "id": "t068",
+      "tipo": "texto",
+      "rotulo": "O que importa além do trabalho. · Item: Tecnologia e Ciência",
+      "pt": "Tecnologia e Ciência",
+      "en": "Technology and Science"
+    },
+    {
+      "id": "t069",
+      "tipo": "texto",
+      "rotulo": "O que importa além do trabalho. · Item: Empoderamento Econômico",
+      "pt": "Empoderamento Econômico",
+      "en": "Economic Empowerment"
+    },
+    {
+      "id": "t070",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Título: O que dizem sobre trabalhar comigo",
+      "pt": "O que dizem sobre trabalhar comigo",
+      "en": "What people say about working with me"
+    },
+    {
+      "id": "t071",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Os depoimentos abaixo estão em português, no idioma em que…",
+      "pt": "Os depoimentos abaixo estão em português, no idioma em que foram escritos originalmente.",
+      "en": "The testimonials below are kept in Portuguese, the language in which they were originally written."
+    },
+    {
+      "id": "t072",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Designer de IA Conversacional, Knowledge Engineer, Content…",
+      "pt": "Designer de IA Conversacional, Knowledge Engineer, Content Ops",
+      "en": "Conversational AI Designer, Knowledge Engineer, Content Ops"
+    },
+    {
+      "id": "t073",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Quase 3 anos no mesmo time",
+      "pt": "Quase 3 anos no mesmo time",
+      "en": "Nearly 3 years on the same team"
+    },
+    {
+      "id": "t074",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Link: Ver perfil de Elísia Amaral no LinkedIn",
+      "pt": "Ver perfil de Elísia Amaral no LinkedIn",
+      "en": "View Elísia Amaral's LinkedIn profile"
+    },
+    {
+      "id": "t075",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Content Designer Sênior, Product Designer, Design Conversac…",
+      "pt": "Content Designer Sênior, Product Designer, Design Conversacional",
+      "en": "Senior Content Designer, Product Designer, Conversational Design"
+    },
+    {
+      "id": "t076",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Trabalhou no mesmo time",
+      "pt": "Trabalhou no mesmo time",
+      "en": "Worked on the same team"
+    },
+    {
+      "id": "t077",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Link: Ver perfil de Karina Miguel no LinkedIn",
+      "pt": "Ver perfil de Karina Miguel no LinkedIn",
+      "en": "View Karina Miguel's LinkedIn profile"
+    },
+    {
+      "id": "t078",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Coordenadora de Projetos de TI, PMO, Project Manager",
+      "pt": "Coordenadora de Projetos de TI, PMO, Project Manager",
+      "en": "IT Project Coordinator, PMO, Project Manager"
+    },
+    {
+      "id": "t079",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Supervisionou a Samantha diretamente",
+      "pt": "Supervisionou a Samantha diretamente",
+      "en": "Directly supervised Samantha"
+    },
+    {
+      "id": "t080",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Link: Ver perfil de Valéria Azevedo da Silveira no LinkedIn",
+      "pt": "Ver perfil de Valéria Azevedo da Silveira no LinkedIn",
+      "en": "View Valéria Azevedo da Silveira's LinkedIn profile"
+    },
+    {
+      "id": "t081",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Líder de Design de Conteúdo em grande banco",
+      "pt": "Líder de Design de Conteúdo em grande banco",
+      "en": "Content Design Lead at a major bank"
+    },
+    {
+      "id": "t082",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Trabalhou no mesmo time",
+      "pt": "Trabalhou no mesmo time",
+      "en": "Worked on the same team"
+    },
+    {
+      "id": "t083",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Link: Ver perfil de Elisa Ribeiro no LinkedIn",
+      "pt": "Ver perfil de Elisa Ribeiro no LinkedIn",
+      "en": "View Elisa Ribeiro's LinkedIn profile"
+    },
+    {
+      "id": "t084",
+      "tipo": "texto",
+      "rotulo": "Vamos construir algo juntos? · Título: Vamos construir algo juntos?",
+      "pt": "Vamos construir algo <em>juntos</em>?",
+      "en": "Let's build something <em>together</em>?"
+    },
+    {
+      "id": "t085",
+      "tipo": "texto",
+      "rotulo": "Vamos construir algo juntos? · Parágrafo: Atualmente na Avenue Securities. Aberta a freelas e convers…",
+      "pt": "Atualmente na Avenue Securities. Aberta a freelas e conversas sobre Content Design, Design Conversacional e IA Generativa.",
+      "en": "Currently at Avenue Securities. Open to freelance work and conversations about Content Design, Conversational Design, and Generative AI."
+    },
+    {
+      "id": "t086",
+      "tipo": "texto",
+      "rotulo": "Experiência · Texto: 2025 –",
+      "pt": "2025 –",
+      "en": "2025 –"
+    },
+    {
+      "id": "t087",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Figma",
+      "pt": "Figma",
+      "en": "Figma"
+    },
+    {
+      "id": "t088",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Miro",
+      "pt": "Miro",
+      "en": "Miro"
+    },
+    {
+      "id": "t089",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Jira",
+      "pt": "Jira",
+      "en": "Jira"
+    },
+    {
+      "id": "t090",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Confluence",
+      "pt": "Confluence",
+      "en": "Confluence"
+    },
+    {
+      "id": "t091",
+      "tipo": "texto",
+      "rotulo": "Habilidades · Texto: Salesforce",
+      "pt": "Salesforce",
+      "en": "Salesforce"
+    },
+    {
+      "id": "t092",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: EF Standard English Test",
+      "pt": "EF Standard English Test",
+      "en": "EF Standard English Test"
+    },
+    {
+      "id": "t093",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: IBM",
+      "pt": "IBM",
+      "en": "IBM"
+    },
+    {
+      "id": "t094",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: IBM",
+      "pt": "IBM",
+      "en": "IBM"
+    },
+    {
+      "id": "t095",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: IBM",
+      "pt": "IBM",
+      "en": "IBM"
+    },
+    {
+      "id": "t096",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: IBM",
+      "pt": "IBM",
+      "en": "IBM"
+    },
+    {
+      "id": "t097",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Conquer",
+      "pt": "Conquer",
+      "en": "Conquer"
+    },
+    {
+      "id": "t098",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: Conquer",
+      "pt": "Conquer",
+      "en": "Conquer"
+    },
+    {
+      "id": "t099",
+      "tipo": "texto",
+      "rotulo": "Sempre aprendendo. · Texto: IBM",
+      "pt": "IBM",
+      "en": "IBM"
+    },
+    {
+      "id": "t100",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: “Trabalhamos por quase 3 anos em projetos de chatbots, e el…",
+      "pt": "“Trabalhamos por quase 3 anos em projetos de chatbots, e ela sempre deu o melhor em todas as entregas, focando na centralidade no cliente, na solução de problemas e no aprendizado contínuo. Além de ótima UX Writer, ajuda muito também na frente de UX Research.”",
+      "en": "“Trabalhamos por quase 3 anos em projetos de chatbots, e ela sempre deu o melhor em todas as entregas, focando na centralidade no cliente, na solução de problemas e no aprendizado contínuo. Além de ótima UX Writer, ajuda muito também na frente de UX Research.”"
+    },
+    {
+      "id": "t101",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Elísia Amaral",
+      "pt": "Elísia Amaral",
+      "en": "Elísia Amaral"
+    },
+    {
+      "id": "t102",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: “Samantha é uma profissional dedicada e comprometida com as…",
+      "pt": "“Samantha é uma profissional dedicada e comprometida com as suas entregas. Se envolvia na jornada das pessoas usuárias de ponta a ponta, identificando pontos de dor e melhorias para os fluxos. Além disso, estava envolvida na construção de conteúdos consistentes, simples e acessíveis.”",
+      "en": "“Samantha é uma profissional dedicada e comprometida com as suas entregas. Se envolvia na jornada das pessoas usuárias de ponta a ponta, identificando pontos de dor e melhorias para os fluxos. Além disso, estava envolvida na construção de conteúdos consistentes, simples e acessíveis.”"
+    },
+    {
+      "id": "t103",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Karina Miguel",
+      "pt": "Karina Miguel",
+      "en": "Karina Miguel"
+    },
+    {
+      "id": "t104",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: “Super recomendo essa profissional comprometida, responsáve…",
+      "pt": "“Super recomendo essa profissional comprometida, responsável, esforçada, organizada e que possui grande agilidade em suas entregas. Além de todos os elogios profissionais, ela consegue cativar a todos por onde passa.”",
+      "en": "“Super recomendo essa profissional comprometida, responsável, esforçada, organizada e que possui grande agilidade em suas entregas. Além de todos os elogios profissionais, ela consegue cativar a todos por onde passa.”"
+    },
+    {
+      "id": "t105",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Valéria Azevedo da Silveira",
+      "pt": "Valéria Azevedo da Silveira",
+      "en": "Valéria Azevedo da Silveira"
+    },
+    {
+      "id": "t106",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: “Trabalhar com a Samy é incrível, ela é uma pessoa muito de…",
+      "pt": "“Trabalhar com a Samy é incrível, ela é uma pessoa muito dedicada e topa qualquer desafio. Aprende super rápido e busca melhorar todos os dias, além de sempre pensar no que é melhor para os nossos clientes.”",
+      "en": "“Trabalhar com a Samy é incrível, ela é uma pessoa muito dedicada e topa qualquer desafio. Aprende super rápido e busca melhorar todos os dias, além de sempre pensar no que é melhor para os nossos clientes.”"
+    },
+    {
+      "id": "t107",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Elisa Ribeiro",
+      "pt": "Elisa Ribeiro",
+      "en": "Elisa Ribeiro"
+    }
+  ]
 }
