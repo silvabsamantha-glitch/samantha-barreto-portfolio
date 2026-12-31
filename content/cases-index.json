@@ -8,5 +8,469 @@
       "pt": "Todos os projetos em que trabalhei e sigo trabalhando, pessoais e profissionais, tudo aqui.",
       "en": "Every project I've worked on and still do, personal and professional. It's all here."
     }
-  }
+  },
+  "textos": [
+    {
+      "id": "t001",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Parágrafo: Acervo completo",
+      "pt": "Acervo completo",
+      "en": "Full archive"
+    },
+    {
+      "id": "t002",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Trabalho profissional",
+      "pt": "Trabalho profissional",
+      "en": "Professional work"
+    },
+    {
+      "id": "t003",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Case 01 · Personalidade & Tom de Voz",
+      "pt": "Case 01 · Personalidade & Tom de Voz",
+      "en": "Case 01 · Personality & Tone of Voice"
+    },
+    {
+      "id": "t004",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: grande instituição financeira nacional · 2020/2022",
+      "pt": "grande instituição financeira nacional · 2020/2022",
+      "en": "leading national financial institution · 2020/2022"
+    },
+    {
+      "id": "t005",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Subtítulo: Quando uma mudança de tom gerou 64% mais conversas",
+      "pt": "Quando uma mudança de tom gerou 64% mais conversas",
+      "en": "When a change in tone led to 64% more conversations"
+    },
+    {
+      "id": "t006",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Parágrafo: +600 colaboradores ouvidos, 40h de testes de conteúdo, 24h…",
+      "pt": "+600 colaboradores ouvidos, 40h de testes de conteúdo, 24h de Design Sprint. Do zero à personalidade que mudou os números do bot.",
+      "en": "+600 employees interviewed, 40h of content testing, 24h of Design Sprint. From scratch to a personality that changed the bot's numbers."
+    },
+    {
+      "id": "t007",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: +64%",
+      "pt": "+64%",
+      "en": "+64%"
+    },
+    {
+      "id": "t008",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: conversas",
+      "pt": "conversas",
+      "en": "conversations"
+    },
+    {
+      "id": "t009",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: +25%",
+      "pt": "+25%",
+      "en": "+25%"
+    },
+    {
+      "id": "t010",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: atend. digital",
+      "pt": "atend. digital",
+      "en": "digital support"
+    },
+    {
+      "id": "t011",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Case 02 · Alta pressão",
+      "pt": "Case 02 · Alta pressão",
+      "en": "Case 02 · High pressure"
+    },
+    {
+      "id": "t012",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: grande instituição financeira nacional · 2020/2022",
+      "pt": "grande instituição financeira nacional · 2020/2022",
+      "en": "leading national financial institution · 2020/2022"
+    },
+    {
+      "id": "t013",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Subtítulo: Projetando para quem usa e para quem observa",
+      "pt": "Projetando para quem usa e para quem observa",
+      "en": "Designing for the user and the person watching"
+    },
+    {
+      "id": "t014",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Parágrafo: O cliente está na frente do gerente. Cada segundo conta. Pr…",
+      "pt": "O cliente está na frente do gerente. Cada segundo conta. Projetei um assistente para funcionar exatamente nesse contexto.",
+      "en": "Chatbot for branch managers with the customer right in front. High-pressure context changes everything in conversational design."
+    },
+    {
+      "id": "t015",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Conversational Design",
+      "pt": "Conversational Design",
+      "en": "Conversational Design"
+    },
+    {
+      "id": "t016",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Case 03 · Content First",
+      "pt": "Case 03 · Content First",
+      "en": "Case 03 · Content First"
+    },
+    {
+      "id": "t017",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: grande instituição financeira nacional · 2020/2022",
+      "pt": "grande instituição financeira nacional · 2020/2022",
+      "en": "leading national financial institution · 2020/2022"
+    },
+    {
+      "id": "t018",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Subtítulo: O produto ainda não existia. A conversa já.",
+      "pt": "O produto ainda não existia. A conversa já.",
+      "en": "The product didn't exist yet. The conversation did."
+    },
+    {
+      "id": "t019",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Parágrafo: Novo assistente de seguros. Antes de qualquer tela, definim…",
+      "pt": "Novo assistente de seguros. Antes de qualquer tela, definimos intenção, resultado esperado e encenamos a conversa.",
+      "en": "New insurance assistant designed before any screen: intention, expected outcome, enactment, and journey."
+    },
+    {
+      "id": "t020",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Content First",
+      "pt": "Content First",
+      "en": "Content First"
+    },
+    {
+      "id": "t021",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Novo Bot",
+      "pt": "Novo Bot",
+      "en": "New Bot"
+    },
+    {
+      "id": "t022",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Case 04 · API & Jornada",
+      "pt": "Case 04 · API & Jornada",
+      "en": "Case 04 · API & Jornada"
+    },
+    {
+      "id": "t023",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: grande instituição financeira nacional · 2020/2022",
+      "pt": "grande instituição financeira nacional · 2020/2022",
+      "en": "leading national financial institution · 2020/2022"
+    },
+    {
+      "id": "t024",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Subtítulo: A pergunta que o bot não respondia",
+      "pt": "A pergunta que o bot não respondia",
+      "en": "The question the bot couldn't answer"
+    },
+    {
+      "id": "t025",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Parágrafo: O cliente perguntava quando chega o cartão, não qual é o pr…",
+      "pt": "O cliente perguntava quando chega o cartão, não qual é o prazo. Três caminhos de solução, com e sem API.",
+      "en": "The customer asked when the card arrives, not what the deadline is. Three solution scenarios with and without API."
+    },
+    {
+      "id": "t026",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: API",
+      "pt": "API",
+      "en": "API"
+    },
+    {
+      "id": "t027",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Cenários",
+      "pt": "Cenários",
+      "en": "Scenarios"
+    },
+    {
+      "id": "t028",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Case 05 · UX Writing",
+      "pt": "Case 05 · UX Writing",
+      "en": "Case 05 · UX Writing"
+    },
+    {
+      "id": "t029",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: grande instituição brasileira de pagamentos · 2023/2025",
+      "pt": "grande instituição brasileira de pagamentos · 2023/2025",
+      "en": "leading brazilian payments company · 2023/2025"
+    },
+    {
+      "id": "t030",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Subtítulo: +10 pontos de CSAT no principal atrito da experiência",
+      "pt": "+10 pontos de CSAT no principal atrito da experiência",
+      "en": "+10 CSAT points on the experience's biggest friction point"
+    },
+    {
+      "id": "t031",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Parágrafo: O maior ofensor de CSAT do produto, com mais de 3 mil acess…",
+      "pt": "O maior ofensor de CSAT do produto, com mais de 3 mil acessos por mês. Hierarquia da informação e cenários invisíveis que mudaram tudo.",
+      "en": "Information hierarchy and unmapped scenarios. Biggest CSAT offender turned into real improvement."
+    },
+    {
+      "id": "t032",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: +10pp",
+      "pt": "+10pp",
+      "en": "+10pp"
+    },
+    {
+      "id": "t033",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: CSAT",
+      "pt": "CSAT",
+      "en": "CSAT"
+    },
+    {
+      "id": "t034",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: +3pp",
+      "pt": "+3pp",
+      "en": "+3pp"
+    },
+    {
+      "id": "t035",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Retenção",
+      "pt": "Retenção",
+      "en": "Retention"
+    },
+    {
+      "id": "t036",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Case 06 · IA Generativa",
+      "pt": "Case 06 · IA Generativa",
+      "en": "Case 06 · IA Generativa"
+    },
+    {
+      "id": "t037",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: grande empresa financeira de investimentos nos estados unid…",
+      "pt": "grande empresa financeira de investimentos nos estados unidos · 2026",
+      "en": "leading US-based investment platform · 2026"
+    },
+    {
+      "id": "t038",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Subtítulo: Uma voz, vários canais",
+      "pt": "Uma voz, vários canais",
+      "en": "One voice, multiple channels"
+    },
+    {
+      "id": "t039",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Parágrafo: Copiloto com IA para garantir consistência de voz em todos…",
+      "pt": "Copiloto com IA para garantir consistência de voz em todos os canais, adaptado por segmento e momento de jornada.",
+      "en": "AI copilot to ensure voice consistency across all channels, adapted by segment and journey moment."
+    },
+    {
+      "id": "t040",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Liberado para o time",
+      "pt": "Liberado para o time",
+      "en": "Released to the team"
+    },
+    {
+      "id": "t041",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Gen AI",
+      "pt": "Gen AI",
+      "en": "Gen AI"
+    },
+    {
+      "id": "t042",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Case 07 · Framework próprio",
+      "pt": "Case 07 · Framework próprio",
+      "en": "Case 07 · Custom framework"
+    },
+    {
+      "id": "t043",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: grande empresa financeira de investimentos nos estados unid…",
+      "pt": "grande empresa financeira de investimentos nos estados unidos · 2026",
+      "en": "leading US-based investment platform · 2026"
+    },
+    {
+      "id": "t044",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Subtítulo: Começando pela intenção, não pelo canal",
+      "pt": "Começando pela intenção, não pelo canal",
+      "en": "Starting with intent, not the channel"
+    },
+    {
+      "id": "t045",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Parágrafo: Uma iniciativa minha para otimizar o processo. Intenção ant…",
+      "pt": "Uma iniciativa minha para otimizar o processo. Intenção antes de canal. Prototipado e testando.",
+      "en": "Own initiative to optimize the process: intention before channel. Prototyped and testing."
+    },
+    {
+      "id": "t046",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Em testes",
+      "pt": "Em testes",
+      "en": "In testing"
+    },
+    {
+      "id": "t047",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Content Strategy",
+      "pt": "Content Strategy",
+      "en": "Content Strategy"
+    },
+    {
+      "id": "t048",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Projetos pessoais e experimentos",
+      "pt": "Projetos pessoais e experimentos",
+      "en": "Personal projects and experiments"
+    },
+    {
+      "id": "t049",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Case 08 · IA Generativa",
+      "pt": "Case 08 · IA Generativa",
+      "en": "Case 08 · Generative AI"
+    },
+    {
+      "id": "t050",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: projeto pessoal · 2026",
+      "pt": "projeto pessoal · 2026",
+      "en": "personal project · 2026"
+    },
+    {
+      "id": "t051",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Subtítulo: Aurora: quando a designer virou usuária",
+      "pt": "Aurora: quando a designer virou usuária",
+      "en": "Aurora: when the designer became the user"
+    },
+    {
+      "id": "t052",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Parágrafo: De mensagem no Telegram a planilha organizada, relatório se…",
+      "pt": "De mensagem no Telegram a planilha organizada, relatório semanal e lembrete na hora certa. Um sistema real, em uso todos os dias, que classifica informações com IA e gera relatórios automaticamente toda semana.",
+      "en": "From a Telegram message to an organized spreadsheet, a weekly report and a reminder at the right time. A real system, used every day, that classifies information with AI and generates reports automatically every week."
+    },
+    {
+      "id": "t053",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Projeto pessoal",
+      "pt": "Projeto pessoal",
+      "en": "Personal project"
+    },
+    {
+      "id": "t054",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Gen AI",
+      "pt": "Gen AI",
+      "en": "Gen AI"
+    },
+    {
+      "id": "t055",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Case 09 · Meta-case",
+      "pt": "Case 09 · Meta-case",
+      "en": "Case 09 · Meta-case"
+    },
+    {
+      "id": "t056",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: projeto pessoal · 2026",
+      "pt": "projeto pessoal · 2026",
+      "en": "personal project · 2026"
+    },
+    {
+      "id": "t057",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Subtítulo: Este portfólio também é um projeto de conteúdo",
+      "pt": "Este portfólio também é um projeto de conteúdo",
+      "en": "This portfolio is also a content project"
+    },
+    {
+      "id": "t058",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Parágrafo: Este site é o meu case mais honesto: todas as decisões de c…",
+      "pt": "Este site é o meu case mais honesto: todas as decisões de conteúdo, arquitetura e acessibilidade documentadas, da paleta à conversa que te recebeu na primeira tela.",
+      "en": "This site is my most honest case: every content, architecture and accessibility decision documented, from the palette to the conversation that greeted you on the first screen."
+    },
+    {
+      "id": "t059",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Meta-case",
+      "pt": "Meta-case",
+      "en": "Meta-case"
+    },
+    {
+      "id": "t060",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Content Strategy",
+      "pt": "Content Strategy",
+      "en": "Content Strategy"
+    },
+    {
+      "id": "t061",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Case 10 · Tom de Voz",
+      "pt": "Case 10 · Tom de Voz",
+      "en": "Case 10 · Tone of Voice"
+    },
+    {
+      "id": "t062",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: projeto pessoal · 2026",
+      "pt": "projeto pessoal · 2026",
+      "en": "personal project · 2026"
+    },
+    {
+      "id": "t063",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Subtítulo: Da Niara à Aurora: desenhando para marcas e para mim",
+      "pt": "Da Niara à Aurora: desenhando para marcas e para mim",
+      "en": "From Niara to Aurora: designing for brands and for myself"
+    },
+    {
+      "id": "t064",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Parágrafo: Em 2020, criei a personalidade de um assistente para 600 co…",
+      "pt": "Em 2020, criei a personalidade de um assistente para 600 colaboradores. Em 2026, apliquei o mesmo método na minha própria assistente de IA, que vive em dois contextos com dois registros.",
+      "en": "In 2020, I created an assistant's personality for 600 employees. In 2026, I applied the same method to my own AI assistant, which lives in two contexts with two registers."
+    },
+    {
+      "id": "t065",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Tom de Voz",
+      "pt": "Tom de Voz",
+      "en": "Tone of Voice"
+    },
+    {
+      "id": "t066",
+      "tipo": "texto",
+      "rotulo": "Acervo completo · Texto: Gen AI",
+      "pt": "Gen AI",
+      "en": "Gen AI"
+    }
+  ]
 }

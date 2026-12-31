@@ -107,6 +107,8 @@ Ferramenta para simulação visual:
 
 - [ ] shared.js não foi alterado
 - [ ] Todo texto visível novo tem data-pt e data-en
+- [ ] Todo texto novo está no Decap: `scripts/mapear_textos.py` rodado, sem elemento com data-pt sem data-field
+- [ ] Nenhum elemento com data-pt tem links ou botões dentro (a tradução apagaria)
 - [ ] Nenhum elemento novo usa data-pt/data-en para fins não-tradução
   (ex: botão de tema deve usar data-label-pt/data-label-en)
 - [ ] applyLang() não quebra com os novos elementos

@@ -110,5 +110,434 @@
         "en": "Collaborated with Product, Engineering, and business stakeholders to validate the solution."
       }
     ]
-  }
+  },
+  "textos": [
+    {
+      "id": "t001",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Meu papel",
+      "pt": "Meu papel",
+      "en": "My role"
+    },
+    {
+      "id": "t002",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Time",
+      "pt": "Time",
+      "en": "Team"
+    },
+    {
+      "id": "t003",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Restrições",
+      "pt": "Restrições",
+      "en": "Constraints"
+    },
+    {
+      "id": "t004",
+      "tipo": "texto",
+      "rotulo": "01: A restrição central · Texto: 01: A restrição central",
+      "pt": "01: A restrição central",
+      "en": "01: The core constraint"
+    },
+    {
+      "id": "t005",
+      "tipo": "texto",
+      "rotulo": "01: A restrição central · Parágrafo: \"O gerente não pode demorar para encontrar a informação. Ca…",
+      "pt": "\"O gerente não pode demorar para encontrar a informação. Cada segundo de espera é percebido pelo cliente como falta de preparo.\"",
+      "en": "\"The manager can't take long to find information. Every second of waiting is perceived by the customer as lack of preparation.\""
+    },
+    {
+      "id": "t006",
+      "tipo": "texto",
+      "rotulo": "01: A restrição central · Parágrafo: A instituição havia lançado um assistente virtual para gere…",
+      "pt": "A instituição havia lançado um assistente virtual para gerentes de agência. O rollout não funcionou e o projeto precisou pivotar. Eu reassumi do zero.",
+      "en": "The institution had launched a virtual assistant for branch managers. The rollout didn't work and the project needed to pivot. I took it over from scratch."
+    },
+    {
+      "id": "t007",
+      "tipo": "texto",
+      "rotulo": "01: A restrição central · Parágrafo: O desafio era diferente da maioria dos chatbots: o usuário…",
+      "pt": "O desafio era diferente da maioria dos chatbots: o usuário final não é um cliente em casa com tempo para ler. É um <strong>gerente com o cliente sentado na sua frente</strong>, que precisa de uma resposta em segundos para não perder credibilidade.",
+      "en": "The challenge was different from most chatbots: the end user isn't a customer at home with time to read. They're a <strong>manager with the customer sitting right in front of them</strong>, who needs an answer in seconds to avoid losing credibility."
+    },
+    {
+      "id": "t008",
+      "tipo": "texto",
+      "rotulo": "01: A restrição central · Texto: Velocidade acima de tudo",
+      "pt": "Velocidade acima de tudo",
+      "en": "Speed above everything"
+    },
+    {
+      "id": "t009",
+      "tipo": "texto",
+      "rotulo": "01: A restrição central · Texto: Resposta sem ambiguidade",
+      "pt": "Resposta sem ambiguidade",
+      "en": "Unambiguous answers"
+    },
+    {
+      "id": "t010",
+      "tipo": "texto",
+      "rotulo": "01: A restrição central · Texto: Zero tolerância a erro",
+      "pt": "Zero tolerância a erro",
+      "en": "Zero error tolerance"
+    },
+    {
+      "id": "t011",
+      "tipo": "texto",
+      "rotulo": "01: A restrição central · Texto: Uso em contexto social de alta pressão",
+      "pt": "Uso em contexto social de alta pressão",
+      "en": "Use in high-pressure social context"
+    },
+    {
+      "id": "t012",
+      "tipo": "texto",
+      "rotulo": "02: Por que o primeiro rollout falhou · Texto: 02: Por que o primeiro rollout falhou",
+      "pt": "02: Por que o primeiro rollout falhou",
+      "en": "02: Why the first rollout failed"
+    },
+    {
+      "id": "t013",
+      "tipo": "texto",
+      "rotulo": "02: Por que o primeiro rollout falhou · Texto: O que aconteceu",
+      "pt": "O que aconteceu",
+      "en": "What happened"
+    },
+    {
+      "id": "t014",
+      "tipo": "texto",
+      "rotulo": "02: Por que o primeiro rollout falhou · Parágrafo: O assistente foi construído sem considerar o contexto real…",
+      "pt": "O assistente foi construído sem considerar o contexto real de uso. As respostas eram longas demais, a navegação era lenta e o tom não refletia a seriedade esperada por um profissional de agência.",
+      "en": "The assistant was built without considering the real context of use. Responses were too long, navigation was slow and the tone didn't reflect the seriousness expected by a branch professional."
+    },
+    {
+      "id": "t015",
+      "tipo": "texto",
+      "rotulo": "02: Por que o primeiro rollout falhou · Texto: O resultado",
+      "pt": "O resultado",
+      "en": "The outcome"
+    },
+    {
+      "id": "t016",
+      "tipo": "texto",
+      "rotulo": "02: Por que o primeiro rollout falhou · Parágrafo: O gerente não confiava no canal e preferia ligar para o sup…",
+      "pt": "O gerente <strong>não confiava no canal</strong> e preferia ligar para o suporte. Quando a confiança se perde, ajustes incrementais não bastam. Era preciso recomeçar de forma visivelmente diferente.",
+      "en": "The manager <strong>didn't trust the channel</strong> and preferred to call support. When trust is lost, incremental adjustments aren't enough. It was necessary to start over in a visibly different way."
+    },
+    {
+      "id": "t017",
+      "tipo": "texto",
+      "rotulo": "02: Por que o primeiro rollout falhou · Parágrafo: Aprendi algo importante nesse projeto: ignorar o contexto d…",
+      "pt": "Aprendi algo importante nesse projeto: <strong>ignorar o contexto de uso é a maior causa de falha em design conversacional</strong>. Um chatbot para cliente em casa e um chatbot para gerente em atendimento podem ter o mesmo conteúdo, mas precisam de arquiteturas completamente diferentes.",
+      "en": "I learned something important in this project: <strong>ignoring the context of use is the biggest cause of failure in conversational design</strong>. A chatbot for a customer at home and a chatbot for a manager in an appointment can have the same content, but need completely different architectures."
+    },
+    {
+      "id": "t018",
+      "tipo": "texto",
+      "rotulo": "03: Princípios de design para alta pressão · Texto: 03: Princípios de design para alta pressão",
+      "pt": "03: Princípios de design para alta pressão",
+      "en": "03: Design principles for high pressure"
+    },
+    {
+      "id": "t019",
+      "tipo": "texto",
+      "rotulo": "03: Princípios de design para alta pressão · Texto: A resposta primeiro",
+      "pt": "A resposta primeiro",
+      "en": "Answer first"
+    },
+    {
+      "id": "t020",
+      "tipo": "texto",
+      "rotulo": "03: Princípios de design para alta pressão · Texto: A informação crítica vem antes de qualquer contexto ou expl…",
+      "pt": "A informação crítica vem antes de qualquer contexto ou explicação. O gerente não lê: ele escaneia.",
+      "en": "Critical information comes before any context or explanation. The manager doesn't read: they scan."
+    },
+    {
+      "id": "t021",
+      "tipo": "texto",
+      "rotulo": "03: Princípios de design para alta pressão · Texto: Sempre com saída",
+      "pt": "Sempre com saída",
+      "en": "Always an exit"
+    },
+    {
+      "id": "t022",
+      "tipo": "texto",
+      "rotulo": "03: Princípios de design para alta pressão · Texto: Toda jornada tem saída. Nenhuma resposta termina sem uma aç…",
+      "pt": "Toda jornada tem saída. Nenhuma resposta termina sem uma ação possível. O gerente nunca pode ficar preso.",
+      "en": "Every journey has an exit. No response ends without a possible action. The manager can never get stuck."
+    },
+    {
+      "id": "t023",
+      "tipo": "texto",
+      "rotulo": "03: Princípios de design para alta pressão · Texto: Tom de parceiro, não de tutorial",
+      "pt": "Tom de parceiro, não de tutorial",
+      "en": "Partner tone, not tutorial"
+    },
+    {
+      "id": "t024",
+      "tipo": "texto",
+      "rotulo": "03: Princípios de design para alta pressão · Texto: Não simpático: competente. O assistente fala como um colega…",
+      "pt": "Não simpático: competente. O assistente fala como um colega que sabe a resposta e vai direto ao ponto.",
+      "en": "Not sympathetic: competent. The assistant speaks like a colleague who knows the answer and gets straight to the point."
+    },
+    {
+      "id": "t025",
+      "tipo": "texto",
+      "rotulo": "03: Princípios de design para alta pressão · Texto: Leitura em 3 segundos",
+      "pt": "Leitura em 3 segundos",
+      "en": "3-second readability"
+    },
+    {
+      "id": "t026",
+      "tipo": "texto",
+      "rotulo": "03: Princípios de design para alta pressão · Texto: Se o gerente precisar de mais de 3 segundos para encontrar…",
+      "pt": "Se o gerente precisar de mais de 3 segundos para encontrar a informação principal, a mensagem está errada.",
+      "en": "If the manager needs more than 3 seconds to find the key information, the message is wrong."
+    },
+    {
+      "id": "t027",
+      "tipo": "texto",
+      "rotulo": "04: Sempre com saída: deeplinks garantem o caminh… · Texto: 04: Sempre com saída: deeplinks garantem o caminho mesmo se…",
+      "pt": "04: Sempre com saída: deeplinks garantem o caminho mesmo sem API",
+      "en": "04: Always an exit: deeplinks secure the path even without API"
+    },
+    {
+      "id": "t028",
+      "tipo": "texto",
+      "rotulo": "04: Sempre com saída: deeplinks garantem o caminh… · Parágrafo: Sem acesso a API para integrar dados em tempo real, a soluç…",
+      "pt": "Sem acesso a API para integrar dados em tempo real, a solução foi desenhar respostas que <strong>levam o gerente diretamente ao lugar certo</strong> dentro do sistema. O caminho vem antes dos botões: assim o gerente entende o que está abrindo e consegue navegar sozinho se precisar.",
+      "en": "Without API access to integrate real-time data, the solution was to design responses that <strong>take the manager directly to the right place</strong> within the system. The path comes before the buttons: that way the manager understands what they're opening and can navigate on their own if needed."
+    },
+    {
+      "id": "t029",
+      "tipo": "texto",
+      "rotulo": "04: Sempre com saída: deeplinks garantem o caminh… · Texto: Assistente Gerentes PF e PJ",
+      "pt": "Assistente Gerentes PF e PJ",
+      "en": "PF & PJ Branch Manager Assistant"
+    },
+    {
+      "id": "t030",
+      "tipo": "texto",
+      "rotulo": "04: Sempre com saída: deeplinks garantem o caminh… · Texto: grande instituição financeira nacional",
+      "pt": "grande instituição financeira nacional",
+      "en": "large national financial institution"
+    },
+    {
+      "id": "t031",
+      "tipo": "texto",
+      "rotulo": "04: Sempre com saída: deeplinks garantem o caminh… · Texto: Qual o limite disponível do cartão corporate do João Silva?",
+      "pt": "Qual o limite disponível do cartão corporate do João Silva?",
+      "en": "What is the available limit on João Silva's corporate card?"
+    },
+    {
+      "id": "t032",
+      "tipo": "texto",
+      "rotulo": "04: Sempre com saída: deeplinks garantem o caminh… · Texto: Para consultar o limite do seu cliente, acesse o Portal do…",
+      "pt": "Para consultar o limite do seu cliente, acesse o Portal do Cliente e siga este caminho:<br><br><span class=\"path-code\">Produtos → Cartão Corporate → nome do cliente → Limites</span><br><br>Ou escolha uma ação rápida:",
+      "en": "To check your client's limit, access the Client Portal and follow this path:<br><br><span class=\"path-code\">Products → Corporate Card → client name → Limits</span><br><br>Or choose a quick action:"
+    },
+    {
+      "id": "t033",
+      "tipo": "texto",
+      "rotulo": "04: Sempre com saída: deeplinks garantem o caminh… · Link: Abrir limites do cliente",
+      "pt": "Abrir limites do cliente",
+      "en": "Open client limits"
+    },
+    {
+      "id": "t034",
+      "tipo": "texto",
+      "rotulo": "04: Sempre com saída: deeplinks garantem o caminh… · Link: Ver extrato do cartão",
+      "pt": "Ver extrato do cartão",
+      "en": "View card statement"
+    },
+    {
+      "id": "t035",
+      "tipo": "texto",
+      "rotulo": "04: Sempre com saída: deeplinks garantem o caminh… · Link: Falar com suporte",
+      "pt": "Falar com suporte",
+      "en": "Contact support"
+    },
+    {
+      "id": "t036",
+      "tipo": "texto",
+      "rotulo": "04: Sempre com saída: deeplinks garantem o caminh… · Texto: O cliente quer portabilidade de salário. Como faço?",
+      "pt": "O cliente quer portabilidade de salário. Como faço?",
+      "en": "The client wants payroll portability. How do I proceed?"
+    },
+    {
+      "id": "t037",
+      "tipo": "texto",
+      "rotulo": "04: Sempre com saída: deeplinks garantem o caminh… · Texto: Para iniciar a portabilidade, você vai precisar da autoriza…",
+      "pt": "Para iniciar a portabilidade, você vai precisar da autorização do cliente e do RH da empresa dele.<br><br><strong>Documentos obrigatórios:</strong> comprovante de vínculo empregatício e últimos 3 holerites.<br><br>Caminho no sistema:<br><span class=\"path-code\">Relacionamento → Portabilidade → Nova solicitação</span>",
+      "en": "To start the portability, you'll need the client's authorization and their company's HR.<br><br><strong>Required documents:</strong> proof of employment and the last 3 pay stubs.<br><br>Path in the system:<br><span class=\"path-code\">Relationships → Portability → New request</span>"
+    },
+    {
+      "id": "t038",
+      "tipo": "texto",
+      "rotulo": "04: Sempre com saída: deeplinks garantem o caminh… · Link: Iniciar portabilidade",
+      "pt": "Iniciar portabilidade",
+      "en": "Start portability"
+    },
+    {
+      "id": "t039",
+      "tipo": "texto",
+      "rotulo": "04: Sempre com saída: deeplinks garantem o caminh… · Link: Ver checklist de documentos",
+      "pt": "Ver checklist de documentos",
+      "en": "View document checklist"
+    },
+    {
+      "id": "t040",
+      "tipo": "texto",
+      "rotulo": "04: Sempre com saída: deeplinks garantem o caminh… · Texto: O bot sempre mostra o caminho em texto antes dos botões. As…",
+      "pt": "O bot sempre mostra o caminho em texto antes dos botões. Assim o gerente sabe o que está abrindo e consegue navegar sozinho se precisar.",
+      "en": "The bot always shows the path in text before the buttons. That way the manager knows what they're opening and can navigate on their own if needed."
+    },
+    {
+      "id": "t041",
+      "tipo": "texto",
+      "rotulo": "05: Árvore de decisão conversacional · Texto: 05: Árvore de decisão conversacional",
+      "pt": "05: Árvore de decisão conversacional",
+      "en": "05: Conversational decision tree"
+    },
+    {
+      "id": "t042",
+      "tipo": "texto",
+      "rotulo": "05: Árvore de decisão conversacional · Parágrafo: O fluxo abaixo mostra como o gerente navega pelo assistente…",
+      "pt": "O fluxo abaixo mostra como o gerente navega pelo assistente. Cada bifurcação tem uma saída clara: o caminho feliz resolve na hora, o caminho difícil sempre termina em especialista, nunca em beco sem saída.",
+      "en": "The flow below shows how the manager navigates the assistant. Each fork has a clear exit: the happy path resolves on the spot, the hard path always ends with a specialist, never a dead end."
+    },
+    {
+      "id": "t043",
+      "tipo": "texto",
+      "rotulo": "06: Como construímos · Texto: 06: Como construímos",
+      "pt": "06: Como construímos",
+      "en": "06: How we built it"
+    },
+    {
+      "id": "t044",
+      "tipo": "texto",
+      "rotulo": "06: Como construímos · Texto: Imersão no contexto real",
+      "pt": "Imersão no contexto real",
+      "en": "Immersion in the real context"
+    },
+    {
+      "id": "t045",
+      "tipo": "texto",
+      "rotulo": "06: Como construímos · Texto: Entendimento profundo do dia a dia do gerente: quais situaç…",
+      "pt": "Entendimento profundo do dia a dia do gerente: quais situações geravam a necessidade do assistente, qual era o estado mental no momento de uso e o que afastava a adoção do sistema anterior.",
+      "en": "Deep understanding of the manager's day-to-day: what situations triggered the need for the assistant, what was the mental state at the moment of use, and what kept users away from the previous system."
+    },
+    {
+      "id": "t046",
+      "tipo": "texto",
+      "rotulo": "06: Como construímos · Texto: Mapeamento de macro e microassuntos",
+      "pt": "Mapeamento de macro e microassuntos",
+      "en": "Macro and micro topic mapping"
+    },
+    {
+      "id": "t047",
+      "tipo": "texto",
+      "rotulo": "06: Como construímos · Texto: Estruturação da árvore conversacional a partir dos temas ma…",
+      "pt": "Estruturação da árvore conversacional a partir dos temas mais acessados. Identificação dos caminhos principais, variações e situações de exceção que precisavam de jornada própria.",
+      "en": "Structuring the conversational tree from the most accessed topics. Identification of main paths, variations and exception scenarios that needed their own journey."
+    },
+    {
+      "id": "t048",
+      "tipo": "texto",
+      "rotulo": "06: Como construímos · Texto: Design do caminho feliz e do caminho difícil",
+      "pt": "Design do caminho feliz e do caminho difícil",
+      "en": "Happy path and hard path design"
+    },
+    {
+      "id": "t049",
+      "tipo": "texto",
+      "rotulo": "06: Como construímos · Texto: Para cada jornada: o fluxo ideal quando tudo funciona e o f…",
+      "pt": "Para cada jornada: o fluxo ideal quando tudo funciona e o fluxo alternativo quando o gerente não encontra o que precisa. Sempre com saída clara e sem beco sem saída.",
+      "en": "For each journey: the ideal flow when everything works and the alternative flow when the manager doesn't find what they need. Always with a clear exit and no dead ends."
+    },
+    {
+      "id": "t050",
+      "tipo": "texto",
+      "rotulo": "06: Como construímos · Texto: Escrita com critério dos 3 segundos",
+      "pt": "Escrita com critério dos 3 segundos",
+      "en": "Writing with the 3-second criterion"
+    },
+    {
+      "id": "t051",
+      "tipo": "texto",
+      "rotulo": "06: Como construímos · Texto: Cada resposta testada com um critério simples: se demorava…",
+      "pt": "Cada resposta testada com um critério simples: se demorava mais de 3 segundos para encontrar a informação principal, era reescrita. Tom ajustado para competência, sem simpatia desnecessária.",
+      "en": "Each response tested with a simple criterion: if it took more than 3 seconds to find the key information, it was rewritten. Tone adjusted for competence, without unnecessary warmth."
+    },
+    {
+      "id": "t052",
+      "tipo": "texto",
+      "rotulo": "07: Decisões de design · Texto: 07: Decisões de design",
+      "pt": "07: Decisões de design",
+      "en": "07: Design decisions"
+    },
+    {
+      "id": "t053",
+      "tipo": "texto",
+      "rotulo": "07: Decisões de design · Texto: Por que recomeçar do zero em vez de corrigir o existente?",
+      "pt": "Por que recomeçar do zero em vez de corrigir o existente?",
+      "en": "Why restart from scratch instead of fixing the existing one?"
+    },
+    {
+      "id": "t054",
+      "tipo": "texto",
+      "rotulo": "07: Decisões de design · Texto: Quando a confiança num canal digital se perde, é muito difí…",
+      "pt": "Quando a confiança num canal digital se perde, é muito difícil recuperá-la com ajustes incrementais. O gerente já havia aprendido a não usar o assistente. Recomeçar com uma experiência visivelmente diferente era o único caminho para reconquistar a adoção.",
+      "en": "When trust in a digital channel is lost, it's very hard to recover with incremental fixes. The manager had already learned not to use the assistant. Restarting with a visibly different experience was the only way to win adoption back."
+    },
+    {
+      "id": "t055",
+      "tipo": "texto",
+      "rotulo": "07: Decisões de design · Texto: O que é o caminho difícil e por que ele importa tanto?",
+      "pt": "O que é o caminho difícil e por que ele importa tanto?",
+      "en": "What is the hard path and why does it matter so much?"
+    },
+    {
+      "id": "t056",
+      "tipo": "texto",
+      "rotulo": "07: Decisões de design · Texto: O caminho feliz é quando o gerente encontra exatamente o qu…",
+      "pt": "O caminho feliz é quando o gerente encontra exatamente o que procurava. O caminho difícil é quando não encontra e precisa de uma saída digna. A maioria dos chatbots é projetada para o caminho feliz. Os melhores são projetados para os dois.",
+      "en": "The happy path is when the manager finds exactly what they were looking for. The hard path is when they don't, and they need a dignified way out. Most chatbots are designed for the happy path. The best ones are designed for both."
+    },
+    {
+      "id": "t057",
+      "tipo": "texto",
+      "rotulo": "07: Decisões de design · Texto: Por que o contexto de uso muda tudo no design conversaciona…",
+      "pt": "Por que o contexto de uso muda tudo no design conversacional?",
+      "en": "Why does context of use change everything in conversational design?"
+    },
+    {
+      "id": "t058",
+      "tipo": "texto",
+      "rotulo": "07: Decisões de design · Texto: Estado mental, tempo disponível e consequências de um erro…",
+      "pt": "Estado mental, tempo disponível e consequências de um erro são radicalmente distintos entre contextos. Ignorar isso foi o que fez o primeiro rollout falhar. Entender o contexto antes de escrever a primeira resposta é o que diferencia um chatbot que as pessoas usam de um que as pessoas evitam.",
+      "en": "Mental state, available time and the consequences of an error are radically different across contexts. Ignoring this is what made the first rollout fail. Understanding context before writing the first response is what separates a chatbot people use from one people avoid."
+    },
+    {
+      "id": "t059",
+      "tipo": "texto",
+      "rotulo": "08: O que mudou · Texto: 08: O que mudou",
+      "pt": "08: O que mudou",
+      "en": "08: What changed"
+    },
+    {
+      "id": "t060",
+      "tipo": "texto",
+      "rotulo": "09: O aprendizado · Texto: 09: O aprendizado",
+      "pt": "09: O aprendizado",
+      "en": "09: The learning"
+    },
+    {
+      "id": "t061",
+      "tipo": "texto",
+      "rotulo": "09: O aprendizado · Parágrafo: Um chatbot que falha no contexto de uso não falha por falta…",
+      "pt": "Um chatbot que falha no contexto de uso não falha por falta de conteúdo. Falha porque alguém projetou para o usuário imaginário, não para o usuário real, no momento real, com o peso real daquele momento.",
+      "en": "A chatbot that fails in the context of use doesn't fail for lack of content. It fails because someone designed for the imaginary user, not the real user, in the real moment, with the real weight of that moment."
+    }
+  ]
 }

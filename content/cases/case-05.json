@@ -149,5 +149,420 @@
       "pt": "Este projeto demonstrou que pequenas mudanças de conteúdo podem gerar impactos significativos quando orientadas por dados e centradas nas necessidades das pessoas usuárias. Ao simplificar uma resposta crítica do chatbot, foi possível reduzir o esforço cognitivo, aumentar a clareza da informação e melhorar a percepção da experiência. Mais do que reescrever uma mensagem, o desafio foi identificar o verdadeiro problema da jornada e transformar conteúdo em uma ferramenta estratégica para o produto.",
       "en": "This project demonstrated that small content changes can drive meaningful impact when guided by data and centered on user needs. By simplifying a critical chatbot response, we reduced cognitive effort, improved clarity, and enhanced the overall user experience. More than rewriting a message, the challenge was to identify the real friction point in the journey and turn content into a strategic product asset."
     }
-  }
+  },
+  "textos": [
+    {
+      "id": "t001",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Meu papel",
+      "pt": "Meu papel",
+      "en": "My role"
+    },
+    {
+      "id": "t002",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Time",
+      "pt": "Time",
+      "en": "Team"
+    },
+    {
+      "id": "t003",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Restrições",
+      "pt": "Restrições",
+      "en": "Constraints"
+    },
+    {
+      "id": "t004",
+      "tipo": "texto",
+      "rotulo": "01: A fala que revelou tudo · Texto: 01: A fala que revelou tudo",
+      "pt": "01: A fala que revelou tudo",
+      "en": "01: The quote that revealed everything"
+    },
+    {
+      "id": "t005",
+      "tipo": "texto",
+      "rotulo": "01: A fala que revelou tudo · Parágrafo: \"Não entendi, tenho empréstimo ou não?\"",
+      "pt": "\"Não entendi, tenho empréstimo ou não?\"",
+      "en": "\"So... do I have a loan or not?\""
+    },
+    {
+      "id": "t006",
+      "tipo": "texto",
+      "rotulo": "01: A fala que revelou tudo · Texto: Avaliação real de CSAT: chatbot de crédito PJ",
+      "pt": "Avaliação real de CSAT: chatbot de crédito PJ",
+      "en": "Real CSAT review, business credit chatbot"
+    },
+    {
+      "id": "t007",
+      "tipo": "texto",
+      "rotulo": "01: A fala que revelou tudo · Texto: acessos mensais no fluxo de crédito",
+      "pt": "acessos mensais no fluxo de crédito",
+      "en": "monthly accesses in the credit flow"
+    },
+    {
+      "id": "t008",
+      "tipo": "texto",
+      "rotulo": "01: A fala que revelou tudo · Texto: CSAT médio. Maior ofensor do produto.",
+      "pt": "CSAT médio. Maior ofensor do produto.",
+      "en": "Average CSAT. Biggest product offender."
+    },
+    {
+      "id": "t009",
+      "tipo": "texto",
+      "rotulo": "01: A fala que revelou tudo · Parágrafo: O chatbot de crédito PJ era o maior ofensor de CSAT do prod…",
+      "pt": "O chatbot de crédito PJ era o maior ofensor de CSAT do produto. Mais de 3 mil clientes por mês acessavam o fluxo e saíam sem entender se tinham crédito disponível. O problema não era técnico. Era de conteúdo.",
+      "en": "The business credit chatbot was the product's biggest CSAT offender. More than 3,000 customers per month accessed the flow and left without understanding if they had credit available. The problem wasn't technical. It was content."
+    },
+    {
+      "id": "t010",
+      "tipo": "texto",
+      "rotulo": "02: O que os dados revelavam · Texto: 02: O que os dados revelavam",
+      "pt": "02: O que os dados revelavam",
+      "en": "02: What the data revealed"
+    },
+    {
+      "id": "t011",
+      "tipo": "alt",
+      "rotulo": "02: O que os dados revelavam · Texto alternativo de imagem: Árvore de decisão: fluxo original vs cenários",
+      "pt": "Árvore de decisão: fluxo original vs cenários",
+      "en": "Decision tree: original flow vs scenarios"
+    },
+    {
+      "id": "t012",
+      "tipo": "texto",
+      "rotulo": "02: O que os dados revelavam · Parágrafo: Para ver a experiência completa com animações e imagens int…",
+      "pt": "Para ver a experiência completa com animações e imagens interativas, acesse pelo computador.",
+      "en": "To see the full experience with animations and interactive images, open on desktop."
+    },
+    {
+      "id": "t013",
+      "tipo": "texto",
+      "rotulo": "02: O que os dados revelavam · Parágrafo: O que o fluxo via vs o que as conversas mostravam",
+      "pt": "O que o fluxo via vs o que as conversas mostravam",
+      "en": "What the flow saw vs what the conversations showed"
+    },
+    {
+      "id": "t014",
+      "tipo": "texto",
+      "rotulo": "02: O que os dados revelavam · Título: Os números mostravam sintomas. As conversas mostravam a cau…",
+      "pt": "Os números mostravam sintomas. As conversas mostravam a causa.",
+      "en": "The numbers showed symptoms. The conversations showed the cause."
+    },
+    {
+      "id": "t015",
+      "tipo": "texto",
+      "rotulo": "02: O que os dados revelavam · Parágrafo: Li cada conversa para entender o que estava acontecendo. En…",
+      "pt": "Li cada conversa para entender o que estava acontecendo. Encontrei três padrões que não apareciam nos tickets como problema de conteúdo.",
+      "en": "I read each conversation to understand what was really happening. I found three patterns that didn't appear in support tickets as content problems."
+    },
+    {
+      "id": "t016",
+      "tipo": "texto",
+      "rotulo": "02: O que os dados revelavam · Texto: O cliente perguntava se tinha crédito. O bot explicava como…",
+      "pt": "O cliente perguntava <strong>se tinha crédito</strong>. O bot explicava como o sistema de análise funcionava.",
+      "en": "The customer asked <strong>if they had credit</strong>. The bot explained how the analysis system worked."
+    },
+    {
+      "id": "t017",
+      "tipo": "texto",
+      "rotulo": "02: O que os dados revelavam · Texto: Clientes que recebiam e-mail com oferta chegavam ao chatbot…",
+      "pt": "Clientes que recebiam e-mail com oferta chegavam ao chatbot e <strong>a oferta já tinha expirado</strong>, sem nenhuma explicação.",
+      "en": "Customers who received an offer email arrived at the chatbot and <strong>the offer had already expired</strong>, with no explanation."
+    },
+    {
+      "id": "t018",
+      "tipo": "texto",
+      "rotulo": "02: O que os dados revelavam · Texto: Clientes que buscavam crédito mais de uma vez no mês caíam…",
+      "pt": "Clientes que buscavam crédito mais de uma vez no mês <strong>caíam no mesmo fluxo genérico</strong>, sem reconhecimento do contexto.",
+      "en": "Customers who searched for credit more than once in the month <strong>fell into the same generic flow</strong>, with no context recognition."
+    },
+    {
+      "id": "t019",
+      "tipo": "texto",
+      "rotulo": "02: O que os dados revelavam · Texto: Nenhum desses cenários aparecia nos tickets como problema d…",
+      "pt": "Nenhum desses cenários aparecia nos tickets como problema de conteúdo. Só lendo as conversas foi possível enxergar.",
+      "en": "None of these scenarios appeared in tickets as content problems. Only by reading the conversations did they become visible."
+    },
+    {
+      "id": "t020",
+      "tipo": "texto",
+      "rotulo": "03: Antes e depois · Texto: 03: Antes e depois",
+      "pt": "03: Antes e depois",
+      "en": "03: Before and after"
+    },
+    {
+      "id": "t021",
+      "tipo": "texto",
+      "rotulo": "03: Antes e depois · Texto: O cliente pergunta se tem crédito. O chatbot antigo enrolav…",
+      "pt": "O cliente pergunta se tem crédito. O chatbot antigo enrolava em quatro parágrafos. O redesign responde em duas linhas: direto ao ponto, com o próximo passo claro.",
+      "en": "The customer asks if they have credit. The old chatbot stalled through four paragraphs. The redesign answers in two lines: straight to the point, with the next step clear."
+    },
+    {
+      "id": "t022",
+      "tipo": "texto",
+      "rotulo": "03: Antes e depois · Parágrafo: Para ver a experiência completa com animações e imagens int…",
+      "pt": "Para ver a experiência completa com animações e imagens interativas, acesse pelo computador.",
+      "en": "To see the full experience with animations and interactive images, open on desktop."
+    },
+    {
+      "id": "t023",
+      "tipo": "texto",
+      "rotulo": "03: Antes e depois · Parágrafo: Antes e depois: a resposta que não enrolava",
+      "pt": "Antes e depois: a resposta que não enrolava",
+      "en": "Before and after: the response that got to the point"
+    },
+    {
+      "id": "t024",
+      "tipo": "texto",
+      "rotulo": "03: Antes e depois · Título: A resposta antiga tinha 4 parágrafos. A nova tinha 2 linhas.",
+      "pt": "A resposta antiga tinha 4 parágrafos. A nova tinha 2 linhas.",
+      "en": "The response had 4 paragraphs. The new one had 2 lines."
+    },
+    {
+      "id": "t025",
+      "tipo": "texto",
+      "rotulo": "03: Antes e depois · Parágrafo: A diferença não era o tamanho. Era o que vinha primeiro.",
+      "pt": "A diferença não era o tamanho. Era o que vinha primeiro.",
+      "en": "The difference wasn't the size. It was what came first."
+    },
+    {
+      "id": "t026",
+      "tipo": "texto",
+      "rotulo": "03: Antes e depois · Texto: Antes",
+      "pt": "Antes",
+      "en": "Before"
+    },
+    {
+      "id": "t027",
+      "tipo": "texto",
+      "rotulo": "03: Antes e depois · Parágrafo: Sabemos que o empréstimo pode fazer a diferença no seu negó…",
+      "pt": "Sabemos que o empréstimo pode fazer a diferença no seu negócio e é por isso que estamos fazendo melhorias. Por enquanto, apenas uma pequena base de clientes tem o produto disponível.",
+      "en": "We know that a loan can make a difference for your business and that's why we're making improvements. For now, only a small customer base has the product available."
+    },
+    {
+      "id": "t028",
+      "tipo": "texto",
+      "rotulo": "03: Antes e depois · Parágrafo: A gente não consegue te garantir uma oferta no momento, mas…",
+      "pt": "A gente não consegue te garantir uma oferta no momento, mas temos algumas dicas que podem te ajudar a aumentar suas chances de passar pela análise de crédito...",
+      "en": "We can't guarantee you an offer right now, but we have some tips that can help you increase your chances of passing the credit analysis..."
+    },
+    {
+      "id": "t029",
+      "tipo": "texto",
+      "rotulo": "03: Antes e depois · Texto: Depois",
+      "pt": "Depois",
+      "en": "After"
+    },
+    {
+      "id": "t030",
+      "tipo": "texto",
+      "rotulo": "03: Antes e depois · Parágrafo: Verifiquei aqui e no momento não há crédito disponível pra…",
+      "pt": "Verifiquei aqui e no momento não há crédito disponível pra você.",
+      "en": "I checked here and at the moment there's no credit available for you."
+    },
+    {
+      "id": "t031",
+      "tipo": "texto",
+      "rotulo": "03: Antes e depois · Parágrafo: Assim que surgir uma oferta, a gente te avisa!",
+      "pt": "Assim que surgir uma oferta, a gente te avisa!",
+      "en": "As soon as an offer appears, we'll let you know!"
+    },
+    {
+      "id": "t032",
+      "tipo": "texto",
+      "rotulo": "04: O processo · Texto: 04: O processo",
+      "pt": "04: O processo",
+      "en": "04: The process"
+    },
+    {
+      "id": "t033",
+      "tipo": "texto",
+      "rotulo": "04: O processo · Texto: Análise qualitativa de conversas e quantitativa de dados",
+      "pt": "Análise qualitativa de conversas e quantitativa de dados",
+      "en": "Qualitative conversation analysis and quantitative data analysis"
+    },
+    {
+      "id": "t034",
+      "tipo": "texto",
+      "rotulo": "04: O processo · Texto: Leitura de conversas reais, análise de CSAT respondidos, ma…",
+      "pt": "Leitura de conversas reais, análise de CSAT respondidos, mapeamento de comportamento conversacional e desk research com o time de produto.",
+      "en": "Reading real conversations, analyzing CSAT responses, mapping conversational behavior, and desk research with the product team."
+    },
+    {
+      "id": "t035",
+      "tipo": "texto",
+      "rotulo": "04: O processo · Texto: Identificação de cenários não mapeados",
+      "pt": "Identificação de cenários não mapeados",
+      "en": "Identifying unmapped scenarios"
+    },
+    {
+      "id": "t036",
+      "tipo": "texto",
+      "rotulo": "04: O processo · Texto: Dois cenários recorrentes que o fluxo não tratava: busca re…",
+      "pt": "Dois cenários recorrentes que o fluxo não tratava: busca repetida no mesmo mês e oferta expirada após e-mail. Esses cenários geravam frustração sem nenhuma resposta adequada.",
+      "en": "Two recurring scenarios the flow didn't handle: repeated search in the same month and expired offer after email. These scenarios caused frustration with no adequate response."
+    },
+    {
+      "id": "t037",
+      "tipo": "texto",
+      "rotulo": "04: O processo · Texto: Redesign dos fluxos",
+      "pt": "Redesign dos fluxos",
+      "en": "Flow redesign"
+    },
+    {
+      "id": "t038",
+      "tipo": "texto",
+      "rotulo": "04: O processo · Texto: Reescrita aplicando hierarquia da informação, redução de ca…",
+      "pt": "Reescrita aplicando hierarquia da informação, redução de carga cognitiva, quebra de blocos semânticos e criação de jornadas específicas para os cenários identificados.",
+      "en": "Rewriting applying information hierarchy, reducing cognitive load, breaking semantic blocks and creating specific journeys for the identified scenarios."
+    },
+    {
+      "id": "t039",
+      "tipo": "texto",
+      "rotulo": "04: O processo · Texto: Monitoramento e iteração",
+      "pt": "Monitoramento e iteração",
+      "en": "Monitoring and iteration"
+    },
+    {
+      "id": "t040",
+      "tipo": "texto",
+      "rotulo": "04: O processo · Texto: Acompanhamento de KPIs após a implementação: CSAT, retenção…",
+      "pt": "Acompanhamento de KPIs após a implementação: CSAT, retenção, volume de transbordo. Para validar o impacto e identificar novas oportunidades de melhoria.",
+      "en": "Tracking KPIs after implementation: CSAT, retention, overflow volume. To validate impact and identify new improvement opportunities."
+    },
+    {
+      "id": "t041",
+      "tipo": "texto",
+      "rotulo": "05: O resultado · Texto: 05: O resultado",
+      "pt": "05: O resultado",
+      "en": "05: The result"
+    },
+    {
+      "id": "t042",
+      "tipo": "texto",
+      "rotulo": "05: O resultado · Texto: CSAT (66% para 76%)",
+      "pt": "CSAT (66% para 76%)",
+      "en": "CSAT (66% to 76%)"
+    },
+    {
+      "id": "t043",
+      "tipo": "texto",
+      "rotulo": "05: O resultado · Texto: Retenção (76% para 79%)",
+      "pt": "Retenção (76% para 79%)",
+      "en": "Retention (76% to 79%)"
+    },
+    {
+      "id": "t044",
+      "tipo": "texto",
+      "rotulo": "05: O resultado · Parágrafo: O que os clientes passaram a dizer nas avaliações:",
+      "pt": "O que os clientes passaram a dizer nas avaliações:",
+      "en": "What customers started saying in reviews:"
+    },
+    {
+      "id": "t045",
+      "tipo": "texto",
+      "rotulo": "05: O resultado · Texto: \"respostas mais claras\"",
+      "pt": "\"respostas mais claras\"",
+      "en": "\"clearer responses\""
+    },
+    {
+      "id": "t046",
+      "tipo": "texto",
+      "rotulo": "05: O resultado · Texto: \"rapidez\"",
+      "pt": "\"rapidez\"",
+      "en": "\"speed\""
+    },
+    {
+      "id": "t047",
+      "tipo": "texto",
+      "rotulo": "05: O resultado · Texto: \"agilidade\"",
+      "pt": "\"agilidade\"",
+      "en": "\"agility\""
+    },
+    {
+      "id": "t048",
+      "tipo": "texto",
+      "rotulo": "05: O resultado · Texto: \"muito bom atendimento\"",
+      "pt": "\"muito bom atendimento\"",
+      "en": "\"very good service\""
+    },
+    {
+      "id": "t049",
+      "tipo": "texto",
+      "rotulo": "05: O resultado · Texto: \"a informação\"",
+      "pt": "\"a informação\"",
+      "en": "\"the information\""
+    },
+    {
+      "id": "t050",
+      "tipo": "texto",
+      "rotulo": "05: O resultado · Parágrafo: Dados mostram onde dói. Conversas mostram por quê. Muitas v…",
+      "pt": "Dados mostram onde dói. Conversas mostram por quê. Muitas vezes o problema que você foi resolver não é o problema real. É só o mais visível.",
+      "en": "Data shows where it hurts. Conversations show why. Sometimes the problem you went to solve isn't the real problem. It's just the most visible one."
+    },
+    {
+      "id": "t051",
+      "tipo": "texto",
+      "rotulo": "06: Decisões de design · Texto: 06: Decisões de design",
+      "pt": "06: Decisões de design",
+      "en": "06: Design decisions"
+    },
+    {
+      "id": "t052",
+      "tipo": "texto",
+      "rotulo": "06: Decisões de design · Texto: Por que hierarquia de informação resolve um problema de CSA…",
+      "pt": "Por que hierarquia de informação resolve um problema de CSAT?",
+      "en": "Why does information hierarchy solve a CSAT problem?"
+    },
+    {
+      "id": "t053",
+      "tipo": "texto",
+      "rotulo": "06: Decisões de design · Texto: O cliente não estava insatisfeito com o produto. Estava ins…",
+      "pt": "O cliente não estava insatisfeito com o produto. Estava insatisfeito com o esforço de entender a resposta. Quando a informação mais importante vem primeiro e a mensagem cabe em uma tela sem rolagem, o esforço cognitivo cai.",
+      "en": "The customer wasn't dissatisfied with the product. They were dissatisfied with the effort to understand the response. When the most important information comes first and the message fits on screen without scrolling, cognitive effort drops. Less effort means better experience perception."
+    },
+    {
+      "id": "t054",
+      "tipo": "texto",
+      "rotulo": "06: Decisões de design · Texto: O que diferencia mapear cenários de simplesmente reescrever…",
+      "pt": "O que diferencia mapear cenários de simplesmente reescrever textos?",
+      "en": "What distinguishes mapping scenarios from simply rewriting text?"
+    },
+    {
+      "id": "t055",
+      "tipo": "texto",
+      "rotulo": "06: Decisões de design · Texto: Reescrever sem mapear cenários resolve os sintomas, não as…",
+      "pt": "Reescrever sem mapear cenários resolve os sintomas, não as causas. Os cenários que identifiquei não estavam nos tickets como problema de conteúdo. Estavam escondidos como clientes insatisfeitos. Só lendo as conversas foi possível enxergar.",
+      "en": "Rewriting without mapping scenarios solves symptoms, not causes. The two scenarios I identified weren't in tickets as content problems. They were hidden as dissatisfied customers. I needed to read the conversations to see that."
+    },
+    {
+      "id": "t056",
+      "tipo": "texto",
+      "rotulo": "01: A fala que revelou tudo · Texto: 3k+",
+      "pt": "3k+",
+      "en": "3k+"
+    },
+    {
+      "id": "t057",
+      "tipo": "texto",
+      "rotulo": "01: A fala que revelou tudo · Texto: 60%",
+      "pt": "60%",
+      "en": "60%"
+    },
+    {
+      "id": "t058",
+      "tipo": "texto",
+      "rotulo": "05: O resultado · Texto: +10pp",
+      "pt": "+10pp",
+      "en": "+10pp"
+    },
+    {
+      "id": "t059",
+      "tipo": "texto",
+      "rotulo": "05: O resultado · Texto: +3pp",
+      "pt": "+3pp",
+      "en": "+3pp"
+    }
+  ]
 }

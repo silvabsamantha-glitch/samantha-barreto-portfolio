@@ -312,5 +312,917 @@
         }
       }
     ]
-  }
+  },
+  "textos": [
+    {
+      "id": "t001",
+      "tipo": "texto",
+      "rotulo": "Início · Parágrafo: Oi. Eu sou a Aurora, assistente deste portfólio. A Samantha…",
+      "pt": "Oi. Eu sou a Aurora, assistente deste portfólio. A Samantha me desenhou do jeito que desenha tudo: começando pela intenção. O que te traz aqui?",
+      "en": "Hi. I'm Aurora, this portfolio's assistant. Samantha designed me the way she designs everything: starting with intent. What brings you here?"
+    },
+    {
+      "id": "t002",
+      "tipo": "texto",
+      "rotulo": "Início · Link: Explorar cases",
+      "pt": "Explorar cases",
+      "en": "See work"
+    },
+    {
+      "id": "t003",
+      "tipo": "texto",
+      "rotulo": "Início · Link: Vamos conversar",
+      "pt": "Vamos conversar",
+      "en": "Let's talk"
+    },
+    {
+      "id": "t004",
+      "tipo": "alt",
+      "rotulo": "Início · Texto alternativo de imagem: Samantha Barreto, de camisa branca e colete bege, sorrindo…",
+      "pt": "Samantha Barreto, de camisa branca e colete bege, sorrindo diante de uma parede de madeira",
+      "en": "Samantha Barreto in a white shirt and beige vest, smiling in front of a wood-paneled wall"
+    },
+    {
+      "id": "t005",
+      "tipo": "texto",
+      "rotulo": "Trajetória · Título: Trajetória",
+      "pt": "Trajetória",
+      "en": "Career"
+    },
+    {
+      "id": "t006",
+      "tipo": "texto",
+      "rotulo": "Trajetória · Link: Ver a experiência completa na página Sobre",
+      "pt": "Ver a experiência completa na página Sobre",
+      "en": "See my full experience on the About page"
+    },
+    {
+      "id": "t007",
+      "tipo": "texto",
+      "rotulo": "Princípios · Parágrafo: Como eu penso",
+      "pt": "Como eu penso",
+      "en": "How I think"
+    },
+    {
+      "id": "t008",
+      "tipo": "texto",
+      "rotulo": "Princípios antes das ferramentas. · Título: Princípios antes das ferramentas.",
+      "pt": "Princípios antes das ferramentas.",
+      "en": "Principles before tools."
+    },
+    {
+      "id": "t009",
+      "tipo": "texto",
+      "rotulo": "Princípios antes das ferramentas. · Texto: Clareza também é uma forma de cuidado.",
+      "pt": "Clareza também é uma forma de cuidado.",
+      "en": "Clarity is a form of care."
+    },
+    {
+      "id": "t010",
+      "tipo": "texto",
+      "rotulo": "Princípios antes das ferramentas. · Texto: Quase nunca é a primeira pergunta que revela o problema.",
+      "pt": "Quase nunca é a primeira pergunta que revela o problema.",
+      "en": "The first question is rarely the one that reveals the problem."
+    },
+    {
+      "id": "t011",
+      "tipo": "texto",
+      "rotulo": "Princípios antes das ferramentas. · Texto: Comunicar é importante. Resolver é melhor.",
+      "pt": "Comunicar é importante. Resolver é melhor.",
+      "en": "Communicating matters. Solving matters more."
+    },
+    {
+      "id": "t012",
+      "tipo": "texto",
+      "rotulo": "Princípios antes das ferramentas. · Texto: Antes de defender uma opinião, eu prefiro entender o que os…",
+      "pt": "Antes de defender uma opinião, eu prefiro entender o que os dados estão tentando dizer.",
+      "en": "Before I defend an opinion, I'd rather understand what the data is trying to say."
+    },
+    {
+      "id": "t013",
+      "tipo": "texto",
+      "rotulo": "Princípios antes das ferramentas. · Texto: Eu não me apaixono por palavras bonitas. Eu me apaixono por…",
+      "pt": "Eu não me apaixono por palavras bonitas. Eu me apaixono por palavras que funcionam.",
+      "en": "I don't fall for beautiful words. I fall for words that work."
+    },
+    {
+      "id": "t014",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Título: Sobre mim",
+      "pt": "Sobre mim",
+      "en": "About me"
+    },
+    {
+      "id": "t015",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Parágrafo: Conteúdo que resolve, não só comunica.",
+      "pt": "Conteúdo que resolve, não só comunica.",
+      "en": "Content that solves, not just communicates."
+    },
+    {
+      "id": "t016",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Parágrafo: Sou apaixonada por tecnologia, escrita e por tudo que envol…",
+      "pt": "Sou apaixonada por <strong>tecnologia</strong>, <strong>escrita</strong> e por tudo que envolve <strong>gente de verdade</strong>.",
+      "en": "I'm passionate about <strong>technology</strong>, <strong>writing</strong>, and everything that involves <strong>real people</strong>."
+    },
+    {
+      "id": "t017",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Parágrafo: Minha especialidade está na interseção entre linguagem, com…",
+      "pt": "Minha especialidade está na interseção entre <strong>linguagem</strong>, <strong>comportamento e dados</strong>. É ali que eu desenho experiências que fazem sentido e fluem.",
+      "en": "My specialty lies at the intersection of <strong>language</strong>, <strong>behavior, and data</strong>. That's where I design experiences that make sense and flow."
+    },
+    {
+      "id": "t018",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Parágrafo: Crio fluxos conversacionais e sistemas de conteúdo que func…",
+      "pt": "Crio <strong>fluxos conversacionais e sistemas de conteúdo</strong> que funcionam, acolhem e são entendidos já na primeira leitura. Porque <strong>clareza também é cuidado</strong>.",
+      "en": "I create <strong>conversational flows and content systems</strong> that work, embrace, and that people understand on first read. Because <strong>clarity is also care</strong>."
+    },
+    {
+      "id": "t019",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Parágrafo: Trabalho junto com times de produto, design e engenharia pa…",
+      "pt": "Trabalho junto com <strong>times de produto</strong>, <strong>design e engenharia</strong> para transformar <strong>evidências em decisões</strong>.",
+      "en": "I work alongside <strong>product</strong>, <strong>design, and engineering</strong> teams to turn <strong>evidence into decisions</strong>."
+    },
+    {
+      "id": "t020",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Parágrafo: E, no meio disso tudo, existe um momento que ainda me encan…",
+      "pt": "E, no meio disso tudo, existe um momento que ainda me encanta: quando um número melhora por causa de uma <strong>frase bem colocada</strong>.",
+      "en": "And in the middle of all that, there's a moment that still delights me: when a number improves because of a <strong>well-placed sentence</strong>."
+    },
+    {
+      "id": "t021",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Link: Conheça mais sobre mim",
+      "pt": "Conheça mais sobre mim",
+      "en": "Get to know me better"
+    },
+    {
+      "id": "t022",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Subtítulo: Três curiosidades, viradas para baixo",
+      "pt": "Três curiosidades, viradas para baixo",
+      "en": "Three fun facts, face down"
+    },
+    {
+      "id": "t023",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Parágrafo: Escolha uma carta para descobrir algo sobre mim que não est…",
+      "pt": "Escolha uma carta para descobrir algo sobre mim que não está no currículo.",
+      "en": "Pick a card to find out something about me that isn't on my resume."
+    },
+    {
+      "id": "t024",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: A Estrela",
+      "pt": "A Estrela",
+      "en": "The Star"
+    },
+    {
+      "id": "t025",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: A Estrela",
+      "pt": "A Estrela",
+      "en": "The Star"
+    },
+    {
+      "id": "t026",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: A Lua",
+      "pt": "A Lua",
+      "en": "The Moon"
+    },
+    {
+      "id": "t027",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: A Lua",
+      "pt": "A Lua",
+      "en": "The Moon"
+    },
+    {
+      "id": "t028",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: O Sol",
+      "pt": "O Sol",
+      "en": "The Sun"
+    },
+    {
+      "id": "t029",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: O Sol",
+      "pt": "O Sol",
+      "en": "The Sun"
+    },
+    {
+      "id": "t030",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Subtítulo: Habilidades",
+      "pt": "Habilidades",
+      "en": "Skills"
+    },
+    {
+      "id": "t031",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Parágrafo: Os princípios acima orientam a escolha das ferramentas abai…",
+      "pt": "Os princípios acima orientam a escolha das ferramentas abaixo: com o que eu trabalho no dia a dia.",
+      "en": "The principles above guide the choice of tools below: what I work with day to day."
+    },
+    {
+      "id": "t032",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Conversacional",
+      "pt": "Conversacional",
+      "en": "Conversational"
+    },
+    {
+      "id": "t033",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Chatbot, NLP e Intents, NLU, NLG, Fluxos",
+      "pt": "Chatbot, NLP e Intents, NLU, NLG, Fluxos",
+      "en": "Chatbot, NLP and Intents, NLU, NLG, Flows"
+    },
+    {
+      "id": "t034",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: IA Generativa",
+      "pt": "IA Generativa",
+      "en": "Generative AI"
+    },
+    {
+      "id": "t035",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Engenharia de Prompt, Base de conhecimento (KB), LLM, Curad…",
+      "pt": "Engenharia de Prompt, Base de conhecimento (KB), LLM, Curadoria",
+      "en": "Prompt Engineering, Knowledge Base (KB), LLM, Curation"
+    },
+    {
+      "id": "t036",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: UX Writing",
+      "pt": "UX Writing",
+      "en": "UX Writing"
+    },
+    {
+      "id": "t037",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Microcopy, Tom de Voz, Personas, Guidelines",
+      "pt": "Microcopy, Tom de Voz, Personas, Guidelines",
+      "en": "Microcopy, Tone of Voice, Personas, Guidelines"
+    },
+    {
+      "id": "t038",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Pesquisa",
+      "pt": "Pesquisa",
+      "en": "Research"
+    },
+    {
+      "id": "t039",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Entrevistas, Card Sorting, Testes de conteúdo, CSAT",
+      "pt": "Entrevistas, Card Sorting, Testes de conteúdo, CSAT",
+      "en": "Interviews, Card Sorting, Content testing, CSAT"
+    },
+    {
+      "id": "t040",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Métricas",
+      "pt": "Métricas",
+      "en": "Metrics"
+    },
+    {
+      "id": "t041",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: KPIs, Teste A/B, Análise de dados, Retenção",
+      "pt": "KPIs, Teste A/B, Análise de dados, Retenção",
+      "en": "KPIs, A/B Testing, Data analysis, Retention"
+    },
+    {
+      "id": "t042",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Metodologias",
+      "pt": "Metodologias",
+      "en": "Methodologies"
+    },
+    {
+      "id": "t043",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Scrum, Agile, Kanban, Content First, Estratégia de Conteúdo…",
+      "pt": "Scrum, Agile, Kanban, Content First, Estratégia de Conteúdo, Design de Tom e Voz, Design Conversacional",
+      "en": "Scrum, Agile, Kanban, Content First, Content Strategy, Tone of Voice Design, Conversational Design"
+    },
+    {
+      "id": "t044",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Idiomas",
+      "pt": "Idiomas",
+      "en": "Languages"
+    },
+    {
+      "id": "t045",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Português nativo, Inglês fluente, Espanhol intermediário",
+      "pt": "Português nativo, Inglês fluente, Espanhol intermediário",
+      "en": "Native Portuguese, Fluent English, Intermediate Spanish"
+    },
+    {
+      "id": "t046",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Subtítulo: Ferramentas",
+      "pt": "Ferramentas",
+      "en": "Tools"
+    },
+    {
+      "id": "t047",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Parágrafo: O que uso no dia a dia para pesquisar, desenhar, documentar…",
+      "pt": "O que uso no dia a dia para pesquisar, desenhar, documentar e acompanhar entregas.",
+      "en": "What I use every day to research, design, document and track deliverables."
+    },
+    {
+      "id": "t048",
+      "tipo": "texto",
+      "rotulo": "Cases · Parágrafo: Cases selecionados",
+      "pt": "Cases selecionados",
+      "en": "Selected work"
+    },
+    {
+      "id": "t049",
+      "tipo": "texto",
+      "rotulo": "Cada projeto começa com uma dor real. · Título: Cada projeto começa com uma dor real.",
+      "pt": "Cada projeto começa com uma dor real.",
+      "en": "Every project starts with a real problem."
+    },
+    {
+      "id": "t050",
+      "tipo": "texto",
+      "rotulo": "Processo · Parágrafo: Como trabalho",
+      "pt": "Como trabalho",
+      "en": "How I work"
+    },
+    {
+      "id": "t051",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Título: Do problema real ao resultado real.",
+      "pt": "Do problema real ao resultado real.",
+      "en": "From real problem to real result."
+    },
+    {
+      "id": "t052",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Texto: Do Discovery ao Delivery: CX Research, Content First e vali…",
+      "pt": "Do Discovery ao Delivery: CX Research, Content First e validação por dados.",
+      "en": "From Discovery to Delivery: CX Research, Content First, and data-driven validation."
+    },
+    {
+      "id": "t053",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Texto: Role a página ou use os botões para percorrer as etapas.",
+      "pt": "Role a página ou use os botões para percorrer as etapas.",
+      "en": "Scroll the page or use the buttons to move through the steps."
+    },
+    {
+      "id": "t054",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Texto: Toque nas etapas ou use as setas para percorrer o processo.",
+      "pt": "Toque nas etapas ou use as setas para percorrer o processo.",
+      "en": "Tap a step or use the arrows to move through the process."
+    },
+    {
+      "id": "t055",
+      "tipo": "label",
+      "rotulo": "Do problema real ao resultado real. · Rótulo para leitor de tela: Etapas do processo",
+      "pt": "Etapas do processo",
+      "en": "Process steps"
+    },
+    {
+      "id": "t056",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Texto: Entendo antes de escrever",
+      "pt": "Entendo antes de escrever",
+      "en": "Understand before writing"
+    },
+    {
+      "id": "t057",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Texto: Mapeio o contexto",
+      "pt": "Mapeio o contexto",
+      "en": "Map the context"
+    },
+    {
+      "id": "t058",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Texto: Tomo decisões intencionais",
+      "pt": "Tomo decisões intencionais",
+      "en": "Make intentional decisions"
+    },
+    {
+      "id": "t059",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Texto: Meço e ajusto",
+      "pt": "Meço e ajusto",
+      "en": "Measure and adjust"
+    },
+    {
+      "id": "t060",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Subtítulo: Entendo antes de escrever",
+      "pt": "Entendo antes de escrever",
+      "en": "Understand before writing"
+    },
+    {
+      "id": "t061",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Parágrafo: Converso com quem usa, leio os dados, ouço o atendimento. A…",
+      "pt": "Converso com quem usa, leio os dados, ouço o atendimento. A pergunta certa raramente é a primeira que aparece.",
+      "en": "I talk to users, read the data, listen to support. The right question is rarely the first one that comes up."
+    },
+    {
+      "id": "t062",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Subtítulo: Mapeio o contexto",
+      "pt": "Mapeio o contexto",
+      "en": "Map the context"
+    },
+    {
+      "id": "t063",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Parágrafo: Onde a pessoa está na jornada, o que ela já sabe, o que pre…",
+      "pt": "Onde a pessoa está na jornada, o que ela já sabe, o que precisa saber. Vale para chatbot, e-mail, botão ou FAQ.",
+      "en": "Where the person is in the journey, what they already know, what they need to know. Works for chatbot, email, button or FAQ."
+    },
+    {
+      "id": "t064",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Subtítulo: Tomo decisões intencionais",
+      "pt": "Tomo decisões intencionais",
+      "en": "Make intentional decisions"
+    },
+    {
+      "id": "t065",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Parágrafo: Tom, hierarquia, canal, formato. Cada escolha tem uma razão…",
+      "pt": "Tom, hierarquia, canal, formato. Cada escolha tem uma razão. Nada é por instinto ou convenção.",
+      "en": "Tone, hierarchy, channel, format. Every choice has a reason. Nothing is by instinct or convention."
+    },
+    {
+      "id": "t066",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Subtítulo: Meço e ajusto",
+      "pt": "Meço e ajusto",
+      "en": "Measure and adjust"
+    },
+    {
+      "id": "t067",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Parágrafo: OKRs e KPIs definidos antes de publicar. Ciclos de melhoria…",
+      "pt": "OKRs e KPIs definidos antes de publicar. Ciclos de melhoria contínua. O trabalho não termina no go-live.",
+      "en": "OKRs and KPIs defined before publishing. Continuous improvement cycles. The work doesn't end at go-live."
+    },
+    {
+      "id": "t068",
+      "tipo": "label",
+      "rotulo": "Do problema real ao resultado real. · Rótulo para leitor de tela: Etapa anterior",
+      "pt": "Etapa anterior",
+      "en": "Previous step"
+    },
+    {
+      "id": "t069",
+      "tipo": "label",
+      "rotulo": "Do problema real ao resultado real. · Rótulo para leitor de tela: Próxima etapa",
+      "pt": "Próxima etapa",
+      "en": "Next step"
+    },
+    {
+      "id": "t070",
+      "tipo": "texto",
+      "rotulo": "Do problema real ao resultado real. · Parágrafo: Meu processo em prática: Pesquisa com clientes (CX Research…",
+      "pt": "Meu processo em prática: Pesquisa com clientes (CX Research), Mapeamento da Jornada da Pessoa Usuária, Content First, Construção de Content Systems e Content Ops, Princípios de Conteúdo e Acessibilidade, Integração com IA e Revisão Estratégica, Storytelling.",
+      "en": "My process in practice: Customer Research (CX Research), User Journey Mapping, Content First, Content Systems and Content Ops, Content Principles and Accessibility, AI Integration and Strategic Review, Storytelling."
+    },
+    {
+      "id": "t071",
+      "tipo": "texto",
+      "rotulo": "Na prática · Parágrafo: Na prática · grande instituição brasileira de pagamentos ·…",
+      "pt": "Na prática · grande instituição brasileira de pagamentos · 2023/2025",
+      "en": "In practice · major Brazilian payments institution · 2023/2025"
+    },
+    {
+      "id": "t072",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Título: Chatbot de crédito PJ",
+      "pt": "Chatbot de crédito PJ",
+      "en": "Business credit chatbot"
+    },
+    {
+      "id": "t073",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Texto: O bot usava quatro mensagens para não responder à pergunta…",
+      "pt": "O bot usava quatro mensagens para não responder à pergunta mais básica. O problema não era técnico. Era de conteúdo.",
+      "en": "The bot used four messages to avoid answering the most basic question. The problem wasn't technical. It was content."
+    },
+    {
+      "id": "t074",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Texto: Troque entre antes e depois para ver a diferença.",
+      "pt": "Troque entre antes e depois para ver a diferença.",
+      "en": "Switch between before and after to see the difference."
+    },
+    {
+      "id": "t075",
+      "tipo": "label",
+      "rotulo": "Chatbot de crédito PJ · Rótulo para leitor de tela: Ver a conversa",
+      "pt": "Ver a conversa",
+      "en": "Show the conversation"
+    },
+    {
+      "id": "t076",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Botão: Antes",
+      "pt": "Antes",
+      "en": "Before"
+    },
+    {
+      "id": "t077",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Botão: Depois",
+      "pt": "Depois",
+      "en": "After"
+    },
+    {
+      "id": "t078",
+      "tipo": "label",
+      "rotulo": "Chatbot de crédito PJ · Rótulo para leitor de tela: Conversa antes da mudança",
+      "pt": "Conversa antes da mudança",
+      "en": "Conversation before the change"
+    },
+    {
+      "id": "t079",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Texto: Cliente:",
+      "pt": "Cliente: ",
+      "en": "Customer: "
+    },
+    {
+      "id": "t080",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Texto: Tenho empréstimo disponível?",
+      "pt": "Tenho empréstimo disponível?",
+      "en": "Is there a loan available for me?"
+    },
+    {
+      "id": "t081",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Texto: Sabemos que o empréstimo pode fazer a diferença no seu negó…",
+      "pt": "Sabemos que o empréstimo pode fazer a diferença no seu negócio e é por isso que estamos fazendo melhorias. Por enquanto, apenas uma pequena base de clientes tem o produto disponível.",
+      "en": "We know that a loan can make a difference for your business and that's why we're making improvements. For now, only a small customer base has the product available."
+    },
+    {
+      "id": "t082",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Texto: A gente não consegue te garantir uma oferta no momento, mas…",
+      "pt": "A gente não consegue te garantir uma oferta no momento, mas temos algumas dicas que podem te ajudar a aumentar suas chances de passar pela análise de crédito.",
+      "en": "We can't guarantee you an offer right now, but we have some tips that can help you increase your chances of passing the credit analysis."
+    },
+    {
+      "id": "t083",
+      "tipo": "label",
+      "rotulo": "Chatbot de crédito PJ · Rótulo para leitor de tela: Conversa depois da mudança",
+      "pt": "Conversa depois da mudança",
+      "en": "Conversation after the change"
+    },
+    {
+      "id": "t084",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Texto: Cliente:",
+      "pt": "Cliente: ",
+      "en": "Customer: "
+    },
+    {
+      "id": "t085",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Texto: Tenho empréstimo disponível?",
+      "pt": "Tenho empréstimo disponível?",
+      "en": "Is there a loan available for me?"
+    },
+    {
+      "id": "t086",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Texto: Verifiquei aqui e no momento não há crédito disponível pra…",
+      "pt": "Verifiquei aqui e no momento não há crédito disponível pra você. 😕 Assim que surgir uma oferta, a gente te avisa!",
+      "en": "I checked and there's no credit available for you right now. 😕 As soon as an offer comes up, we'll let you know!"
+    },
+    {
+      "id": "t087",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Parágrafo: Quatro mensagens. Sem responder se tem ou não tem. O client…",
+      "pt": "Quatro mensagens. Sem responder se tem ou não tem. O cliente ainda perguntou de novo no final.",
+      "en": "Four messages. Without answering if available or not. The customer asked again at the end."
+    },
+    {
+      "id": "t088",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Parágrafo: Resposta direta primeiro. Sem dicas não solicitadas. Fecham…",
+      "pt": "Resposta direta primeiro. Sem dicas não solicitadas. Fechamento claro com próximo passo.",
+      "en": "Direct answer first. No unsolicited tips. Clear closing with next step."
+    },
+    {
+      "id": "t089",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Subtítulo: O resultado",
+      "pt": "O resultado",
+      "en": "The result"
+    },
+    {
+      "id": "t090",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Texto: Retenção",
+      "pt": "Retenção",
+      "en": "Retention"
+    },
+    {
+      "id": "t091",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Parágrafo: O que os clientes passaram a dizer: \"respostas mais claras\"…",
+      "pt": "O que os clientes passaram a dizer: \"respostas mais claras\", \"rapidez\", \"agilidade\", \"muito bom atendimento\".",
+      "en": "What customers started saying: \"clearer responses\", \"speed\", \"agility\", \"excellent service\"."
+    },
+    {
+      "id": "t092",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Link: Ler o case completo do chatbot de crédito",
+      "pt": "Ler o case completo do chatbot de crédito",
+      "en": "Read the full credit chatbot case study"
+    },
+    {
+      "id": "t093",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Título: O que dizem sobre trabalhar comigo",
+      "pt": "O que dizem sobre trabalhar comigo",
+      "en": "What people say about working with me"
+    },
+    {
+      "id": "t094",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Os depoimentos abaixo estão em português, no idioma em que…",
+      "pt": "Os depoimentos abaixo estão em português, no idioma em que foram escritos originalmente.",
+      "en": "The testimonials below are kept in Portuguese, the language in which they were originally written."
+    },
+    {
+      "id": "t095",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Designer de IA Conversacional, Knowledge Engineer, Content…",
+      "pt": "Designer de IA Conversacional, Knowledge Engineer, Content Ops",
+      "en": "Conversational AI Designer, Knowledge Engineer, Content Ops"
+    },
+    {
+      "id": "t096",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Quase 3 anos no mesmo time",
+      "pt": "Quase 3 anos no mesmo time",
+      "en": "Nearly 3 years on the same team"
+    },
+    {
+      "id": "t097",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Link: Ver perfil de Elísia Amaral no LinkedIn",
+      "pt": "Ver perfil de Elísia Amaral no LinkedIn",
+      "en": "View Elísia Amaral's LinkedIn profile"
+    },
+    {
+      "id": "t098",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Content Designer Sênior, Product Designer, Design Conversac…",
+      "pt": "Content Designer Sênior, Product Designer, Design Conversacional",
+      "en": "Senior Content Designer, Product Designer, Conversational Design"
+    },
+    {
+      "id": "t099",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Trabalhou no mesmo time",
+      "pt": "Trabalhou no mesmo time",
+      "en": "Worked on the same team"
+    },
+    {
+      "id": "t100",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Link: Ver perfil de Karina Miguel no LinkedIn",
+      "pt": "Ver perfil de Karina Miguel no LinkedIn",
+      "en": "View Karina Miguel's LinkedIn profile"
+    },
+    {
+      "id": "t101",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Coordenadora de Projetos de TI, PMO, Project Manager",
+      "pt": "Coordenadora de Projetos de TI, PMO, Project Manager",
+      "en": "IT Project Coordinator, PMO, Project Manager"
+    },
+    {
+      "id": "t102",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Supervisionou a Samantha diretamente",
+      "pt": "Supervisionou a Samantha diretamente",
+      "en": "Directly supervised Samantha"
+    },
+    {
+      "id": "t103",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Link: Ver perfil de Valéria Azevedo da Silveira no LinkedIn",
+      "pt": "Ver perfil de Valéria Azevedo da Silveira no LinkedIn",
+      "en": "View Valéria Azevedo da Silveira's LinkedIn profile"
+    },
+    {
+      "id": "t104",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Líder de Design de Conteúdo em grande banco",
+      "pt": "Líder de Design de Conteúdo em grande banco",
+      "en": "Content Design Lead at a major bank"
+    },
+    {
+      "id": "t105",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Trabalhou no mesmo time",
+      "pt": "Trabalhou no mesmo time",
+      "en": "Worked on the same team"
+    },
+    {
+      "id": "t106",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Link: Ver perfil de Elisa Ribeiro no LinkedIn",
+      "pt": "Ver perfil de Elisa Ribeiro no LinkedIn",
+      "en": "View Elisa Ribeiro's LinkedIn profile"
+    },
+    {
+      "id": "t107",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Link: Ler mais depoimentos",
+      "pt": "Ler mais depoimentos",
+      "en": "Read more testimonials"
+    },
+    {
+      "id": "t108",
+      "tipo": "texto",
+      "rotulo": "Notas · Parágrafo: Notas",
+      "pt": "Notas",
+      "en": "Notes"
+    },
+    {
+      "id": "t109",
+      "tipo": "texto",
+      "rotulo": "Textos sobre design, linguagem e tecnologia. · Título: Textos sobre design, linguagem e tecnologia.",
+      "pt": "Textos sobre design, linguagem e tecnologia.",
+      "en": "Writing on design, language and technology."
+    },
+    {
+      "id": "t110",
+      "tipo": "texto",
+      "rotulo": "Textos sobre design, linguagem e tecnologia. · Parágrafo: Reflexões que não cabem em case. Escritas para pensar junto…",
+      "pt": "Reflexões que não cabem em case. Escritas para pensar junto, não para convencer.",
+      "en": "Reflections that don't fit in a case study. Written to think together, not to persuade."
+    },
+    {
+      "id": "t111",
+      "tipo": "texto",
+      "rotulo": "Textos sobre design, linguagem e tecnologia. · Parágrafo: Os textos aparecem aqui assim que forem publicados no Subst…",
+      "pt": "Os textos aparecem aqui assim que forem publicados no Substack.",
+      "en": "Posts will show up here as soon as they're published on Substack."
+    },
+    {
+      "id": "t112",
+      "tipo": "texto",
+      "rotulo": "Textos sobre design, linguagem e tecnologia. · Link: Ler todas as notas no Substack",
+      "pt": "Ler todas as notas no Substack",
+      "en": "Read all notes on Substack"
+    },
+    {
+      "id": "t113",
+      "tipo": "texto",
+      "rotulo": "Trajetória · Texto: 2025 –",
+      "pt": "2025 –",
+      "en": "2025 –"
+    },
+    {
+      "id": "t114",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: XVII",
+      "pt": "XVII",
+      "en": "XVII"
+    },
+    {
+      "id": "t115",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: XVIII",
+      "pt": "XVIII",
+      "en": "XVIII"
+    },
+    {
+      "id": "t116",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: XIX",
+      "pt": "XIX",
+      "en": "XIX"
+    },
+    {
+      "id": "t117",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Figma",
+      "pt": "Figma",
+      "en": "Figma"
+    },
+    {
+      "id": "t118",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Miro",
+      "pt": "Miro",
+      "en": "Miro"
+    },
+    {
+      "id": "t119",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Jira",
+      "pt": "Jira",
+      "en": "Jira"
+    },
+    {
+      "id": "t120",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Confluence",
+      "pt": "Confluence",
+      "en": "Confluence"
+    },
+    {
+      "id": "t121",
+      "tipo": "texto",
+      "rotulo": "Sobre mim · Texto: Salesforce",
+      "pt": "Salesforce",
+      "en": "Salesforce"
+    },
+    {
+      "id": "t122",
+      "tipo": "texto",
+      "rotulo": "Chatbot de crédito PJ · Texto: CSAT",
+      "pt": "CSAT",
+      "en": "CSAT"
+    },
+    {
+      "id": "t123",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: “Trabalhamos por quase 3 anos em projetos de chatbots, e el…",
+      "pt": "“Trabalhamos por quase 3 anos em projetos de chatbots, e ela sempre deu o melhor em todas as entregas, focando na centralidade no cliente, na solução de problemas e no aprendizado contínuo. Além de ótima UX Writer, ajuda muito também na frente de UX Research.”",
+      "en": "“Trabalhamos por quase 3 anos em projetos de chatbots, e ela sempre deu o melhor em todas as entregas, focando na centralidade no cliente, na solução de problemas e no aprendizado contínuo. Além de ótima UX Writer, ajuda muito também na frente de UX Research.”"
+    },
+    {
+      "id": "t124",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Elísia Amaral",
+      "pt": "Elísia Amaral",
+      "en": "Elísia Amaral"
+    },
+    {
+      "id": "t125",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: “Samantha é uma profissional dedicada e comprometida com as…",
+      "pt": "“Samantha é uma profissional dedicada e comprometida com as suas entregas. Se envolvia na jornada das pessoas usuárias de ponta a ponta, identificando pontos de dor e melhorias para os fluxos. Além disso, estava envolvida na construção de conteúdos consistentes, simples e acessíveis.”",
+      "en": "“Samantha é uma profissional dedicada e comprometida com as suas entregas. Se envolvia na jornada das pessoas usuárias de ponta a ponta, identificando pontos de dor e melhorias para os fluxos. Além disso, estava envolvida na construção de conteúdos consistentes, simples e acessíveis.”"
+    },
+    {
+      "id": "t126",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Karina Miguel",
+      "pt": "Karina Miguel",
+      "en": "Karina Miguel"
+    },
+    {
+      "id": "t127",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: “Super recomendo essa profissional comprometida, responsáve…",
+      "pt": "“Super recomendo essa profissional comprometida, responsável, esforçada, organizada e que possui grande agilidade em suas entregas. Além de todos os elogios profissionais, ela consegue cativar a todos por onde passa.”",
+      "en": "“Super recomendo essa profissional comprometida, responsável, esforçada, organizada e que possui grande agilidade em suas entregas. Além de todos os elogios profissionais, ela consegue cativar a todos por onde passa.”"
+    },
+    {
+      "id": "t128",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Valéria Azevedo da Silveira",
+      "pt": "Valéria Azevedo da Silveira",
+      "en": "Valéria Azevedo da Silveira"
+    },
+    {
+      "id": "t129",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: “Trabalhar com a Samy é incrível, ela é uma pessoa muito de…",
+      "pt": "“Trabalhar com a Samy é incrível, ela é uma pessoa muito dedicada e topa qualquer desafio. Aprende super rápido e busca melhorar todos os dias, além de sempre pensar no que é melhor para os nossos clientes.”",
+      "en": "“Trabalhar com a Samy é incrível, ela é uma pessoa muito dedicada e topa qualquer desafio. Aprende super rápido e busca melhorar todos os dias, além de sempre pensar no que é melhor para os nossos clientes.”"
+    },
+    {
+      "id": "t130",
+      "tipo": "texto",
+      "rotulo": "O que dizem sobre trabalhar comigo · Parágrafo: Elisa Ribeiro",
+      "pt": "Elisa Ribeiro",
+      "en": "Elisa Ribeiro"
+    }
+  ]
 }

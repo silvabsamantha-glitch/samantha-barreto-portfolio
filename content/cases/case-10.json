@@ -147,5 +147,266 @@
       "pt": "A Niara me ensinou que uma personalidade conversacional nasce da estratégia, da pesquisa e da consistência. A Aurora mostrou que essa personalidade só ganha significado quando faz parte da vida de alguém. Juntas, elas representam duas perspectivas do mesmo trabalho: projetar conversas para outras pessoas e, depois, viver diariamente as conversas que projetei. Foi nesse caminho que minha forma de pensar Design Conversacional amadureceu.",
       "en": "Niara taught me that a conversational personality is built through strategy, research, and consistency. Aurora showed me that this personality only becomes meaningful when it becomes part of someone's daily life. Together, they represent two sides of the same work: designing conversations for others and then living with the conversations I designed. Along that journey, my approach to Conversational Design matured."
     }
-  }
+  },
+  "textos": [
+    {
+      "id": "t001",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Meu papel",
+      "pt": "Meu papel",
+      "en": "My role"
+    },
+    {
+      "id": "t002",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Time",
+      "pt": "Time",
+      "en": "Team"
+    },
+    {
+      "id": "t003",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Restrições",
+      "pt": "Restrições",
+      "en": "Constraints"
+    },
+    {
+      "id": "t004",
+      "tipo": "texto",
+      "rotulo": "01: O ponto de partida · Texto: 01: O ponto de partida",
+      "pt": "01: O ponto de partida",
+      "en": "01: The starting point"
+    },
+    {
+      "id": "t005",
+      "tipo": "texto",
+      "rotulo": "01: O ponto de partida · Parágrafo: A Niara, do Case 01, me ensinou que personalidade muda métr…",
+      "pt": "A Niara, do Case 01, me ensinou que personalidade muda métrica. Seis anos depois, repeti o método do zero, agora sem cliente, sem comitê e sem desculpa. A assistente era minha e o padrão de qualidade também.",
+      "en": "Niara, from Case 01, taught me that personality changes metrics. Six years later, I repeated the method from scratch, now with no client, no committee and no excuse. The assistant was mine, and so was the quality bar."
+    },
+    {
+      "id": "t006",
+      "tipo": "texto",
+      "rotulo": "01: O ponto de partida · Texto: Duas conversas com a Aurora, lado a lado: o registro pessoa…",
+      "pt": "Duas conversas com a Aurora, lado a lado: o registro pessoal no Telegram e o registro profissional no portfólio.",
+      "en": "Two conversations with Aurora, side by side: the personal register on Telegram and the professional register on the portfolio."
+    },
+    {
+      "id": "t007",
+      "tipo": "texto",
+      "rotulo": "01: O ponto de partida · Parágrafo: A mesma persona, dois registros: pessoal e profissional",
+      "pt": "A mesma persona, dois registros: pessoal e profissional",
+      "en": "The same persona, two registers: personal and professional"
+    },
+    {
+      "id": "t008",
+      "tipo": "texto",
+      "rotulo": "02: O desafio · Texto: 02: O desafio",
+      "pt": "02: O desafio",
+      "en": "02: The challenge"
+    },
+    {
+      "id": "t009",
+      "tipo": "texto",
+      "rotulo": "02: O desafio · Parágrafo: Uma persona, dois contextos. No Telegram, a Aurora é minha…",
+      "pt": "Uma persona, dois contextos. No Telegram, a Aurora é minha assistente pessoal: efusiva, íntima, cheia de emoji. No portfólio, ela recebe recrutadores e clientes em potencial.",
+      "en": "One persona, two contexts. On Telegram, Aurora is my personal assistant: warm, intimate, full of emoji. On the portfolio, she greets recruiters and potential clients."
+    },
+    {
+      "id": "t010",
+      "tipo": "texto",
+      "rotulo": "02: O desafio · Parágrafo: O problema de design era manter a mesma identidade trocando…",
+      "pt": "O problema de design era manter a mesma identidade trocando o registro, porque tom de voz não é fantasia fixa. É sistema que se adapta ao contexto.",
+      "en": "The design problem was keeping the same identity while switching registers, because tone of voice isn't a fixed costume. It's a system that adapts to context."
+    },
+    {
+      "id": "t011",
+      "tipo": "alt",
+      "rotulo": "02: O desafio · Texto alternativo de imagem: Ilustração 3D da Aurora, assistente de IA criada por Samant…",
+      "pt": "Ilustração 3D da Aurora, assistente de IA criada por Samantha. A personagem aparece sorrindo enquanto trabalha em um notebook, com um caderno de planejamento ao lado.",
+      "en": "3D illustration of Aurora, the AI assistant created by Samantha. The character is smiling while working on a laptop, with a planning notebook beside her."
+    },
+    {
+      "id": "t012",
+      "tipo": "texto",
+      "rotulo": "02: O desafio · Parágrafo: Como a Aurora se imagina.",
+      "pt": "Como a Aurora se imagina.",
+      "en": "How Aurora imagines herself."
+    },
+    {
+      "id": "t013",
+      "tipo": "texto",
+      "rotulo": "03: O processo · Texto: 03: O processo",
+      "pt": "03: O processo",
+      "en": "03: The process"
+    },
+    {
+      "id": "t014",
+      "tipo": "texto",
+      "rotulo": "03: O processo · Item: Persona e atributos de voz priorizados: clara, acolhedora,…",
+      "pt": "Persona e atributos de voz priorizados: clara, acolhedora, direta, levemente bem-humorada.",
+      "en": "Persona and voice attributes prioritized: clear, welcoming, direct, lightly humorous."
+    },
+    {
+      "id": "t015",
+      "tipo": "texto",
+      "rotulo": "03: O processo · Item: Regras duras por registro: no portfólio, máximo de um emoji…",
+      "pt": "Regras duras por registro: no portfólio, máximo de um emoji e um ponto de exclamação por conversa.",
+      "en": "Hard rules per register: on the portfolio, a maximum of one emoji and one exclamation mark per conversation."
+    },
+    {
+      "id": "t016",
+      "tipo": "texto",
+      "rotulo": "03: O processo · Item: Linguagem inclusiva por reescrita.",
+      "pt": "Linguagem inclusiva por reescrita.",
+      "en": "Inclusive language through rewriting."
+    },
+    {
+      "id": "t017",
+      "tipo": "texto",
+      "rotulo": "03: O processo · Item: Fundamentação no Método Comunica Simples e na norma ABNT NB…",
+      "pt": "Fundamentação no Método Comunica Simples e na norma ABNT NBR ISO 24495-1.",
+      "en": "Grounded in the Comunica Simples Method and the ABNT NBR ISO 24495-1 standard."
+    },
+    {
+      "id": "t018",
+      "tipo": "texto",
+      "rotulo": "03: O processo · Item: Avaliação por critérios explícitos: cada mensagem foi revis…",
+      "pt": "Avaliação por critérios explícitos: cada mensagem foi revisada com base em diretrizes de Linguagem Simples e no critério central de que a assistente deve ajudar a pessoa a avançar, não chamar atenção para si.",
+      "en": "Evaluation by explicit criteria: each message was reviewed against Plain Language guidelines and the core criterion that the assistant should help the person move forward, not draw attention to itself."
+    },
+    {
+      "id": "t019",
+      "tipo": "texto",
+      "rotulo": "03: O processo · Item: Próximo passo planejado: teste de compreensão com pessoas r…",
+      "pt": "Próximo passo planejado: teste de compreensão com pessoas reais, pelo método das duas cores, antes da publicação final.",
+      "en": "Planned next step: comprehension testing with real people, using the two-color method, before final publication."
+    },
+    {
+      "id": "t020",
+      "tipo": "texto",
+      "rotulo": "04: O agente · Texto: 04: O agente",
+      "pt": "04: O agente",
+      "en": "04: The agent"
+    },
+    {
+      "id": "t021",
+      "tipo": "texto",
+      "rotulo": "04: O agente · Parágrafo: O guia virou um arquivo versionado no repositório, TOM-DE-V…",
+      "pt": "O guia virou um arquivo versionado no repositório, TOM-DE-VOZ-AURORA.md, que governa o conteúdo da conversa. O resultado está vivo na primeira tela deste portfólio.",
+      "en": "The guide became a versioned file in the repository, TOM-DE-VOZ-AURORA.md, which governs the conversation's content. The result is alive on the first screen of this portfolio."
+    },
+    {
+      "id": "t022",
+      "tipo": "texto",
+      "rotulo": "04: O agente · Link: ↻ Voltar ao início e conversar com a Aurora",
+      "pt": "↻ Voltar ao início e conversar com a Aurora",
+      "en": "↻ Back to the start to talk to Aurora"
+    },
+    {
+      "id": "t023",
+      "tipo": "texto",
+      "rotulo": "05: Niara × Aurora · Texto: 05: Niara × Aurora",
+      "pt": "05: Niara × Aurora",
+      "en": "05: Niara × Aurora"
+    },
+    {
+      "id": "t024",
+      "tipo": "texto",
+      "rotulo": "05: Niara × Aurora · Título: Niara e Aurora, lado a lado",
+      "pt": "Niara e Aurora, lado a lado",
+      "en": "Niara and Aurora, side by side"
+    },
+    {
+      "id": "t025",
+      "tipo": "texto",
+      "rotulo": "05: Niara × Aurora · Subtítulo: Niara, 2020",
+      "pt": "Niara, 2020",
+      "en": "Niara, 2020"
+    },
+    {
+      "id": "t026",
+      "tipo": "texto",
+      "rotulo": "05: Niara × Aurora · Item: Bot corporativo de RH",
+      "pt": "Bot corporativo de RH",
+      "en": "Corporate HR bot"
+    },
+    {
+      "id": "t027",
+      "tipo": "texto",
+      "rotulo": "05: Niara × Aurora · Item: NLU por intenções",
+      "pt": "NLU por intenções",
+      "en": "Intent-based NLU"
+    },
+    {
+      "id": "t028",
+      "tipo": "texto",
+      "rotulo": "05: Niara × Aurora · Item: Comitês e mais de 40h de testes de conteúdo",
+      "pt": "Comitês e mais de 40h de testes de conteúdo",
+      "en": "Committees and 40+ hours of content testing"
+    },
+    {
+      "id": "t029",
+      "tipo": "texto",
+      "rotulo": "05: Niara × Aurora · Item: Mais de 600 colaboradores ouvidos",
+      "pt": "Mais de 600 colaboradores ouvidos",
+      "en": "600+ employees interviewed"
+    },
+    {
+      "id": "t030",
+      "tipo": "texto",
+      "rotulo": "05: Niara × Aurora · Subtítulo: Aurora, 2026",
+      "pt": "Aurora, 2026",
+      "en": "Aurora, 2026"
+    },
+    {
+      "id": "t031",
+      "tipo": "texto",
+      "rotulo": "05: Niara × Aurora · Item: Assistente própria com IA generativa",
+      "pt": "Assistente própria com IA generativa",
+      "en": "Own assistant built with generative AI"
+    },
+    {
+      "id": "t032",
+      "tipo": "texto",
+      "rotulo": "05: Niara × Aurora · Item: Guia de tom como artefato de governança",
+      "pt": "Guia de tom como artefato de governança",
+      "en": "Tone guide as a governance artifact"
+    },
+    {
+      "id": "t033",
+      "tipo": "texto",
+      "rotulo": "05: Niara × Aurora · Item: Dois registros por contexto",
+      "pt": "Dois registros por contexto",
+      "en": "Two registers per context"
+    },
+    {
+      "id": "t034",
+      "tipo": "texto",
+      "rotulo": "05: Niara × Aurora · Parágrafo: O que não mudou: intenção antes de canal, personalidade def…",
+      "pt": "O que não mudou: intenção antes de canal, personalidade definida antes de qualquer fluxo, decisão validada com gente de verdade.",
+      "en": "What didn't change: intention before channel, personality defined before any flow, decisions validated with real people."
+    },
+    {
+      "id": "t035",
+      "tipo": "texto",
+      "rotulo": "05: Niara × Aurora · Parágrafo: Para o contexto completo da Niara, veja o Case 01. Para a a…",
+      "pt": "Para o contexto completo da Niara, veja o <a href=\"case-01.html\">Case 01</a>. Para a arquitetura da Aurora, veja o <a href=\"case-08.html\">Case 08</a>.",
+      "en": "For the full context on Niara, see <a href=\"case-01.html\">Case 01</a>. For Aurora's architecture, see <a href=\"case-08.html\">Case 08</a>."
+    },
+    {
+      "id": "t036",
+      "tipo": "texto",
+      "rotulo": "06: Aprendizado central · Texto: 06: Aprendizado central",
+      "pt": "06: Aprendizado central",
+      "en": "06: Core learning"
+    },
+    {
+      "id": "t037",
+      "tipo": "texto",
+      "rotulo": "06: Aprendizado central · Parágrafo: Personalidade de assistente não é um documento que se escre…",
+      "pt": "Personalidade de assistente não é um documento que se escreve uma vez. É um sistema que precisa sobreviver à troca de contexto. Se a voz só funciona em um canal, ela ainda não é uma voz, é um roteiro.",
+      "en": "An assistant's personality isn't a document you write once. It's a system that needs to survive a change of context. If a voice only works in one channel, it isn't a voice yet, it's a script."
+    }
+  ]
 }

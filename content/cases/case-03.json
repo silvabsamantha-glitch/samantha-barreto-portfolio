@@ -114,5 +114,329 @@
         "en": "Aligned content, UX, and conversational architecture to ensure a consistent experience."
       }
     ]
-  }
+  },
+  "textos": [
+    {
+      "id": "t001",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Meu papel",
+      "pt": "Meu papel",
+      "en": "My role"
+    },
+    {
+      "id": "t002",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Time",
+      "pt": "Time",
+      "en": "Team"
+    },
+    {
+      "id": "t003",
+      "tipo": "texto",
+      "rotulo": "Topo da página · Texto: Restrições",
+      "pt": "Restrições",
+      "en": "Constraints"
+    },
+    {
+      "id": "t004",
+      "tipo": "texto",
+      "rotulo": "01: O contexto · Texto: 01: O contexto",
+      "pt": "01: O contexto",
+      "en": "01: Context"
+    },
+    {
+      "id": "t005",
+      "tipo": "alt",
+      "rotulo": "01: O contexto · Texto alternativo de imagem: Diagrama do processo Content First",
+      "pt": "Diagrama do processo Content First",
+      "en": "Content First process diagram"
+    },
+    {
+      "id": "t006",
+      "tipo": "texto",
+      "rotulo": "01: O contexto · Parágrafo: O processo Content First",
+      "pt": "O processo Content First",
+      "en": "The Content First process"
+    },
+    {
+      "id": "t007",
+      "tipo": "texto",
+      "rotulo": "01: O contexto · Parágrafo: A instituição estava lançando seu primeiro assistente virtu…",
+      "pt": "A instituição estava lançando seu primeiro assistente virtual de seguros. Sem histórico, sem fluxos herdados, sem legado para respeitar. Uma folha em branco e uma oportunidade para fazer do jeito certo desde o começo.",
+      "en": "The institution was launching its first insurance virtual assistant. No history, no inherited flows, no legacy to respect. A blank canvas and an opportunity to do it right from the start."
+    },
+    {
+      "id": "t008",
+      "tipo": "texto",
+      "rotulo": "01: O contexto · Parágrafo: O objetivo era entregar um atendimento completo: da contrat…",
+      "pt": "O objetivo era entregar um atendimento completo: da contratação até a ativação do sinistro. E ser melhor que os concorrentes já no lançamento.",
+      "en": "The goal was to deliver complete service: from contracting to claims activation. And to be better than competitors right at launch."
+    },
+    {
+      "id": "t009",
+      "tipo": "texto",
+      "rotulo": "01: O contexto · Parágrafo: A decisão mais importante que tomamos foi não começar pelo…",
+      "pt": "A decisão mais importante que tomamos foi <strong>não começar pelo fluxo</strong>. Começamos pela intenção do usuário e pelo resultado que queríamos entregar. O fluxo veio depois, como consequência.",
+      "en": "The most important decision we made was <strong>not to start with the flow</strong>. We started with user intention and the outcome we wanted to deliver. The flow came later, as a consequence."
+    },
+    {
+      "id": "t010",
+      "tipo": "texto",
+      "rotulo": "02: Intenção e resultado primeiro · Texto: 02: Intenção e resultado primeiro",
+      "pt": "02: Intenção e resultado primeiro",
+      "en": "02: Intention and outcome first"
+    },
+    {
+      "id": "t011",
+      "tipo": "texto",
+      "rotulo": "02: Intenção e resultado primeiro · Texto: Intenção do usuário",
+      "pt": "Intenção do usuário",
+      "en": "User intention"
+    },
+    {
+      "id": "t012",
+      "tipo": "texto",
+      "rotulo": "02: Intenção e resultado primeiro · Texto: Quer um seguro que caiba no orçamento",
+      "pt": "Quer um seguro que caiba no orçamento",
+      "en": "Wants insurance that fits the budget"
+    },
+    {
+      "id": "t013",
+      "tipo": "texto",
+      "rotulo": "02: Intenção e resultado primeiro · Texto: Estado mental: incerteza sobre cobertura, medo de pagar mai…",
+      "pt": "Estado mental: incerteza sobre cobertura, medo de pagar mais do que precisa, dúvida sobre o que está comprando de fato.",
+      "en": "Mental state: uncertainty about coverage, fear of paying more than needed, doubt about what they're actually buying."
+    },
+    {
+      "id": "t014",
+      "tipo": "texto",
+      "rotulo": "02: Intenção e resultado primeiro · Texto: Resultado esperado",
+      "pt": "Resultado esperado",
+      "en": "Expected outcome"
+    },
+    {
+      "id": "t015",
+      "tipo": "texto",
+      "rotulo": "02: Intenção e resultado primeiro · Texto: Seguro contratado",
+      "pt": "Seguro contratado",
+      "en": "Insurance contracted"
+    },
+    {
+      "id": "t016",
+      "tipo": "texto",
+      "rotulo": "02: Intenção e resultado primeiro · Texto: Com a pessoa entendendo o que está levando, confiante na es…",
+      "pt": "Com a pessoa entendendo o que está levando, confiante na escolha e sem dúvidas que gerem arrependimento depois.",
+      "en": "With the person understanding what they're getting, confident in their choice and without doubts that will cause regret later."
+    },
+    {
+      "id": "t017",
+      "tipo": "texto",
+      "rotulo": "03: Mapeando os dois lados · Texto: 03: Mapeando os dois lados",
+      "pt": "03: Mapeando os dois lados",
+      "en": "03: Mapping both sides"
+    },
+    {
+      "id": "t018",
+      "tipo": "texto",
+      "rotulo": "03: Mapeando os dois lados · Parágrafo: Uma boa jornada de seguros precisa satisfazer dois objetivo…",
+      "pt": "Uma boa jornada de seguros precisa satisfazer dois objetivos ao mesmo tempo: o que o segurado precisa e o que a seguradora precisa saber para oferecer o produto certo.",
+      "en": "A good insurance journey needs to satisfy two goals at the same time: what the insured needs and what the insurer needs to know to offer the right product."
+    },
+    {
+      "id": "t019",
+      "tipo": "texto",
+      "rotulo": "03: Mapeando os dois lados · Texto: Objetivos do segurado",
+      "pt": "Objetivos do segurado",
+      "en": "Insured's goals"
+    },
+    {
+      "id": "t020",
+      "tipo": "texto",
+      "rotulo": "03: Mapeando os dois lados · Texto: Ter um seguro que funcione quando precisar",
+      "pt": "Ter um seguro que funcione quando precisar",
+      "en": "Have insurance that works when needed"
+    },
+    {
+      "id": "t021",
+      "tipo": "texto",
+      "rotulo": "03: Mapeando os dois lados · Texto: Encontrar uma opção que caiba no orçamento",
+      "pt": "Encontrar uma opção que caiba no orçamento",
+      "en": "Find an option that fits the budget"
+    },
+    {
+      "id": "t022",
+      "tipo": "texto",
+      "rotulo": "03: Mapeando os dois lados · Texto: Não se preocupar com imprevistos",
+      "pt": "Não se preocupar com imprevistos",
+      "en": "Not worry about unexpected events"
+    },
+    {
+      "id": "t023",
+      "tipo": "texto",
+      "rotulo": "03: Mapeando os dois lados · Texto: Objetivos da seguradora",
+      "pt": "Objetivos da seguradora",
+      "en": "Insurer's goals"
+    },
+    {
+      "id": "t024",
+      "tipo": "texto",
+      "rotulo": "03: Mapeando os dois lados · Texto: Conhecer o perfil do cliente",
+      "pt": "Conhecer o perfil do cliente",
+      "en": "Understand the client's profile"
+    },
+    {
+      "id": "t025",
+      "tipo": "texto",
+      "rotulo": "03: Mapeando os dois lados · Texto: Oferecer o seguro mais adequado ao perfil",
+      "pt": "Oferecer o seguro mais adequado ao perfil",
+      "en": "Offer the most suitable insurance for the profile"
+    },
+    {
+      "id": "t026",
+      "tipo": "texto",
+      "rotulo": "03: Mapeando os dois lados · Texto: Entregar a melhor opção dentro do orçamento",
+      "pt": "Entregar a melhor opção dentro do orçamento",
+      "en": "Deliver the best option within the budget"
+    },
+    {
+      "id": "t027",
+      "tipo": "texto",
+      "rotulo": "03: Mapeando os dois lados · Parágrafo: Quando os dois lados estão claros, a conversa se projeta qu…",
+      "pt": "Quando os dois lados estão claros, a conversa se projeta quase sozinha. Você sabe o que perguntar, em que ordem e por quê.",
+      "en": "When both sides are clear, the conversation almost designs itself. You know what to ask, in what order and why."
+    },
+    {
+      "id": "t028",
+      "tipo": "texto",
+      "rotulo": "04: Da encenação à jornada · Texto: 04: Da encenação à jornada",
+      "pt": "04: Da encenação à jornada",
+      "en": "04: From scripting to journey"
+    },
+    {
+      "id": "t029",
+      "tipo": "alt",
+      "rotulo": "04: Da encenação à jornada · Texto alternativo de imagem: Árvore de decisão do assistente de seguros",
+      "pt": "Árvore de decisão do assistente de seguros",
+      "en": "Insurance assistant decision tree"
+    },
+    {
+      "id": "t030",
+      "tipo": "texto",
+      "rotulo": "04: Da encenação à jornada · Parágrafo: A intenção define o caminho",
+      "pt": "A intenção define o caminho",
+      "en": "Intention defines the path"
+    },
+    {
+      "id": "t031",
+      "tipo": "texto",
+      "rotulo": "04: Da encenação à jornada · Parágrafo: Antes de escrever o fluxo formal, encenamos a conversa como…",
+      "pt": "Antes de escrever o fluxo formal, encenamos a conversa como se fosse real. Essa etapa revelou lacunas que o fluxo formal não teria mostrado: perguntas que o segurado faz fora de ordem, informações que ele assume que o assistente já sabe.",
+      "en": "Before writing the formal flow, we scripted the conversation as if it were real. This step revealed gaps that the formal flow wouldn't have shown: questions the insured asks out of order, information they assume the assistant already knows."
+    },
+    {
+      "id": "t032",
+      "tipo": "texto",
+      "rotulo": "04: Da encenação à jornada · Parágrafo: Com a encenação validada, transformamos os passos em uma jo…",
+      "pt": "Com a encenação validada, transformamos os passos em uma jornada estruturada. Sempre partindo da intenção do usuário e garantindo que cada etapa tinha uma razão clara de existir.",
+      "en": "With the script validated, we transformed the steps into a structured journey. Always starting from the user's intention and ensuring each step had a clear reason to exist."
+    },
+    {
+      "id": "t033",
+      "tipo": "texto",
+      "rotulo": "04: Da encenação à jornada · Texto: Intenção do usuário",
+      "pt": "Intenção do usuário",
+      "en": "User intention"
+    },
+    {
+      "id": "t034",
+      "tipo": "texto",
+      "rotulo": "04: Da encenação à jornada · Texto: Valores e opções",
+      "pt": "Valores e opções",
+      "en": "Values and options"
+    },
+    {
+      "id": "t035",
+      "tipo": "texto",
+      "rotulo": "04: Da encenação à jornada · Texto: Forma de pagamento",
+      "pt": "Forma de pagamento",
+      "en": "Payment method"
+    },
+    {
+      "id": "t036",
+      "tipo": "texto",
+      "rotulo": "04: Da encenação à jornada · Texto: Benefícios do seguro",
+      "pt": "Benefícios do seguro",
+      "en": "Insurance benefits"
+    },
+    {
+      "id": "t037",
+      "tipo": "texto",
+      "rotulo": "04: Da encenação à jornada · Texto: Seguro contratado",
+      "pt": "Seguro contratado",
+      "en": "Insurance contracted"
+    },
+    {
+      "id": "t038",
+      "tipo": "texto",
+      "rotulo": "04: Da encenação à jornada · Parágrafo: Cada etapa da jornada foi construída a partir da encenação,…",
+      "pt": "Cada etapa da jornada foi construída a partir da encenação, não o contrário. O conteúdo ditou a estrutura, não a estrutura ditou o conteúdo.",
+      "en": "Each step of the journey was built from the script, not the other way around. Content dictated the structure, not the structure dictated the content."
+    },
+    {
+      "id": "t039",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: 05: Decisões de design",
+      "pt": "05: Decisões de design",
+      "en": "05: Design decisions"
+    },
+    {
+      "id": "t040",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: Por que começar pela intenção e não pelo fluxo?",
+      "pt": "Por que começar pela intenção e não pelo fluxo?",
+      "en": "Why start with intention rather than the flow?"
+    },
+    {
+      "id": "t041",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: Fluxos projetados sem intenção clara tendem a ser completos…",
+      "pt": "Fluxos projetados sem intenção clara tendem a ser completos para quem os criou e confusos para quem usa. Quando você começa pela pergunta sobre o que a pessoa quer e o que significa ter entregado bem, o fluxo se torna uma consequência, não um ponto de partida.",
+      "en": "Flows designed without clear intention tend to be complete for those who created them and confusing for those who use them. When you start with the question of what the person wants and what delivering well looks like, the flow becomes a consequence, not a starting point."
+    },
+    {
+      "id": "t042",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: Para que serve a encenação antes do fluxo?",
+      "pt": "Para que serve a encenação antes do fluxo?",
+      "en": "What is the purpose of scripting before the flow?"
+    },
+    {
+      "id": "t043",
+      "tipo": "texto",
+      "rotulo": "05: Decisões de design · Texto: A encenação simula o caos real de uma conversa: perguntas f…",
+      "pt": "A encenação simula o caos real de uma conversa: perguntas fora de ordem, informações assumidas, contextos não previstos. Um fluxo formal esconde esses problemas porque está organizado demais. A encenação os expõe antes que o usuário real os encontre.",
+      "en": "Scripting simulates the real chaos of a conversation: questions out of order, assumed information, unforeseen contexts. A formal flow hides these problems because it's too organized. Scripting exposes them before the real user encounters them."
+    },
+    {
+      "id": "t044",
+      "tipo": "texto",
+      "rotulo": "06: O que mudou · Texto: 06: O que mudou",
+      "pt": "06: O que mudou",
+      "en": "06: What changed"
+    },
+    {
+      "id": "t045",
+      "tipo": "texto",
+      "rotulo": "07: O aprendizado · Texto: 07: O aprendizado",
+      "pt": "07: O aprendizado",
+      "en": "07: The learning"
+    },
+    {
+      "id": "t046",
+      "tipo": "texto",
+      "rotulo": "07: O aprendizado · Parágrafo: Quando você tem uma folha em branco, a tentação é começar a…",
+      "pt": "Quando você tem uma folha em branco, a tentação é começar a preencher. A decisão mais difícil e mais valiosa é resistir a essa tentação e fazer as perguntas certas antes de escrever qualquer coisa.",
+      "en": "When you have a blank canvas, the temptation is to start filling it. The hardest and most valuable decision is to resist that temptation and ask the right questions before writing anything."
+    }
+  ]
 }

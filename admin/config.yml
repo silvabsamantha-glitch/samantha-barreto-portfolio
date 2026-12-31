@@ -180,6 +180,23 @@ collections:
               - { name: altPt, label: "Texto alternativo (PT)", widget: string }
               - { name: altEn, label: "Texto alternativo (EN)", widget: string }
 
+      - name: textos
+        label: "Outros textos da página do case"
+        hint: "Todos os outros textos desta página, na ordem em que aparecem. Cada item mostra a seção e o começo do texto. Trechos entre < e > são formatação (negrito, link, quebra de linha): edite só as palavras ao redor."
+        widget: list
+        required: false
+        allow_add: false
+        allow_remove: false
+        allow_reorder: false
+        collapsed: true
+        summary: "{{fields.rotulo}}"
+        fields:
+          - { name: id, widget: hidden }
+          - { name: tipo, widget: hidden }
+          - { name: rotulo, widget: hidden }
+          - { name: pt, label: "Português", widget: text }
+          - { name: en, label: "Inglês (EUA)", widget: text }
+
   - name: home
     label: "Conteúdo · Página inicial"
     files:
@@ -336,6 +353,23 @@ collections:
                       - { name: pt, widget: string, pattern: ["^.{1,30}$", "Máximo de 30 caracteres"] }
                       - { name: en, widget: string, pattern: ["^.{1,30}$", "Máximo de 30 caracteres"] }
 
+          - name: textos
+            label: "Outros textos da home"
+            hint: "Todos os outros textos desta página, na ordem em que aparecem. Cada item mostra a seção e o começo do texto. Trechos entre < e > são formatação (negrito, link, quebra de linha): edite só as palavras ao redor."
+            widget: list
+            required: false
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{fields.rotulo}}"
+            fields:
+              - { name: id, widget: hidden }
+              - { name: tipo, widget: hidden }
+              - { name: rotulo, widget: hidden }
+              - { name: pt, label: "Português", widget: text }
+              - { name: en, label: "Inglês (EUA)", widget: text }
+
   - name: about
     label: "Conteúdo · Página Sobre"
     files:
@@ -384,6 +418,23 @@ collections:
                 hint: "Exatamente 13 itens — inclua o emoji no início do texto, como nos exemplos."
                 fields: [{ name: pt, widget: string }, { name: en, widget: string }]
 
+          - name: textos
+            label: "Outros textos da página Sobre"
+            hint: "Todos os outros textos desta página, na ordem em que aparecem. Cada item mostra a seção e o começo do texto. Trechos entre < e > são formatação (negrito, link, quebra de linha): edite só as palavras ao redor."
+            widget: list
+            required: false
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{fields.rotulo}}"
+            fields:
+              - { name: id, widget: hidden }
+              - { name: tipo, widget: hidden }
+              - { name: rotulo, widget: hidden }
+              - { name: pt, label: "Português", widget: text }
+              - { name: en, label: "Inglês (EUA)", widget: text }
+
   - name: cases-index
     label: "Conteúdo · Acervo de Cases"
     files:
@@ -404,6 +455,23 @@ collections:
                 widget: object
                 fields: [{ name: pt, widget: text }, { name: en, widget: text }]
 
+          - name: textos
+            label: "Outros textos do acervo"
+            hint: "Todos os outros textos desta página, na ordem em que aparecem. Cada item mostra a seção e o começo do texto. Trechos entre < e > são formatação (negrito, link, quebra de linha): edite só as palavras ao redor."
+            widget: list
+            required: false
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{fields.rotulo}}"
+            fields:
+              - { name: id, widget: hidden }
+              - { name: tipo, widget: hidden }
+              - { name: rotulo, widget: hidden }
+              - { name: pt, label: "Português", widget: text }
+              - { name: en, label: "Inglês (EUA)", widget: text }
+
   - name: notas
     label: "Conteúdo · Notas"
     files:
@@ -423,6 +491,23 @@ collections:
                 label: "Subtítulo"
                 widget: object
                 fields: [{ name: pt, widget: text }, { name: en, widget: text }]
+
+          - name: textos
+            label: "Outros textos da página Notas"
+            hint: "Todos os outros textos desta página, na ordem em que aparecem. Cada item mostra a seção e o começo do texto. Trechos entre < e > são formatação (negrito, link, quebra de linha): edite só as palavras ao redor."
+            widget: list
+            required: false
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{fields.rotulo}}"
+            fields:
+              - { name: id, widget: hidden }
+              - { name: tipo, widget: hidden }
+              - { name: rotulo, widget: hidden }
+              - { name: pt, label: "Português", widget: text }
+              - { name: en, label: "Inglês (EUA)", widget: text }
 
   - name: interface
     label: "Interface · Textos compartilhados"
@@ -651,6 +736,23 @@ collections:
             widget: object
             fields: [{ name: pt, widget: text }, { name: en, widget: text }]
 
+          - name: comum
+            label: "Outros textos do cabeçalho, do menu e do rodapé"
+            hint: "Aparecem em todas as páginas do site. Editar aqui muda todas de uma vez. Trechos entre < e > são formatação: edite só as palavras ao redor."
+            widget: list
+            required: false
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{fields.rotulo}}"
+            fields:
+              - { name: id, widget: hidden }
+              - { name: tipo, widget: hidden }
+              - { name: rotulo, widget: hidden }
+              - { name: pt, label: "Português", widget: text }
+              - { name: en, label: "Inglês (EUA)", widget: text }
+
   - name: seo
     label: "SEO · Meta tags e alt text"
     files:
@@ -865,3 +967,225 @@ collections:
                     required: true
                     widget: object
                     fields: [{ name: pt, widget: string }, { name: en, widget: string }]
+
+  - name: aurora
+    label: Conteúdo · Conversa da Aurora
+    files:
+    - name: conversa
+      label: Conversa da Aurora (home)
+      file: assets/conversa.json
+      fields:
+      - name: pt
+        label: Português
+        widget: object
+        fields: &id001
+        - name: v1
+          label: v1
+          widget: object
+          collapsed: true
+          fields:
+          - name: titulo
+            label: Título do bloco
+            widget: string
+          - name: opcoesRotulo
+            label: Rótulo das opções (leitor de tela)
+            widget: string
+          - name: levar
+            label: Aviso antes de levar a pessoa ({destino} vira o nome do lugar)
+            widget: string
+          - name: levarAgora
+            label: Botão "me leva agora"
+            widget: string
+          - name: ficar
+            label: Botão "prefiro ficar"
+            widget: string
+          - name: avatar
+            label: Descrição da ilustração
+            widget: string
+          - name: avatarFalando
+            label: Descrição da ilustração falando
+            widget: string
+          - name: destinos
+            label: Nomes dos destinos
+            widget: object
+            collapsed: true
+            fields:
+            - name: recrutando
+              label: recrutando
+              widget: string
+            - name: ia
+              label: ia
+              widget: string
+            - name: cases
+              label: cases
+              widget: string
+            - name: contato
+              label: contato
+              widget: string
+        - name: greeting
+          label: Primeira mensagem
+          widget: text
+        - name: back
+          label: Mensagem ao voltar
+          widget: string
+        - name: rootQuickReplies
+          label: Opções iniciais
+          widget: list
+          required: false
+          allow_add: false
+          allow_remove: false
+          allow_reorder: false
+          summary: '{{fields.label}}'
+          fields:
+          - name: id
+            widget: hidden
+          - name: label
+            label: Texto da opção
+            widget: string
+          - name: action
+            widget: hidden
+            required: false
+        - name: branches
+          label: Respostas de cada opção
+          widget: object
+          collapsed: true
+          fields:
+          - name: recrutando
+            label: recrutando
+            widget: object
+            collapsed: true
+            fields:
+            - name: response
+              label: Resposta da Aurora
+              widget: text
+            - name: action
+              widget: hidden
+            - name: quickReplies
+              label: Opções depois da resposta
+              widget: list
+              required: false
+              allow_add: false
+              allow_remove: false
+              allow_reorder: false
+              summary: '{{fields.label}}'
+              fields:
+              - name: id
+                widget: hidden
+              - name: label
+                label: Texto da opção
+                widget: string
+              - name: action
+                widget: hidden
+                required: false
+          - name: ia
+            label: ia
+            widget: object
+            collapsed: true
+            fields:
+            - name: response
+              label: Resposta da Aurora
+              widget: text
+            - name: action
+              widget: hidden
+            - name: quickReplies
+              label: Opções depois da resposta
+              widget: list
+              required: false
+              allow_add: false
+              allow_remove: false
+              allow_reorder: false
+              summary: '{{fields.label}}'
+              fields:
+              - name: id
+                widget: hidden
+              - name: label
+                label: Texto da opção
+                widget: string
+              - name: action
+                widget: hidden
+                required: false
+          - name: cases
+            label: cases
+            widget: object
+            collapsed: true
+            fields:
+            - name: response
+              label: Resposta da Aurora
+              widget: text
+            - name: action
+              widget: hidden
+            - name: quickReplies
+              label: Opções depois da resposta
+              widget: list
+              required: false
+              allow_add: false
+              allow_remove: false
+              allow_reorder: false
+              summary: '{{fields.label}}'
+              fields:
+              - name: id
+                widget: hidden
+              - name: label
+                label: Texto da opção
+                widget: string
+              - name: action
+                widget: hidden
+                required: false
+          - name: contato
+            label: contato
+            widget: object
+            collapsed: true
+            fields:
+            - name: response
+              label: Resposta da Aurora
+              widget: text
+            - name: action
+              widget: hidden
+            - name: quickReplies
+              label: Opções depois da resposta
+              widget: list
+              required: false
+              allow_add: false
+              allow_remove: false
+              allow_reorder: false
+              summary: '{{fields.label}}'
+              fields:
+              - name: id
+                widget: hidden
+              - name: label
+                label: Texto da opção
+                widget: string
+              - name: action
+                widget: hidden
+                required: false
+          - name: explorar
+            label: explorar
+            widget: object
+            collapsed: true
+            fields:
+            - name: response
+              label: Resposta da Aurora
+              widget: string
+            - name: action
+              widget: hidden
+            - name: quickReplies
+              label: Opções depois da resposta
+              widget: list
+              required: false
+              allow_add: false
+              allow_remove: false
+              allow_reorder: false
+              summary: '{{fields.label}}'
+              fields:
+              - name: id
+                widget: hidden
+              - name: label
+                label: Texto da opção
+                widget: string
+              - name: action
+                widget: hidden
+                required: false
+      - name: en
+        label: Inglês (EUA)
+        widget: object
+        fields: *id001
