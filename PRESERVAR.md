@@ -38,7 +38,7 @@ novo redesign aprovado pela Samantha, e nesse caso a V1 vira histórico.
 | Ocultar iframes e imagens animadas até 1024px com `.desktop-note` | **Mantido** |
 | Breakpoints 480/600/768/900 | **Mantidos** como obrigatórios, mais 1024px (§ V1.6) |
 
-## V1.2 Paleta e tokens
+## V1.2 Paleta e tokens [em revisão]
 
 Dois modos, trocados só pelo botão do cabeçalho. O site abre no **modo dia**.
 
@@ -61,7 +61,7 @@ Texto nas abas da barra lateral: #0E1320, exceto na aba vermelha (#C2412D), que 
 
 Cantos orgânicos dos cartões: `border-radius: 38px 18px 42px 16px / 28px 36px 22px 40px`.
 
-## V1.3 Tipografia
+## V1.3 Tipografia [em revisão]
 
 - **Títulos:** Young Serif (Google Fonts, OFL). É provisória: será trocada pela fonte
   própria da Samantha, feita a partir da letra dela.
@@ -127,6 +127,19 @@ Cartões mostram título e 1 número; descrições e tags ficam para as páginas
   `secPapel` 7,8:1, `acentoPapel` 7,9:1.
 - Abas da barra lateral (texto de 24px): todas acima de 4,5:1.
 - Nada invade nada: faixas, planetas e enfeites nunca ficam sobre texto.
+
+
+## V1.8 Arquivos da V1
+
+- `assets/v1.css`: tokens noite e dia, tipografia, papel, botões, ícones, foco, "Menos movimento".
+  Carregado só pelas páginas já migradas (elas levam a classe `v1` no `<html>`).
+- `assets/movimento.js`: botão "Menos movimento" (`[data-calmo-toggle]`), chave `sb_calmo`,
+  classe `html.calmo`. Sem escolha gravada, segue `prefers-reduced-motion`.
+- `assets/theme.js`: continua controlando o tema (chave `sb_theme`). Agora também atende
+  botões V1 com `[data-theme-toggle]`, cujos ícones de lua e sol ficam no HTML
+  (`.so-dia` / `.so-noite`). O botão V0 (`#theme-toggle-btn`, ☾/☀) segue funcionando igual.
+- `assets/shared.css` e `assets/shared.js`: intocados. As páginas V0 seguem neles até serem refeitas.
+- `estilo-v1.html`: página interna de validação da base visual. **Sai antes do merge na `main`.**
 
 
 ---
