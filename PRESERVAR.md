@@ -90,7 +90,7 @@ Cantos orgânicos dos cartões: `border-radius: 38px 18px 42px 16px / 28px 36px 
 - **Faixa que viaja:** listra de cores que acompanha a rolagem e pousa ao lado de cada
   título, alternando os lados. Também no celular. Fica sempre fora da área de texto.
 
-## V1.5 Home [a implementar]
+## V1.5 Home [em revisão]
 
 Ordem a partir de 600px: Início, Trajetória, Princípios, Sobre, Cases, Freelas, Processo,
 Na prática, Depoimentos, Notas, Contato.
@@ -107,6 +107,12 @@ Na prática, Depoimentos, Notas, Contato.
 **Home essencial abaixo de 600px** (decisão de design, ver regra 11 do `CLAUDE.md`):
 Início, Cases, Freelas, Sobre (resumo), 1 depoimento com "Ler mais depoimentos" e Contato.
 Cartões mostram título e 1 número; descrições e tags ficam para as páginas internas.
+
+### Pendências da home antes do merge na `main`
+- Cartas de tarô: as 3 curiosidades estão como placeholder entre colchetes (texto da Samantha).
+- Ferramentas: os discos mostram "[logo]" no lugar do logo de cada ferramenta.
+- "Ler mais depoimentos" (celular) aponta para `sobre.html#depoimentos`, que nasce na etapa 6.
+- Notas: os cards só aparecem com a Netlify Function no ar; sem posts, aparece o aviso de espera.
 
 ## V1.6 Breakpoints
 
