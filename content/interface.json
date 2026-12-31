@@ -3,6 +3,7 @@
   "nav": {
     "sobre": { "pt": "Sobre", "en": "About" },
     "cases": { "pt": "Cases", "en": "Work" },
+    "freelas": { "pt": "Freelas", "en": "Freelance" },
     "processo": { "pt": "Processo", "en": "Process" },
     "notas": { "pt": "Notas", "en": "Notes" },
     "contato": { "pt": "Contato", "en": "Contact" }

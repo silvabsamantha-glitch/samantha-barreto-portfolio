@@ -26,7 +26,7 @@ novo redesign aprovado pela Samantha, e nesse caso a V1 vira histórico.
 | `prefers-reduced-motion` | **Mantido**, somado ao botão "Menos movimento" |
 | Tema claro/escuro por toggle manual, sem `prefers-color-scheme` | **Mantido**, com os modos "dia" e "noite" |
 | Paleta azul-petróleo e verde-petróleo (§ V0.5) | **Substituída** pela paleta noite e dia (§ V1.2) |
-| Tipografia Fraunces + DM Sans | **Substituída** por Young Serif + Fraunces (§ V1.3) |
+| Tipografia Spectral + Hanken Grotesk + Caveat | **Substituída** por Young Serif + Fraunces (§ V1.3) |
 | Nav com `.nav-center` e menu hambúrguer abaixo de 900px | **Substituído** pelo cabeçalho que só usa menu para o que não cabe (§ V1.4) |
 | Botão "Voltar ao topo" (§ V0.1.5) | **Substituído** pelo selo com anel de progresso (§ V1.4) |
 | Scroll reveal `.fade` | **Mantido** nas páginas internas; na home convive com a faixa de cor |
@@ -144,6 +144,15 @@ Cartões mostram título e 1 número; descrições e tags ficam para as páginas
   de progresso e rótulos bilíngues via `data-label-pt`/`data-label-en`. Carregar **antes** de `shared.js`.
 - Até 360px, a pílula PT|EN esconde as bandeiras e mantém o texto, para o cabeçalho caber.
 - `assets/shared.css` e `assets/shared.js`: intocados. As páginas V0 seguem neles até serem refeitas.
+- `assets/v1-home.css` e `assets/v1-home.js`: seções da home e comportamentos (cartas de tarô; nas
+  próximas partes, processo, antes e depois e a faixa que viaja).
+- `assets/v1-aurora.js`: Aurora em cartão de papel no hero. Lê `assets/conversa.json` (mesma fonte da
+  Aurora V0) e a chave nova `v1` de cada idioma para os textos de interface. A digitação é só visual;
+  o leitor de tela recebe a resposta inteira de uma vez.
+- `assets/images/foto-hero.jpg`: recorte de `assets/foto.jpg` em 4:5, sem o logo da empresa ao fundo.
+- `index.html` (V1): mantém todos os `data-field` do Decap que continuam existindo (SEO, hero.greet,
+  timeline, interface.nav, rodapé). `index.hero.roles` deixou de aparecer: os chips foram substituídos
+  pela Aurora. `interface.nav.freelas` é novo.
 - `estilo-v1.html`: página interna de validação da base visual. **Sai antes do merge na `main`.**
 
 

@@ -88,7 +88,7 @@ html.dark-mode {
 }
 
 /* ── Base ────────────────────────────────────────────────────── */
-html.v1 { scroll-behavior: smooth; }
+html.v1 { scroll-behavior: smooth; overflow-x: clip; }
 html.v1 body {
   margin: 0;
   background: var(--bg);
@@ -255,6 +255,7 @@ html.calmo,
 html.calmo *,
 html.calmo *::before,
 html.calmo *::after {
+  animation-delay: 0s !important;
   animation-duration: 0.01ms !important;
   animation-iteration-count: 1 !important;
   transition-duration: 0.01ms !important;
@@ -265,6 +266,7 @@ html.calmo *::after {
   html.v1 *,
   html.v1 *::before,
   html.v1 *::after {
+    animation-delay: 0s !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;

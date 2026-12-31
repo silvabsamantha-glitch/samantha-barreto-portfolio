@@ -1,5 +1,6 @@
 {
   "pt": {
+    "v1": {"titulo": "Aurora, assistente deste portfólio", "opcoesRotulo": "Respostas para a Aurora", "levar": "Vou te levar para {destino}.", "levarAgora": "Me leva agora", "ficar": "Prefiro ficar aqui", "avatar": "Ilustração da Aurora, assistente deste portfólio", "avatarFalando": "Ilustração da Aurora falando", "destinos": {"recrutando": "os cases selecionados", "ia": "os cases de IA", "cases": "os cases", "contato": "os contatos dela"}},
     "greeting": "Oi. Eu sou a Aurora, assistente deste portfólio. A Samantha me desenhou do jeito que desenha tudo: começando pela intenção. O que te traz aqui?",
     "back": "O que você gostaria de explorar agora?",
     "rootQuickReplies": [
@@ -45,6 +46,7 @@
     }
   },
   "en": {
+    "v1": {"titulo": "Aurora, this portfolio's assistant", "opcoesRotulo": "Replies for Aurora", "levar": "I'll take you to {destino}.", "levarAgora": "Take me there", "ficar": "I'd rather stay here", "avatar": "Illustration of Aurora, this portfolio's assistant", "avatarFalando": "Illustration of Aurora speaking", "destinos": {"recrutando": "the featured case studies", "ia": "the AI case studies", "cases": "the case studies", "contato": "her contact details"}},
     "greeting": "Hi. I'm Aurora, this portfolio's assistant. Samantha designed me the way she designs everything: starting with intent. What brings you here?",
     "back": "What would you like to explore now?",
     "rootQuickReplies": [
