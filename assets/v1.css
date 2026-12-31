@@ -307,7 +307,7 @@ html.v1 .back-to-top { display: none !important; }
   display: inline-flex;
   align-items: center;
   gap: 2px;
-  height: 44px;
+  height: 50px;
   padding: 0 2px;
   box-sizing: border-box;
   border: 1.5px solid var(--ink);
@@ -317,7 +317,7 @@ html.v1 .back-to-top { display: none !important; }
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  height: 38px;
+  height: 44px;
   min-width: 44px;
   padding: 0 12px 0 9px;
   background: transparent;
@@ -357,6 +357,9 @@ html.v1 .back-to-top { display: none !important; }
 }
 .v1-topo-nome {
   flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   font-style: italic;
   font-size: 22px;
   white-space: nowrap;

@@ -256,3 +256,7 @@ html.v1 .v1-rodape-in {
   gap: 8px 24px;
 }
 html.v1 .v1-rodape p { margin: 0; }
+
+/* As animações dos cases são iframes sem nada interativo: saem do Tab (tabindex="-1" no HTML).
+   Se algum dia receberem foco, o contorno fica visível nos dois modos. */
+html.v1 iframe:focus, html.v1 iframe:focus-visible { outline: 3px solid var(--ink) !important; outline-offset: 4px; }
