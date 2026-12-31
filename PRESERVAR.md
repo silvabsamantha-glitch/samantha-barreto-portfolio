@@ -108,8 +108,14 @@ Na prática, Depoimentos, Notas, Contato.
 Início, Cases, Freelas, Sobre (resumo), 1 depoimento com "Ler mais depoimentos" e Contato.
 Cartões mostram título e 1 número; descrições e tags ficam para as páginas internas.
 
+### Pendências das páginas internas antes do merge na `main`
+- Acervo (`cases/index.html`): título e descrição do topo ainda são "[SA: preencher]" (já era assim na v5).
+- Blocos de contexto dos cases (Meu papel, Time, Restrições) com "[SA: preencher]" em vários cases.
+- Case 06: a página ainda diz "Em piloto"; o card da home e o acervo já dizem que as skills foram liberadas.
+- Animação do case 06: os segmentos aparecem como Digital, Advanced e Singular, enquanto a página usa
+  Iniciante, Crescimento e Patrimônio. Confirmar se os nomes da animação são reais e precisam ser trocados.
+
 ### Pendências da home antes do merge na `main`
-- Cartas de tarô: as 3 curiosidades estão como placeholder entre colchetes (texto da Samantha).
 - Ferramentas: os discos mostram "[logo]" no lugar do logo de cada ferramenta.
 - "Ler mais depoimentos" (celular) aponta para `sobre.html#depoimentos`, que nasce na etapa 6.
 - Notas: os cards só aparecem com a Netlify Function no ar; sem posts, aparece o aviso de espera.
@@ -159,6 +165,13 @@ Cartões mostram título e 1 número; descrições e tags ficam para as páginas
 - `index.html` (V1): mantém todos os `data-field` do Decap que continuam existindo (SEO, hero.greet,
   timeline, interface.nav, rodapé). `index.hero.roles` deixou de aparecer: os chips foram substituídos
   pela Aurora. `interface.nav.freelas` é novo.
+- `assets/v1-sobre.css`: página Sobre V1 (experiência sem ligar case a empresa, habilidades, fora do
+  trabalho, formação, certificados, causas, todos os depoimentos em `#depoimentos`).
+- `assets/v1-case.css`: "pele" V1 das 10 páginas de case, do acervo e de Notas. A estrutura e o conteúdo
+  da V0 (com os campos do Decap) continuam; os tokens da V0 apontam para a paleta V1. As navs dessas
+  páginas voltam ao fluxo normal (a V0 fixava todo `<nav>`). `menu.js` não é mais carregado nas páginas V1.
+- Bloco `<style>` "V1: ajustes de contraste AAA" no `<head>` de alguns cases, do acervo e de Notas: cores
+  fixas da V0 escurecidas até 7:1, geradas por checagem automática. Mantém a variação de cor de cada tom.
 - `estilo-v1.html`: página interna de validação da base visual. **Sai antes do merge na `main`.**
 
 
