@@ -112,8 +112,6 @@ Cartões mostram título e 1 número; descrições e tags ficam para as páginas
 - Acervo (`cases/index.html`): título e descrição do topo ainda são "[SA: preencher]" (já era assim na v5).
 - Blocos de contexto dos cases (Meu papel, Time, Restrições) com "[SA: preencher]" em vários cases.
 - Case 06: a página ainda diz "Em piloto"; o card da home e o acervo já dizem que as skills foram liberadas.
-- Animação do case 06: os segmentos aparecem como Digital, Advanced e Singular, enquanto a página usa
-  Iniciante, Crescimento e Patrimônio. Confirmar se os nomes da animação são reais e precisam ser trocados.
 
 ### Pendências da home antes do merge na `main`
 - Ferramentas: os discos mostram "[logo]" no lugar do logo de cada ferramenta.
