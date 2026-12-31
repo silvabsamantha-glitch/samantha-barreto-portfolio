@@ -38,7 +38,19 @@
     "resultChip": {
       "pt": " ",
       "en": " "
-    }
+    },
+    "metrics": [
+      {
+        "value": {
+          "pt": "2 contextos",
+          "en": "2 contexts"
+        },
+        "label": {
+          "pt": "dois registros de voz",
+          "en": "two voice registers"
+        }
+      }
+    ]
   },
   "page": {
     "pill": {

@@ -1,0 +1,557 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Young+Serif&display=swap');
+
+/* ============================================================
+   V1 · Redesign 2027 "Caderno de bordo"
+   Base visual: tokens, tipografia, temas noite e dia, movimento.
+   Documentação: PRESERVAR.md § V1.2 e § V1.3.
+   Este arquivo é carregado só pelas páginas já migradas para a V1.
+   As páginas V0 continuam em assets/shared.css até serem refeitas.
+   ============================================================ */
+
+/* ── Tokens: modo dia (padrão) ───────────────────────────────── */
+:root,
+html.light-mode {
+  --bg:            #F2EDE4;
+  --ink:           #1B1730;
+  --sec:           #3F3A54;
+  --acento:        #4E2A75;
+  --linha:         #8A6A1C; /* só ícones e traços no modo dia: 4,3:1, nunca texto */
+  --borda:         rgba(27, 23, 48, 0.2);
+  --borda-onda:    rgba(138, 106, 28, 0.6);
+  --botao:         #4E2A75;
+  --botao-txt:     #F2EDE4;
+  --papel:         #FFFDF8;
+  --grao:          0.07;
+  --aurora-op:     0.24;
+}
+
+/* ── Tokens: modo noite ──────────────────────────────────────── */
+html.dark-mode {
+  --bg:            #121A2B;
+  --ink:           #F1EBDD;
+  --sec:           #C9C3B6;
+  --acento:        #8EE3C8;
+  --linha:         #E2BE63;
+  --borda:         rgba(241, 235, 221, 0.2);
+  --borda-onda:    rgba(226, 190, 99, 0.55);
+  --botao:         #E2BE63;
+  --botao-txt:     #121A2B;
+  --papel:         #F4EEE1;
+  --grao:          0.08;
+  --aurora-op:     0.42;
+}
+
+/* ── Tokens que não mudam com o tema ─────────────────────────── */
+:root {
+  /* Texto sobre papel: o papel é sempre claro, nos dois modos */
+  --ink-papel:     #2A2622;
+  --sec-papel:     #4F4840;
+  --acento-papel:  #0A5240;
+
+  /* Uma cor por seção, na ordem da página (listras e barra lateral) */
+  --s-inicio:      #2E8B8B;
+  --s-trajetoria:  #6BAF5A;
+  --s-principios:  #E2B33C;
+  --s-sobre:       #E07A2E;
+  --s-cases:       #C2412D;
+  --s-freelas:     #7FB8A4;
+  --s-processo:    #D9739A;
+  --s-pratica:     #9B82D6;
+  --s-depoimentos: #4C7BD9;
+  --s-notas:       #46A6C9;
+  --s-contato:     #E2BE63;
+  --s-txt:         #0E1320; /* texto nas abas, exceto na vermelha */
+  --s-txt-cases:   #FFFFFF;
+
+  /* Polaroid: as 5 listras de assinatura */
+  --listra-1: #2E8B8B;
+  --listra-2: #6BAF5A;
+  --listra-3: #E2B33C;
+  --listra-4: #E07A2E;
+  --listra-5: #C2412D;
+
+  --fonte-titulo: 'Young Serif', Georgia, serif;   /* provisória: virá a fonte própria */
+  --fonte-texto:  'Fraunces', Georgia, serif;
+
+  /* Cantos orgânicos, nada de retângulo duro */
+  --forma: 38px 18px 42px 16px / 28px 36px 22px 40px;
+  --pilula: 999px;
+
+  --sombra-papel: 0 16px 34px rgba(5, 8, 18, 0.35);
+  --sombra-painel: 0 24px 40px rgba(5, 8, 18, 0.35);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-rapida: 0.2s;
+  --t-cor: 0.45s;
+  --largura-max: 1240px;
+  --pad-h: clamp(20px, 5vw, 64px);
+}
+
+/* ── Base ────────────────────────────────────────────────────── */
+html.v1 { scroll-behavior: smooth; overflow-x: clip; }
+html.v1 body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--fonte-texto);
+  font-weight: 350;
+  font-variation-settings: 'SOFT' 50, 'WONK' 0;
+  font-size: 20px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  transition: background-color var(--t-cor), color var(--t-cor);
+}
+:where(html.v1) a { color: inherit; }
+:where(html.v1) img { display: block; max-width: 100%; }
+
+/* Títulos */
+.v1-titulo {
+  margin: 0;
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-variation-settings: normal;
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+.v1-nome {
+  margin: 0;
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-size: clamp(52px, 11vw, 140px);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+}
+.v1-rotulo {
+  margin: 0 0 8px;
+  font-style: italic;
+  color: var(--sec);
+}
+.v1-sec { color: var(--sec); }
+
+/* Container */
+.v1-wrap {
+  max-width: var(--largura-max);
+  margin: 0 auto;
+  padding: 0 var(--pad-h);
+}
+
+/* ── Papel: cartões de cases, freelas, depoimentos, Aurora ───── */
+.v1-papel {
+  position: relative;
+  background: var(--papel);
+  color: var(--ink-papel);
+  border-radius: var(--forma);
+  box-shadow: var(--sombra-papel);
+}
+.v1-papel .v1-sec-papel { color: var(--sec-papel); }
+.v1-papel .v1-acento-papel { color: var(--acento-papel); }
+.v1-fita {
+  position: absolute;
+  top: -13px;
+  width: 96px;
+  height: 26px;
+  background: rgba(226, 190, 99, 0.72);
+  transform: rotate(-4deg);
+  pointer-events: none;
+}
+
+/* Listra de 5 cores */
+.v1-listras { display: flex; height: 4px; }
+.v1-listras > span { flex: 1; }
+.v1-listras > span:nth-child(1) { background: var(--listra-1); }
+.v1-listras > span:nth-child(2) { background: var(--listra-2); }
+.v1-listras > span:nth-child(3) { background: var(--listra-3); }
+.v1-listras > span:nth-child(4) { background: var(--listra-4); }
+.v1-listras > span:nth-child(5) { background: var(--listra-5); }
+
+/* ── Botões ──────────────────────────────────────────────────── */
+.v1-botao,
+.v1-botao-contorno {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 26px;
+  border-radius: var(--pilula);
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform var(--t-rapida) var(--ease), background-color var(--t-cor), color var(--t-cor);
+}
+.v1-botao { background: var(--botao); color: var(--botao-txt); border: 0; }
+.v1-botao-contorno { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); }
+.v1-botao:hover,
+.v1-botao-contorno:hover { transform: translateY(-2px); }
+
+/* Botão de ícone (sol/lua, menos movimento, menu) */
+.v1-icone-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: transparent;
+  color: var(--ink);
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.v1-icone {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: var(--linha);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Troca de ícones por estado (sem depender de JS para desenhar) */
+html.dark-mode .so-dia,
+html:not(.dark-mode) .so-noite,
+html.calmo .so-movimento,
+html:not(.calmo) .so-calmo { display: none; }
+
+/* ── Foco visível: 3:1 nos dois modos ────────────────────────── */
+html.v1 :focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+html.v1 .v1-papel :focus-visible { outline-color: var(--ink-papel); }
+
+/* Skip link V1 */
+html.v1 .skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 9999;
+  padding: 12px 20px;
+  background: var(--ink);
+  color: var(--bg);
+  border-radius: 0 0 14px 14px;
+  text-decoration: none;
+}
+html.v1 .skip-link:focus { top: 0; }
+
+/* ── Grão de papel sobre a página ────────────────────────────── */
+.v1-grao {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  opacity: var(--grao);
+  mix-blend-mode: overlay;
+}
+
+/* ── Menos movimento ─────────────────────────────────────────── */
+/* Vale tanto pela preferência do sistema quanto pelo botão do cabeçalho
+   (classe html.calmo, gravada por assets/movimento.js). */
+html.calmo,
+html.calmo *,
+html.calmo *::before,
+html.calmo *::after {
+  animation-delay: 0s !important;
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.v1,
+  html.v1 *,
+  html.v1 *::before,
+  html.v1 *::after {
+    animation-delay: 0s !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── Utilitários ─────────────────────────────────────────────── */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ── Breakpoints V1: 480 / 600 / 768 / 900 / 1000 / 1024 ─────── */
+@media (max-width: 600px) {
+  html.v1 body { font-size: 18px; }
+  .v1-botao, .v1-botao-contorno { min-height: 48px; }
+}
+@media (max-width: 480px) {
+  .v1-botao, .v1-botao-contorno { width: 100%; }
+}
+
+/* O botão "voltar ao topo" da V0 (criado por shared.js) não aparece nas páginas V1:
+   elas usam o selo com anel de progresso (PRESERVAR.md § V1.4). */
+html.v1 .back-to-top { display: none !important; }
+
+/* ── Pílula PT|EN (os botões usam .lang-btn, controlados por shared.js) ── */
+.v1-idioma {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 50px;
+  padding: 0 2px;
+  box-sizing: border-box;
+  border: 1.5px solid var(--ink);
+  border-radius: var(--pilula);
+}
+.v1-idioma .lang-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 44px;
+  min-width: 44px;
+  padding: 0 12px 0 9px;
+  background: transparent;
+  color: var(--ink);
+  border: 0;
+  border-radius: var(--pilula);
+  font: inherit;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background-color var(--t-rapida), color var(--t-rapida);
+}
+.v1-idioma .lang-btn.active { background: var(--ink); color: var(--bg); }
+.v1-idioma .lang-btn svg { width: 18px; height: 18px; flex: 0 0 auto; }
+
+/* ============================================================
+   V1 · Navegação (etapa 3): cabeçalho, menu, barra lateral, voltar ao topo
+   Comportamento em assets/v1-nav.js. PRESERVAR.md § V1.4.
+   ============================================================ */
+
+/* ── Cabeçalho ───────────────────────────────────────────────── */
+.v1-topo {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--bg);
+  border-bottom: 1px solid var(--borda);
+  transition: background-color var(--t-cor);
+}
+.v1-topo-in {
+  max-width: var(--largura-max);
+  margin: 0 auto;
+  padding: 6px var(--pad-h);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.v1-topo-nome {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-style: italic;
+  font-size: 22px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.v1-topo-nome .curto { display: none; }
+@media (max-width: 480px) {
+  .v1-topo-nome .longo { display: none; }
+  .v1-topo-nome .curto { display: inline; }
+}
+.v1-topo-nav {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.v1-topo-nav ul {
+  display: flex;
+  gap: 0 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 18px;
+}
+.v1-topo-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+}
+.v1-topo-nav a:hover,
+.v1-menu a:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1.5px; }
+.v1-topo-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+.v1-topo [hidden] { display: none !important; }
+.v1-controles {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.v1-menu-btn {
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  margin-right: -8px;
+}
+.v1-menu-btn .v1-icone { width: 30px; height: 30px; }
+.v1-menu-btn[aria-expanded="true"] .so-fechado,
+.v1-menu-btn[aria-expanded="false"] .so-aberto { display: none; }
+@media (max-width: 600px) {
+  .v1-topo-in { gap: 8px; }
+}
+
+/* ── Painel do menu ──────────────────────────────────────────── */
+.v1-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  max-height: calc(100vh - 60px);
+  overflow-y: auto;
+  background: var(--bg);
+  border: 1px solid var(--borda);
+  border-top: 0;
+  box-shadow: var(--sombra-painel);
+}
+@media (min-width: 600px) {
+  .v1-menu {
+    left: auto;
+    right: max(var(--pad-h), calc((100vw - var(--largura-max)) / 2 + var(--pad-h)));
+    width: 360px;
+    border-radius: 0 0 28px 28px;
+  }
+}
+.v1-menu-in { padding: 8px 28px 24px; }
+.v1-menu ul { margin: 0; padding: 0; list-style: none; }
+.v1-menu-links { font-family: var(--fonte-titulo); font-size: 28px; line-height: 1.2; }
+.v1-menu-links a {
+  display: flex;
+  align-items: center;
+  min-height: 56px;
+  border-bottom: 1px solid var(--borda);
+  text-decoration: none;
+}
+.v1-menu-pref p { margin: 24px 0 4px; font-style: italic; font-size: 17px; color: var(--sec); }
+.v1-menu-pref li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 60px;
+  border-bottom: 1px solid var(--borda);
+}
+
+/* ── Barra lateral de seções (a partir de 1000px) ────────────── */
+.v1-rail { display: none; }
+@media (min-width: 1000px) {
+  .v1-rail {
+    display: block;
+    position: fixed;
+    right: 0;
+    top: 50%;
+    z-index: 35;
+    transform: translateY(-50%);
+  }
+}
+.v1-rail ol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.v1-rail a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 44px;
+  padding-left: 16px;
+  text-decoration: none;
+}
+.v1-rail .aba {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+  max-width: 10px;
+  width: auto;
+  min-width: 10px;
+  height: 26px;
+  padding: 0;
+  border-radius: 999px 0 0 999px;
+  background: var(--cor);
+  color: var(--s-txt);
+  font-family: var(--fonte-titulo);
+  font-size: 24px;
+  line-height: 1;
+  transition: max-width 0.45s var(--ease), min-width 0.45s var(--ease), height 0.45s var(--ease), padding 0.45s var(--ease);
+}
+.v1-rail .aba.clara { color: var(--s-txt-cases); }
+.v1-rail .aba > span { opacity: 0; transition: opacity var(--t-rapida); }
+.v1-rail a[aria-current="location"] .aba { min-width: 18px; max-width: 18px; height: 110px; }
+.v1-rail a:hover .aba,
+.v1-rail a:focus-visible .aba {
+  max-width: 320px;
+  height: 48px;
+  padding: 0 22px 0 18px;
+}
+.v1-rail a:hover .aba > span,
+.v1-rail a:focus-visible .aba > span { opacity: 1; }
+.v1-rail a:focus-visible { outline-offset: 0; }
+
+/* ── Voltar ao topo ──────────────────────────────────────────── */
+.v1-topo-volta {
+  position: fixed;
+  right: 18px;
+  bottom: 20px;
+  z-index: 30;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  background: var(--papel);
+  color: var(--ink-papel);
+  border: 0;
+  border-radius: 50%;
+  box-shadow: 0 10px 24px rgba(5, 8, 18, 0.35);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(16px);
+  transition: opacity var(--t-rapida), transform var(--t-rapida), visibility var(--t-rapida);
+}
+.v1-topo-volta.visivel { opacity: 1; visibility: visible; transform: none; }
+.v1-topo-volta svg { position: absolute; inset: 0; }
+.v1-topo-volta .anel-fundo { stroke: rgba(42, 38, 34, 0.18); }
+@media (min-width: 1000px) { .v1-topo-volta { right: 84px; } }
+
+/* Celulares estreitos: o cabeçalho precisa caber inteiro (nada vaza para os lados). */
+@media (max-width: 400px) {
+  .v1-topo-in { gap: 4px; padding-left: 14px; padding-right: 14px; }
+  .v1-menu-btn { margin-right: 0; }
+  .v1-idioma .lang-btn { gap: 5px; padding: 0 9px 0 7px; }
+}
+@media (max-width: 360px) {
+  /* Até 360px, a pílula fica só com "PT" e "EN": o texto é a pista mais clara. */
+  .v1-idioma .lang-btn svg { display: none; }
+  .v1-idioma .lang-btn { padding: 0 10px; }
+}

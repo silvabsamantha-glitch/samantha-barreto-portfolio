@@ -204,7 +204,7 @@ collections:
               - name: roles
                 label: "Chips de papéis profissionais"
                 widget: list
-                hint: "Exatamente 4 itens — o layout do hero espera 4 chips."
+                hint: "Na home V1 os chips foram substituídos pela Aurora e não aparecem mais. Os dados ficam guardados aqui."
                 fields: [{ name: pt, widget: string }, { name: en, widget: string }]
 
           - name: timeline
@@ -259,6 +259,82 @@ collections:
                     label: "Caminho do currículo em PDF (EN)"
                     hint: "Caminho do arquivo dentro do repositório, ex: assets/cv-samantha-barreto-en.pdf."
                     widget: string
+
+          - name: tarot
+            label: "Cartas de tarô (Sobre mim, na home)"
+            hint: "Exatamente 3 cartas, na ordem: A Estrela, A Lua, O Sol. Cada curiosidade em até 2 frases curtas: o verso da carta não tem espaço para mais."
+            widget: list
+            fields:
+              - name: texto
+                label: "Curiosidade"
+                widget: object
+                fields:
+                  - { name: pt, widget: text, pattern: ["^[\\s\\S]{1,180}$", "Máximo de 180 caracteres: o texto não cabe no verso da carta"] }
+                  - { name: en, widget: text, pattern: ["^[\\s\\S]{1,180}$", "Máximo de 180 caracteres: o texto não cabe no verso da carta"] }
+
+          - name: freelas
+            label: "Freelas"
+            hint: "Seção de trabalhos independentes da home. Os cartões não citam nomes de clientes: use só o tipo de negócio (regra 8 do CLAUDE.md)."
+            widget: object
+            fields:
+              - name: eyebrow
+                label: "Rótulo acima do título"
+                widget: object
+                fields: [{ name: pt, widget: string }, { name: en, widget: string }]
+              - name: title
+                label: "Título da seção"
+                widget: object
+                fields: [{ name: pt, widget: string }, { name: en, widget: string }]
+              - name: intro
+                label: "Texto de abertura"
+                widget: object
+                fields: [{ name: pt, widget: text }, { name: en, widget: text }]
+              - name: items
+                label: "Cartões"
+                hint: "Exatamente 4 cartões. A faixa de cores de cada cartão fica no código; para trocar um cliente, avise para ajustar as cores."
+                widget: list
+                fields:
+                  - name: type
+                    label: "Tipo de serviço (ex: Gestão de Instagram)"
+                    widget: object
+                    fields: [{ name: pt, widget: string }, { name: en, widget: string }]
+                  - name: client
+                    label: "Tipo de negócio, sem nome (ex: Confeitaria artesanal)"
+                    widget: object
+                    fields: [{ name: pt, widget: string }, { name: en, widget: string }]
+                  - name: period
+                    label: "Período"
+                    widget: object
+                    fields: [{ name: pt, widget: string }, { name: en, widget: string }]
+                  - name: title
+                    label: "Título do cartão"
+                    widget: object
+                    fields:
+                      - { name: pt, widget: string, pattern: ["^.{1,70}$", "Máximo de 70 caracteres"] }
+                      - { name: en, widget: string, pattern: ["^.{1,70}$", "Máximo de 70 caracteres"] }
+                  - name: desc
+                    label: "Descrição (não aparece no celular)"
+                    widget: object
+                    fields: [{ name: pt, widget: text }, { name: en, widget: text }]
+                  - name: numbers
+                    label: "Números"
+                    hint: "Exatamente 2. No celular só o primeiro aparece. Só números que você consegue defender em entrevista."
+                    widget: list
+                    fields:
+                      - name: value
+                        label: "Valor"
+                        widget: object
+                        fields: [{ name: pt, widget: string }, { name: en, widget: string }]
+                      - name: label
+                        label: "Legenda"
+                        widget: object
+                        fields: [{ name: pt, widget: string }, { name: en, widget: string }]
+                  - name: status
+                    label: "Selo de status (ex: Em produção)"
+                    widget: object
+                    fields:
+                      - { name: pt, widget: string, pattern: ["^.{1,30}$", "Máximo de 30 caracteres"] }
+                      - { name: en, widget: string, pattern: ["^.{1,30}$", "Máximo de 30 caracteres"] }
 
   - name: about
     label: "Conteúdo · Página Sobre"
@@ -378,6 +454,12 @@ collections:
                   - { name: en, widget: string, pattern: ["^.{1,20}$", "Máximo de 20 caracteres — quebra o menu"] }
               - name: cases
                 label: "Cases"
+                widget: object
+                fields:
+                  - { name: pt, widget: string, pattern: ["^.{1,20}$", "Máximo de 20 caracteres — quebra o menu"] }
+                  - { name: en, widget: string, pattern: ["^.{1,20}$", "Máximo de 20 caracteres — quebra o menu"] }
+              - name: freelas
+                label: "Freelas"
                 widget: object
                 fields:
                   - { name: pt, widget: string, pattern: ["^.{1,20}$", "Máximo de 20 caracteres — quebra o menu"] }

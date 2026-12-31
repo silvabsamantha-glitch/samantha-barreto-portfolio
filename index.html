@@ -1,1912 +1,533 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="v1 light-mode">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title data-field="seo.index.title" data-pt="Samantha Barreto · Content Designer &amp; Conversational AI Designer" data-en="Samantha Barreto · Content Designer &amp; Conversational AI Designer">Samantha Barreto · Content Designer &amp; Conversational AI Designer</title>
 <meta name="description" data-field="seo.index.metaDescription" content="Portfólio de Samantha Barreto, Content Designer, Conversational AI Designer e Designer Conversacional, especialista em IA Generativa e fintech.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Hanken+Grotesk:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/shared.css">
-<style>
-/* ── HERO ─────────────────────────────────────────────────────── */
-.hero {
-  min-height: 100vh;
-  background: var(--navy-mid);
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  position: relative;
-  overflow: hidden;
-}
-@media (max-width: 900px) {
-  .hero {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto auto;
-    min-height: auto;
-  }
-}
-.hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(ellipse 60% 70% at 20% 80%, rgba(15,110,86,0.22) 0%, transparent 65%),
-    radial-gradient(ellipse 40% 50% at 80% 20%, rgba(26,26,46,0.6) 0%, transparent 60%);
-  pointer-events: none;
-}
-/* subtle grid texture */
-.hero::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image: linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
-  background-size: 60px 60px;
-  pointer-events: none;
-}
-
-.hero-left {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 9rem 4rem 5rem 4rem;
-  position: relative;
-  z-index: 1;
-}
-@media (max-width: 900px) {
-  .hero-left {
-    padding: 7rem 2rem 2rem;
-    order: 2;
-  }
-}
-
-.hero-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 0.7rem;
-  font-weight: 600;
-  color: var(--green-2);
-  margin-bottom: 1.75rem;
-}
-.hero-eyebrow-dot {
-  width: 6px; height: 6px;
-  border-radius: 50%;
-  background: var(--green-2);
-  animation: blink 2s ease-in-out infinite;
-}
-.hero-greet {
-  font-family: var(--font-display);
-  font-style: italic;
-  font-weight: 300;
-  font-size: clamp(18px, 2vw, 24px);
-  color: #9fe9d2;
-  margin: 0 0 2px;
-}
-
-.hero-name {
-  font-family: var(--font-display);
-  font-weight: 300;
-  color: var(--white);
-  letter-spacing: -0.02em;
-  line-height: 0.92;
-  margin: 0 0 18px;
-}
-.hero-name em {
-  font-style: normal;
-  color: var(--green-2);
-}
-.hero-name-line {
-  display: block;
-  font-size: clamp(48px, 7vw, 96px);
-}
-.hero-name-line.glow {
-  color: #bff3e2;
-  text-shadow: 0 0 38px rgba(78,203,168,0.55);
-}
-
-.hero-roles {
-  display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
-  margin-bottom: 3rem;
-}
-.hero-role {
-  font-size: 0.95rem;
-  color: rgba(255,255,255,0.62);
-  font-weight: 300;
-}
-.hero-role.hi { color: rgba(255,255,255,0.82); font-weight: 400; }
-
-.hero-cta { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-
-/* ── Aurora: conversa do hero ──────────────────────────────────── */
-.hero-roles.aurora-hidden { display: none; }
-
-.aurora-chat {
-  margin-bottom: 2rem;
-  max-width: 480px;
-}
-.aurora-log {
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
-  margin-bottom: 0.9rem;
-}
-.aurora-msg {
-  font-size: 0.92rem;
-  line-height: 1.55;
-  padding: 0.65rem 1rem;
-  border-radius: var(--r-md);
-  max-width: 92%;
-  font-weight: 300;
-}
-.aurora-msg-bot {
-  background: rgba(255,255,255,0.06);
-  border: 1px solid rgba(255,255,255,0.1);
-  color: rgba(255,255,255,0.85);
-  border-radius: 4px var(--r-md) var(--r-md) var(--r-md);
-}
-.aurora-msg-user {
-  background: rgba(26,155,118,0.14);
-  border: 1px solid rgba(26,155,118,0.3);
-  color: rgba(255,255,255,0.9);
-  margin-left: auto;
-  border-radius: var(--r-md) 4px var(--r-md) var(--r-md);
-}
-.aurora-typing {
-  display: inline-flex;
-  gap: 4px;
-  padding: 0.75rem 1rem;
-  background: rgba(255,255,255,0.06);
-  border: 1px solid rgba(255,255,255,0.1);
-  border-radius: 4px var(--r-md) var(--r-md) var(--r-md);
-  width: fit-content;
-}
-.aurora-typing span {
-  width: 6px; height: 6px; border-radius: 50%;
-  background: rgba(255,255,255,0.45);
-  animation: aurora-blink 1s infinite ease-in-out;
-}
-.aurora-typing span:nth-child(2) { animation-delay: 0.15s; }
-.aurora-typing span:nth-child(3) { animation-delay: 0.3s; }
-@keyframes aurora-blink { 0%, 80%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
-
-.aurora-quick-replies {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-.aurora-qr-btn {
-  font-family: var(--font-body);
-  font-size: 0.82rem;
-  font-weight: 500;
-  padding: 0.6rem 1.1rem;
-  min-height: 44px;
-  border-radius: var(--r-full);
-  background: rgba(255,255,255,0.06);
-  color: rgba(255,255,255,0.85);
-  border: 1px solid rgba(255,255,255,0.18);
-  cursor: pointer;
-  transition: background 0.2s, color 0.2s, border-color 0.2s;
-  display: inline-flex;
-  align-items: center;
-}
-.aurora-qr-btn:hover {
-  background: rgba(26,155,118,0.18);
-  color: var(--white);
-  border-color: rgba(26,155,118,0.4);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .aurora-typing span { animation: none; opacity: 1; }
-}
-
-@media (max-width: 480px) {
-  .aurora-chat { max-width: 100%; }
-  .aurora-msg { max-width: 100%; font-size: 0.88rem; }
-  .aurora-qr-btn { font-size: 0.78rem; padding: 0.55rem 0.9rem; }
-}
-
-/* ── Filtro de cases (acionado pela Aurora ou pelos botões de tema) ── */
-#cases[data-aurora-filter="ia"] .case-featured:not([data-case-cat~="ia"]),
-#cases[data-aurora-filter="ia"] .case-card:not([data-case-cat~="ia"]),
-#cases[data-aurora-filter="conversacional"] .case-featured:not([data-case-cat~="conversacional"]),
-#cases[data-aurora-filter="conversacional"] .case-card:not([data-case-cat~="conversacional"]),
-#cases[data-aurora-filter="ux-writing"] .case-featured:not([data-case-cat~="ux-writing"]),
-#cases[data-aurora-filter="ux-writing"] .case-card:not([data-case-cat~="ux-writing"]),
-#cases[data-aurora-filter="tom-de-voz"] .case-featured:not([data-case-cat~="tom-de-voz"]),
-#cases[data-aurora-filter="tom-de-voz"] .case-card:not([data-case-cat~="tom-de-voz"]) {
-  display: none;
-}
-
-/* ── Filtro de tema (botões acima do grid de cases) ────────────── */
-.cases-filter {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-  margin-bottom: 2rem;
-}
-.case-filter-btn {
-  font-family: var(--font-body);
-  font-size: 0.85rem;
-  font-weight: 500;
-  color: var(--text-primary);
-  background: var(--bg-secondary);
-  border: 1px solid var(--gray-line);
-  border-radius: var(--r-full);
-  padding: 0.6rem 1.1rem;
-  min-height: 44px;
-  cursor: pointer;
-  transition: background 0.2s var(--ease-out), color 0.2s var(--ease-out), border-color 0.2s var(--ease-out);
-}
-.case-filter-btn:hover {
-  border-color: var(--green);
-}
-.case-filter-btn.active {
-  background: var(--green);
-  color: var(--white);
-  border-color: var(--green);
-}
-
-.hero-right {
-  display: flex;
-  align-items: stretch;
-  justify-content: center;
-  position: relative;
-  z-index: 1;
-  overflow: hidden;
-}
-@media (max-width: 900px) {
-  .hero-right {
-    order: 1;
-    min-height: 55vw;
-    max-height: 480px;
-    padding-top: var(--nav-height);
-  }
-}
-.hero-photo-wrap {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-}
-.hero-illustration-bg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0.35;
-  pointer-events: none;
-}
-.hero-photo-frame {
-  position: relative;
-  z-index: 2;
-  width: 78%;
-  max-width: 380px;
-  aspect-ratio: 3/4;
-  border-radius: 200px 200px 60px 60px;
-  overflow: hidden;
-  border: 1.5px solid rgba(255,255,255,0.1);
-  margin-bottom: 0;
-  align-self: flex-end;
-}
-.hero-photo {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
-  display: block;
-}
-@media (max-width: 900px) {
-  .hero-photo-frame {
-    width: 65%;
-    max-width: 280px;
-  }
-}
-@media (max-width: 480px) {
-  .hero-photo-frame {
-    width: 72%;
-  }
-}
-.hero-illustration {
-  width: 100%;
-  opacity: 0.9;
-}
-.hero-bio { display: none; }
-.hero-stats { display: none; }
-
-/* scroll indicator */
-.scroll-hint {
-  position: absolute;
-  bottom: 2.5rem;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-  z-index: 2;
-}
-.scroll-hint span {
-  font-size: 0.65rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: rgba(255,255,255,0.5);
-}
-.scroll-line {
-  width: 1px; height: 40px;
-  background: linear-gradient(to bottom, rgba(255,255,255,0.25), transparent);
-  animation: scrollpulse 2s ease-in-out infinite;
-}
-@keyframes scrollpulse { 0%,100%{opacity:0.3} 50%{opacity:1} }
-
-/* ── COMPANIES ──────────────────────────────────────────────────── */
-.companies-sec {
-  padding: 3rem 4rem;
-  border-bottom: 1px solid var(--gray-line);
-}
-.companies-label {
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--gray);
-  margin-bottom: 1.25rem;
-}
-.companies-row {
-  display: flex;
-  gap: 0;
-  align-items: center;
-  flex-wrap: wrap;
-}
-.company-name {
-  font-family: var(--font-display);
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: var(--text-primary);
-  letter-spacing: -0.02em;
-  opacity: 0.55;
-  transition: all 0.2s;
-  padding: 0.35rem 1.25rem;
-  border-right: 1px solid var(--gray-line);
-}
-.company-name:first-child { padding-left: 0; }
-.company-name:last-child { border-right: none; }
-.company-name:hover { opacity: 1; color: var(--green-dm); }
-
-/* ── TIMELINE (trajetória) ─────────────────────────────────────── */
-.timeline {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.timeline-item {
-  display: grid;
-  grid-template-columns: 160px 1fr;
-  gap: 1.5rem;
-  padding: 1.1rem 0;
-}
-.timeline-item + .timeline-item {
-  border-top: 1px solid var(--gray-line);
-}
-.timeline-period {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 0.95rem;
-  color: var(--green);
-  letter-spacing: -0.01em;
-}
-.timeline-company {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 1rem;
-  color: var(--text-primary);
-  letter-spacing: -0.01em;
-  margin-bottom: 0.25rem;
-}
-.timeline-desc {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
-  line-height: 1.65;
-  font-weight: 300;
-  margin: 0;
-}
-
-/* ── TESTIMONIALS ───────────────────────────────────────────────── */
-.testimonials-sec { background: var(--bg-tertiary); }
-.testimonials-note {
-  font-size: 0.85rem;
-  color: var(--gray);
-  font-style: italic;
-  font-weight: 300;
-  max-width: 560px;
-  margin-bottom: 2rem;
-}
-.testimonials-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
-}
-.testimonial-card {
-  background: var(--bg-primary);
-  border: 1px solid var(--gray-line);
-  border-radius: var(--r-lg);
-  padding: 1.75rem;
-  display: flex;
-  flex-direction: column;
-}
-.testimonial-card blockquote {
-  margin: 0 0 1.25rem;
-}
-.testimonial-card blockquote p {
-  font-size: 0.95rem;
-  color: var(--text-secondary);
-  line-height: 1.75;
-  font-weight: 300;
-  font-style: italic;
-  margin: 0;
-}
-.testimonial-card figcaption {
-  margin-top: auto;
-  border-top: 1px solid var(--gray-line);
-  padding-top: 1rem;
-}
-.testimonial-name {
-  font-family: var(--font-display);
-  font-weight: 600;
-  color: var(--text-primary);
-  font-size: 0.95rem;
-  letter-spacing: -0.01em;
-}
-.testimonial-role {
-  font-size: 0.8rem;
-  color: var(--text-secondary);
-  font-weight: 300;
-  line-height: 1.55;
-  margin-top: 0.25rem;
-}
-.testimonial-context {
-  font-size: 0.75rem;
-  color: var(--green-dm);
-  font-weight: 500;
-  margin-top: 0.4rem;
-}
-.testimonial-link {
-  display: inline-block;
-  margin-top: 0.65rem;
-  font-size: 0.8rem;
-  font-weight: 500;
-  color: var(--green-dm);
-  text-decoration: none;
-  border-bottom: 1px solid currentColor;
-  padding-bottom: 1px;
-  transition: color 0.2s;
-}
-.testimonial-link:hover { color: var(--green-dm); }
-
-/* ── ABOUT ──────────────────────────────────────────────────────── */
-.about-sec {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0;
-}
-.about-left {
-  background: var(--navy-mid);
-  padding: 6rem 4rem;
-  position: relative;
-  overflow: hidden;
-}
-.about-left::before {
-  content: '';
-  position: absolute;
-  bottom: -100px; left: -100px;
-  width: 400px; height: 400px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(15,110,86,0.18) 0%, transparent 70%);
-  pointer-events: none;
-}
-.about-left .sec-label { color: var(--green-2); }
-.about-quote {
-  font-family: var(--font-display);
-  font-size: clamp(1.5rem, 2.5vw, 2.1rem);
-  color: var(--white);
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1.2;
-  margin-bottom: 2rem;
-  position: relative;
-}
-.about-quote em {
-  font-style: normal;
-  color: var(--green-2);
-}
-.about-body {
-  max-width: 420px;
-  margin-bottom: 2rem;
-}
-.about-body p {
-  font-size: 0.95rem;
-  color: rgba(255,255,255,0.62);
-  line-height: 1.85;
-  font-weight: 300;
-  margin-bottom: 1rem;
-}
-.about-body p:last-child { margin-bottom: 0; }
-.about-body strong { color: rgba(255,255,255,0.88); font-weight: 500; }
-.about-highlight {
-  color: rgba(255,255,255,0.75) !important;
-  font-style: italic;
-  border-left: 2px solid rgba(26,155,118,0.5);
-  padding-left: 1rem;
-  margin-top: 0.5rem;
-}
-.about-links { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-
-.about-right {
-  padding: 6rem 4rem;
-  background: var(--bg-primary);
-}
-.skills-grid {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  margin-top: 1.5rem;
-}
-.skill-row {
-  display: grid;
-  grid-template-columns: 148px 1fr;
-  gap: 1.25rem;
-  align-items: start;
-  padding: 1rem 0;
-  border-bottom: 1px solid var(--gray-line);
-}
-.skill-row:last-child { border-bottom: none; }
-.skill-cat {
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--text-primary);
-  padding-top: 6px;
-}
-.skill-items {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-.skill-pill {
-  font-size: 0.8rem;
-  padding: 5px 12px;
-  border-radius: var(--r-full);
-  background: var(--bg-surface);
-  color: var(--text-primary);
-  border: 1.5px solid var(--border-subtle);
-  font-weight: 500;
-  line-height: 1.4;
-}
-.skill-pill-green {
-  background: var(--green-mist);
-  color: var(--green);
-  border-color: rgba(15,110,86,0.25);
-}
-
-/* ── MANIFESTO ──────────────────────────────────────────────────── */
-.manifesto-sec {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0;
-  background: var(--bg-tertiary);
-}
-.manifesto-left,
-.manifesto-right {
-  padding: 6rem 4rem;
-}
-.manifesto-title-line {
-  display: block;
-}
-.manifesto-list {
-  list-style: none;
-  counter-reset: manifesto;
-  margin: 0;
-  padding: 0;
-  max-width: 760px;
-}
-.manifesto-item {
-  counter-increment: manifesto;
-  display: flex;
-  gap: 1.5rem;
-  align-items: baseline;
-  padding: 1.75rem 0;
-  border-bottom: 1px solid var(--gray-line);
-}
-.manifesto-item:last-child { border-bottom: none; }
-.manifesto-item::before {
-  content: counter(manifesto, decimal-leading-zero);
-  font-family: var(--font-body);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  color: var(--green);
-  flex-shrink: 0;
-  padding-top: 0.45rem;
-}
-.manifesto-text {
-  font-family: var(--font-display);
-  font-size: clamp(1.2rem, 2.4vw, 1.7rem);
-  font-weight: 500;
-  line-height: 1.45;
-  color: var(--text-primary);
-  letter-spacing: -0.01em;
-}
-.skills-intro {
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-  line-height: 1.7;
-  font-weight: 300;
-  margin-top: 0.5rem;
-  max-width: 420px;
-}
-
-/* ── CASES ──────────────────────────────────────────────────────── */
-.cases-sec { background: var(--navy-mid); }
-.cases-sec .sec-label { color: var(--green-2); }
-.cases-sec .btn-outline { color: var(--white); border-color: rgba(255,255,255,0.3); }
-.cases-sec .btn-outline:hover { background: rgba(255,255,255,0.12); color: var(--white); }
-
-.cases-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  margin-bottom: 3.5rem;
-}
-
-/* Featured case (full-width) */
-.case-featured {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  background: var(--navy-mid);
-  border-radius: var(--r-lg);
-  overflow: hidden;
-  margin-bottom: 1.5rem;
-  text-decoration: none;
-  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
-  position: relative;
-}
-.case-featured::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse 50% 80% at 10% 80%, rgba(15,110,86,0.2) 0%, transparent 60%);
-  pointer-events: none;
-}
-.case-featured:hover { transform: translateY(-3px); box-shadow: 0 20px 60px rgba(26,26,46,0.25); }
-.case-featured-left {
-  padding: 3rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  position: relative;
-  z-index: 1;
-}
-.case-featured-right {
-  padding: 3rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  position: relative;
-  z-index: 1;
-  border-left: 1px solid rgba(255,255,255,0.06);
-}
-.case-featured .case-card-number { color: rgba(26,155,118,0.7); }
-.case-featured .case-card-co { color: rgba(255,255,255,0.3); }
-.case-featured .case-card-title { color: var(--white); font-size: 1.75rem; }
-.case-featured .case-card-desc { color: rgba(255,255,255,0.6); }
-.case-featured .case-metric-val { font-size: 2rem; color: var(--green-2); }
-.case-featured .case-metric-label { color: rgba(255,255,255,0.35); }
-.case-featured .case-card-metrics { border-top-color: rgba(255,255,255,0.07); }
-.case-featured .tag { background: rgba(15,110,86,0.2); color: var(--green-2); }
-
-/* Grid of remaining cases */
-.cases-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5px;
-  background: var(--gray-line);
-  border-radius: var(--r-lg);
-  overflow: hidden;
-}
-.cases-grid .case-card {
-  border-radius: 0;
-  border: none;
-}
-.cases-grid .case-card:first-child { border-radius: var(--r-lg) 0 0 var(--r-lg); }
-.cases-grid .case-card:last-child { border-radius: 0 var(--r-lg) var(--r-lg) 0; }
-@media (max-width: 900px) {
-  .cases-grid .case-card:first-child { border-radius: var(--r-lg) var(--r-lg) 0 0; }
-  .cases-grid .case-card:last-child { border-radius: 0 0 var(--r-lg) var(--r-lg); }
-}
-
-.cases-cta {
-  text-align: center;
-  margin-top: 3rem;
-}
-
-/* ── PROCESS ────────────────────────────────────────────────────── */
-.process-sec { background: var(--navy-mid); }
-.process-sec .sec-label { color: var(--green-2); }
-
-.process-layout {
-  display: grid;
-  grid-template-columns: 1fr 1.4fr;
-  gap: 6rem;
-  margin-top: 4rem;
-  align-items: start;
-}
-.process-steps { display: flex; flex-direction: column; }
-.process-step {
-  display: grid;
-  grid-template-columns: 2.5rem 1fr;
-  gap: 1.25rem;
-  padding: 1.5rem 0;
-  border-bottom: 1px solid rgba(255,255,255,0.06);
-  align-items: start;
-}
-.process-step:last-child { border-bottom: none; }
-.p-num {
-  font-family: var(--font-display);
-  font-size: 0.72rem;
-  font-weight: 700;
-  color: var(--green-2);
-  letter-spacing: 0.06em;
-  padding-top: 2px;
-}
-.p-title {
-  font-size: 0.95rem;
-  font-weight: 500;
-  color: var(--white);
-  margin-bottom: 0.3rem;
-}
-.p-desc {
-  font-size: 0.85rem;
-  color: rgba(255,255,255,0.55);
-  line-height: 1.65;
-  font-weight: 300;
-}
-
-/* chat demo */
-.chat-demo {
-  background: rgba(255,255,255,0.04);
-  border: 1px solid rgba(255,255,255,0.07);
-  border-radius: var(--r-lg);
-  overflow: hidden;
-}
-.chat-header {
-  padding: 1rem 1.25rem;
-  background: rgba(255,255,255,0.04);
-  border-bottom: 1px solid rgba(255,255,255,0.06);
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-}
-.chat-dot { width: 8px; height: 8px; border-radius: 50%; }
-.chat-name {
-  font-size: 0.8rem;
-  font-weight: 500;
-  color: rgba(255,255,255,0.6);
-}
-.chat-label {
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  padding: 2px 8px;
-  border-radius: var(--r-full);
-}
-.label-before { background: rgba(230,60,60,0.15); color: #F09595; }
-.label-after  { background: rgba(15,110,86,0.25); color: var(--green-2); }
-
-.chat-body { padding: 1.5rem 1.25rem; display: flex; flex-direction: column; gap: 1rem; }
-.bubble {
-  max-width: 80%;
-  padding: 0.85rem 1rem;
-  font-size: 0.85rem;
-  line-height: 1.55;
-}
-.bubble-bot {
-  background: rgba(255,255,255,0.07);
-  color: rgba(255,255,255,0.72);
-  border-radius: 4px 14px 14px 14px;
-  align-self: flex-start;
-}
-.bubble-user {
-  background: rgba(15,110,86,0.18);
-  color: rgba(255,255,255,0.65);
-  border-radius: 14px 14px 4px 14px;
-  align-self: flex-end;
-}
-.bubble-bot-v2 {
-  background: rgba(15,110,86,0.25);
-  border: 1px solid rgba(15,110,86,0.3);
-  color: rgba(255,255,255,0.82);
-  border-radius: 4px 14px 14px 14px;
-  align-self: flex-start;
-}
-.chat-divider {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 0.5rem 0;
-}
-.chat-divider-line { flex: 1; height: 1px; background: rgba(255,255,255,0.06); }
-.chat-divider span {
-  font-size: 0.65rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: rgba(255,255,255,0.2);
-}
-
-/* ── CONTACT ────────────────────────────────────────────────────── */
-.contact-sec {
-  background: var(--bg-tertiary);
-  text-align: center;
-  padding: 7rem 4rem;
-}
-.contact-availability {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--green);
-  background: var(--green-mist);
-  padding: 6px 14px;
-  border-radius: var(--r-full);
-  margin-bottom: 2rem;
-}
-.contact-title {
-  font-family: var(--font-display);
-  font-size: clamp(2.5rem, 4vw, 3.5rem);
-  font-weight: 300;
-  color: var(--text-primary);
-  letter-spacing: -0.02em;
-  line-height: 1.14;
-  max-width: 600px;
-  margin: 0 auto 1.25rem;
-}
-.contact-title em { font-style: normal; color: var(--green-dm); }
-.sec-marker {
-  font-family: var(--font-display);
-  font-style: italic;
-  font-weight: 300;
-  font-size: 1.125rem;
-  color: var(--green-dm);
-  opacity: 0.7;
-  user-select: none;
-  flex-shrink: 0;
-}
-.contact-sub {
-  font-size: 1rem;
-  color: var(--text-secondary);
-  font-weight: 300;
-  max-width: 460px;
-  margin: 0 auto 2.5rem;
-  line-height: 1.7;
-}
-.contact-links { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
-html.dark-mode .contact-sec .btn-outline {
-  color: var(--text-primary);
-  border-color: var(--border-hover);
-}
-html.dark-mode .contact-sec .btn-outline:hover {
-  background: var(--bg-surface-hover);
-  color: var(--text-primary);
-}
-
-/* ── NAV override for hero (light nav on dark bg) ─────────────── */
-.nav-on-dark .nav-logo { color: var(--white); }
-.nav-on-dark .nav-center a { color: rgba(255,255,255,0.45); }
-.nav-on-dark .nav-center a:hover { color: var(--green-2); }
-.nav-on-dark .lang-toggle { background: rgba(255,255,255,0.08); }
-.nav-on-dark .lang-btn { color: rgba(255,255,255,0.4); }
-.nav-on-dark .lang-btn.active { background: rgba(255,255,255,0.15); color: var(--white); }
-nav.scrolled.nav-on-dark { background: rgba(26,26,46,0.94); }
-
-/* ── Aurora boreal (hero) ──────────────────────────────────────── */
-@keyframes drift1 {
-  0%   { transform: translate(-6%, -4%) scale(1.05) rotate(-3deg); }
-  50%  { transform: translate(8%, 3%) scale(1.25) rotate(4deg); }
-  100% { transform: translate(-6%, -4%) scale(1.05) rotate(-3deg); }
-}
-@keyframes drift2 {
-  0%   { transform: translate(5%, 2%) scale(1.15); }
-  50%  { transform: translate(-7%, -5%) scale(1.35); }
-  100% { transform: translate(5%, 2%) scale(1.15); }
-}
-@keyframes drift3 {
-  0%   { transform: translate(0%, 0%) scale(1.1); }
-  50%  { transform: translate(5%, -4%) scale(1.3) rotate(2deg); }
-  100% { transform: translate(0%, 0%) scale(1.1); }
-}
-@keyframes twinkle {
-  0%, 100% { opacity: 0.25; }
-  50%       { opacity: 0.9; }
-}
-@keyframes nodepulse {
-  0%, 100% { opacity: 0.5; }
-  50%       { opacity: 1; }
-}
-.aurora-band { pointer-events: none; position: absolute; border-radius: 50%; filter: blur(60px); }
-.aurora-band.b1 { animation: drift1 26s ease-in-out infinite; }
-.aurora-band.b2 { animation: drift2 32s ease-in-out infinite; }
-.aurora-band.b3 { animation: drift3 28s ease-in-out infinite; }
-.aurora-star   { position: absolute; border-radius: 50%; background: #fff; animation: twinkle 4s ease-in-out infinite; pointer-events: none; }
-.aurora-node   { animation: nodepulse 5s ease-in-out infinite; }
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/v1.css">
+<link rel="stylesheet" href="assets/v1-home.css">
+<script src="assets/theme.js"></script>
+<script src="assets/movimento.js"></script>
 </head>
 <body data-case="index">
-<a href="#hero" class="skip-link" data-field="interface.skipLink" data-pt="Pular para o conteúdo principal" data-en="Skip to main content">Pular para o conteúdo principal</a>
+<a href="#conteudo" class="skip-link" data-field="interface.skipLink" data-pt="Pular para o conteúdo principal" data-en="Skip to main content">Pular para o conteúdo principal</a>
 
-<!-- NAV -->
-<nav id="main-nav" class="nav-dark" aria-label="Navegação principal">
-  <a href="index.html" class="nav-logo">Samantha</a>
-  <ul class="nav-center">
-    <li><a href="sobre.html" data-field="interface.nav.sobre" data-pt="Sobre" data-en="About">Sobre</a></li>
-    <li><a href="#cases" data-field="interface.nav.cases" data-pt="Cases" data-en="Work">Cases</a></li>
-    <li><a href="#processo" data-field="interface.nav.processo" data-pt="Processo" data-en="Process">Processo</a></li>
-    <li><a href="notas/index.html" data-field="interface.nav.notas" data-pt="Notas" data-en="Notes">Notas</a></li>
-    <li><a href="#contato" data-field="interface.nav.contato" data-pt="Contato" data-en="Contact">Contato</a></li>
-  </ul>
-  <div class="nav-right">
-  <button type="button" class="menu-toggle" id="menu-toggle-btn" aria-expanded="false" aria-controls="mobile-menu-panel" data-field="interface.menu" aria-label="Abrir menu" data-label-pt="Abrir menu" data-label-en="Open menu" data-label-close-pt="Fechar menu" data-label-close-en="Close menu">
-    <span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
-  </button>
-
-    <button
-        class="theme-toggle"
-        id="theme-toggle-btn"
-        aria-label="Ativar modo escuro"
-        data-label-pt="Ativar modo escuro"
-        data-label-en="Enable dark mode"
-        aria-pressed="false">
-        ☾
+<header class="v1-topo">
+  <div class="v1-topo-in">
+    <a class="v1-topo-nome" href="#inicio" aria-label="Samantha Barreto, início da página" data-label-pt="Samantha Barreto, início da página" data-label-en="Samantha Barreto, back to top"><span class="longo">Samantha Barreto</span><span class="curto">Samantha</span></a>
+    <nav class="v1-topo-nav" aria-label="Navegação principal" data-label-pt="Navegação principal" data-label-en="Main navigation">
+      <ul>
+        <li><a href="sobre.html" data-field="interface.nav.sobre" data-pt="Sobre" data-en="About">Sobre</a></li>
+        <li><a href="#cases" data-field="interface.nav.cases" data-pt="Cases" data-en="Work">Cases</a></li>
+        <li><a href="#freelas" data-field="interface.nav.freelas" data-pt="Freelas" data-en="Freelance">Freelas</a></li>
+        <li data-so-largo><a href="#processo" data-field="interface.nav.processo" data-pt="Processo" data-en="Process">Processo</a></li>
+        <li><a href="notas/index.html" data-href-cel="https://samanthabarreto1.substack.com" data-field="interface.nav.notas" data-pt="Notas" data-en="Notes">Notas</a></li>
+        <li><a href="#contato" data-field="interface.nav.contato" data-pt="Contato" data-en="Contact">Contato</a></li>
+      </ul>
+    </nav>
+    <button type="button" class="v1-icone-btn v1-menu-btn" aria-expanded="false" aria-controls="v1-menu" aria-label="Abrir menu" data-label-pt="Abrir menu" data-label-en="Open menu" hidden>
+      <svg class="v1-icone so-fechado" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10c7-2 15-2 22 0M5 17c7 1 15 1 22 0M5 24c7-2 15-2 22 0"/></svg>
+      <svg class="v1-icone so-aberto" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 7c6 5 12 12 18 18M25 7C19 12 13 19 7 25"/></svg>
+    </button>
+    <div class="v1-controles">
+      <button type="button" class="v1-icone-btn v1-calmo-topo" data-calmo-toggle aria-pressed="false" aria-label="Menos movimento: desligado"><svg class="v1-icone so-movimento" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12.5c4-4 8-4 12 0s8 4 12 0M4 20c4-4 8-4 12 0s8 4 12 0"/></svg><svg class="v1-icone so-calmo" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12.5c7-1 15-1 22 0M5 20c7 1 15 1 22 0"/></svg></button>
+      <button type="button" class="v1-icone-btn" data-theme-toggle aria-pressed="false" aria-label="Mudar para o modo noite">
+        <svg class="v1-icone so-dia" viewBox="0 0 32 32" aria-hidden="true"><path d="M19 4a12 12 0 1 0 9 17 10 10 0 1 1-9-17z"/></svg>
+        <svg class="v1-icone so-noite" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 10.5a5.5 5.5 0 1 0 0.1 0zM16 3.5v3M16 25.5v3M3.5 16h3M25.5 16h3M7.2 7.2l2.1 2.1M22.7 22.7l2.1 2.1M24.8 7.2l-2.1 2.1M9.3 22.7l-2.1 2.1"/></svg>
       </button>
-    <div class="lang-toggle">
-      <button class="lang-btn active" data-lang="pt" aria-pressed="true">
-        <span aria-hidden="true">🇧🇷</span>
-        <span>PT</span>
+      <div class="v1-idioma" role="group" aria-label="Idioma do site" data-label-pt="Idioma do site" data-label-en="Site language">
+      <button type="button" class="lang-btn active" data-lang="pt" lang="pt-BR" aria-pressed="true" aria-label="PT, português do Brasil">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><defs><clipPath id="br"><circle cx="12" cy="12" r="11"/></clipPath></defs><g clip-path="url(#br)"><rect width="24" height="24" fill="#009C3B"/><path d="M12 3.5L21.5 12 12 20.5 2.5 12z" fill="#FFDF00"/><circle cx="12" cy="12" r="4.6" fill="#002776"/><path d="M7.6 11.2c3-0.9 6-0.6 8.8 0.9" stroke="#FFFFFF" stroke-width="1" fill="none"/></g><circle cx="12" cy="12" r="11" fill="none" stroke="rgba(0,0,0,0.25)" stroke-width="0.8"/></svg><span>PT</span>
       </button>
-      <button class="lang-btn" data-lang="en" aria-pressed="false">
-        <span aria-hidden="true">🇺🇸</span>
-        <span>EN</span>
+      <button type="button" class="lang-btn" data-lang="en" lang="en-US" aria-pressed="false" aria-label="EN, English (United States)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><defs><clipPath id="us"><circle cx="12" cy="12" r="11"/></clipPath></defs><g clip-path="url(#us)"><rect width="24" height="24" fill="#FFFFFF"/><rect y="0" width="24" height="1.85" fill="#B22234"/><rect y="3.7" width="24" height="1.85" fill="#B22234"/><rect y="7.4" width="24" height="1.85" fill="#B22234"/><rect y="11.1" width="24" height="1.85" fill="#B22234"/><rect y="14.8" width="24" height="1.85" fill="#B22234"/><rect y="18.5" width="24" height="1.85" fill="#B22234"/><rect y="22.2" width="24" height="1.85" fill="#B22234"/><rect width="12" height="12.95" fill="#3C3B6E"/><circle cx="3.5" cy="3.5" r="0.75" fill="#FFF"/><circle cx="6.5" cy="3.5" r="0.75" fill="#FFF"/><circle cx="9.5" cy="3.5" r="0.75" fill="#FFF"/><circle cx="5" cy="6.5" r="0.75" fill="#FFF"/><circle cx="8" cy="6.5" r="0.75" fill="#FFF"/><circle cx="3.5" cy="9.5" r="0.75" fill="#FFF"/><circle cx="6.5" cy="9.5" r="0.75" fill="#FFF"/><circle cx="9.5" cy="9.5" r="0.75" fill="#FFF"/></g><circle cx="12" cy="12" r="11" fill="none" stroke="rgba(0,0,0,0.25)" stroke-width="0.8"/></svg><span>EN</span>
       </button>
     </div>
-  </div>
-</nav>
-<div class="mobile-menu-panel" id="mobile-menu-panel" aria-hidden="true">
-  <ul class="mobile-menu-links">
-    <li><a href="sobre.html" data-field="interface.nav.sobre" data-pt="Sobre" data-en="About">Sobre</a></li>
-    <li><a href="#cases" data-field="interface.nav.cases" data-pt="Cases" data-en="Work">Cases</a></li>
-    <li><a href="#processo" data-field="interface.nav.processo" data-pt="Processo" data-en="Process">Processo</a></li>
-    <li><a href="notas/index.html" data-field="interface.nav.notas" data-pt="Notas" data-en="Notes">Notas</a></li>
-    <li><a href="#contato" data-field="interface.nav.contato" data-pt="Contato" data-en="Contact">Contato</a></li>
-  </ul>
-  <div class="mobile-menu-controls">
-    <div class="lang-toggle" role="group" aria-label="Selecionar idioma">
-      <button class="lang-btn active" data-lang="pt" aria-pressed="true"><span aria-hidden="true">🇧🇷</span><span>PT</span></button>
-      <button class="lang-btn" data-lang="en" aria-pressed="false"><span aria-hidden="true">🇺🇸</span><span>EN</span></button>
-    </div>
-    <button type="button" class="theme-toggle" id="theme-toggle-btn-mobile" aria-label="Ativar modo escuro" data-label-pt="Ativar modo escuro" data-label-en="Enable dark mode" aria-pressed="false">☾</button>
-  </div>
-</div>
-
-
-<!-- HERO -->
-<section class="hero" id="hero" aria-label="Apresentação">
-  <!-- Aurora boreal -->
-  <div class="aurora-band b1" aria-hidden="true" style="top:-12%; left:8%; width:60%; height:55%; background:radial-gradient(closest-side, rgba(26,155,118,0.55), rgba(26,155,118,0) 70%);"></div>
-  <div class="aurora-band b2" aria-hidden="true" style="top:-6%; right:2%; width:55%; height:60%; background:radial-gradient(closest-side, rgba(78,203,168,0.45), rgba(78,203,168,0) 70%);"></div>
-  <div class="aurora-band b3" aria-hidden="true" style="top:18%; left:30%; width:55%; height:50%; background:radial-gradient(closest-side, rgba(15,110,86,0.5), rgba(15,110,86,0) 72%);"></div>
-  <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(14,17,36,0) 55%, #0E1124 100%); pointer-events:none;" aria-hidden="true"></div>
-
-  <!-- Estrelas -->
-  <div class="aurora-star" aria-hidden="true" style="top:8%; left:18%; width:2px; height:2px; opacity:.5;"></div>
-  <div class="aurora-star" aria-hidden="true" style="top:14%; left:62%; width:3px; height:3px; opacity:.4; animation-delay:1.2s;"></div>
-  <div class="aurora-star" aria-hidden="true" style="top:22%; left:44%; width:2px; height:2px; opacity:.6; animation-delay:.6s;"></div>
-  <div class="aurora-star" aria-hidden="true" style="top:30%; left:80%; width:2px; height:2px; opacity:.5; animation-delay:2s;"></div>
-  <div class="aurora-star" aria-hidden="true" style="top:10%; left:88%; width:2px; height:2px; opacity:.4; animation-delay:1.6s;"></div>
-  <div class="aurora-star" aria-hidden="true" style="top:40%; left:10%; width:2px; height:2px; opacity:.5; animation-delay:.9s;"></div>
-
-  <!-- Constelação SVG decorativa -->
-  <svg viewBox="0 0 360 320" aria-hidden="true" style="position:absolute; top:7%; left:40%; width:min(40%,460px); height:auto; opacity:0.85; pointer-events:none;">
-    <g fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1">
-      <path d="M60 60 L170 40"></path><path d="M170 40 L280 90"></path>
-      <path d="M60 60 L120 150"></path><path d="M120 150 L170 40"></path>
-      <path d="M120 150 L240 180"></path><path d="M240 180 L280 90"></path>
-      <path d="M240 180 L200 270"></path><path d="M120 150 L90 250"></path>
-      <path d="M200 270 L90 250"></path>
-    </g>
-    <g stroke="rgba(78,203,168,0.4)" stroke-width="1" fill="none">
-      <path d="M170 40 L240 180"></path>
-      <path d="M60 60 L200 270"></path>
-    </g>
-    <g fill="#4ECBA8">
-      <circle class="aurora-node" cx="60"  cy="60"  r="3.5" style="animation-delay:0s;"></circle>
-      <circle class="aurora-node" cx="170" cy="40"  r="3"   style="animation-delay:1s; fill:#1A9B76;"></circle>
-      <circle class="aurora-node" cx="280" cy="90"  r="3"   style="animation-delay:2s;"></circle>
-      <circle class="aurora-node" cx="120" cy="150" r="4"   style="animation-delay:.5s;"></circle>
-      <circle class="aurora-node" cx="240" cy="180" r="3"   style="animation-delay:1.6s; fill:#1A9B76;"></circle>
-      <circle class="aurora-node" cx="200" cy="270" r="3"   style="animation-delay:2.4s;"></circle>
-      <circle class="aurora-node" cx="90"  cy="250" r="3"   style="animation-delay:.9s; fill:#1A9B76;"></circle>
-    </g>
-  </svg>
-
-  <div class="hero-left">
-    <div class="hero-eyebrow hero-greet">
-      <span class="hero-eyebrow-dot"></span>
-      <span data-field="index.hero.greet" data-pt="Content Designer na Avenue Securities" data-en="Content Designer at Avenue Securities">Content Designer na Avenue Securities</span>
-    </div>
-    <h1 class="hero-name"><span class="hero-name-line" data-pt="Samantha" data-en="Samantha">Samantha</span><span class="hero-name-line glow" data-pt="Barreto" data-en="Barreto">Barreto</span></h1>
-    <div class="hero-roles">
-      <span class="hero-role hi" data-field="index.hero.roles.0" data-pt="Content Designer" data-en="Content Designer">Content Designer</span>
-      <span class="hero-role hi" data-field="index.hero.roles.1" data-pt="Designer Conversacional" data-en="Conversational Designer">Designer Conversacional</span>
-      <span class="hero-role hi" data-field="index.hero.roles.2" data-pt="Conversational AI Designer" data-en="Conversational AI Designer">Conversational AI Designer</span>
-      <span class="hero-role" data-field="index.hero.roles.3" data-pt="IA Generativa · Fintech · 6+ anos" data-en="Generative AI · Fintech · 6+ years">IA Generativa · Fintech · 6+ anos</span>
-    </div>
-    <div id="aurora-conversation" class="aurora-chat" hidden></div>
-    <div class="hero-cta">
-      <a href="#cases" class="btn btn-primary" data-pt="Explorar cases" data-en="See work">Explorar cases</a>
-      <a href="#contato" class="btn btn-ghost" data-pt="Vamos conversar" data-en="Let's talk">Vamos conversar</a>
     </div>
   </div>
-
-  <div class="hero-right">
-    <div class="hero-photo-wrap">
-      <!-- Ilustração como fundo decorativo -->
-      <svg class="hero-illustration-bg" viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
-<style>
-.il-lt{stroke:rgba(26,155,118,0.4);stroke-width:1.2;fill:none;stroke-linecap:round}
-.il-ld{stroke:rgba(255,255,255,0.15);stroke-width:1;fill:none;stroke-linecap:round}
-.il-le{stroke:rgba(230,80,80,0.25);stroke-width:1;fill:none;stroke-linecap:round}
-.il-da{stroke:rgba(26,155,118,0.2);stroke-width:1;fill:none;stroke-dasharray:3 5}
-.il-dg{fill:rgba(26,155,118,0.5)}
-.il-dw{fill:rgba(255,255,255,0.2)}
-.il-dr{fill:rgba(230,80,80,0.45)}
-.il-lb{fill:rgba(255,255,255,0.25);font-family:"DM Sans",sans-serif;font-size:9px;letter-spacing:.07em}
-.il-lg{fill:rgba(26,155,118,0.7);font-family:"DM Sans",sans-serif;font-size:9px;letter-spacing:.07em}
-@keyframes il-blink{0%,100%{opacity:1}50%{opacity:0}}
-.il-cur{fill:rgba(26,155,118,0.8);animation:il-blink 1.3s ease-in-out infinite}
-
-/* ── Subtítulo e prática do processo ───────────────────────────── */
-.process-subtitle {
-  font-size: 1rem; color: rgba(255,255,255,0.6); font-weight: 300;
-  margin-top: -0.5rem; margin-bottom: 2.5rem; max-width: 560px;
-  line-height: 1.6;
-}
-.process-practice {
-  margin-top: 3rem; padding-top: 2.5rem;
-  border-top: 1px solid rgba(255,255,255,0.07);
-}
-.practice-label {
-  font-size: 0.68rem; font-weight: 600; letter-spacing: 0.16em;
-  text-transform: uppercase; color: var(--green-2); margin-bottom: 1.25rem;
-}
-.practice-pills {
-  display: flex; flex-wrap: wrap; gap: 0.625rem;
-}
-.practice-pill {
-  display: inline-flex; align-items: center;
-  padding: 0.4rem 0.875rem; border-radius: var(--r-full);
-  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
-  font-size: 0.8rem; color: rgba(255,255,255,0.75); font-weight: 300;
-  transition: background 0.2s, color 0.2s;
-}
-.practice-pill:hover { background: rgba(15,110,86,0.18); color: var(--green-2); border-color: rgba(15,110,86,0.35); }
-
-/* ── Carrossel do processo ──────────────────────────────────────── */
-.process-carousel { margin-top: 0; }
-
-.carousel-eyebrow {
-  font-size: 0.68rem; font-weight: 600;
-  letter-spacing: 0.16em; text-transform: uppercase;
-  color: rgba(255,255,255,0.6); margin-bottom: 1rem;
-}
-.carousel-slides { position: relative; }
-.carousel-slide { display: none; }
-.carousel-slide.active { display: block; animation: slideIn 0.35s ease; }
-@keyframes slideIn { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:none; } }
-
-.cslide-header {
-  display: flex; align-items: center; gap: 1rem;
-  padding: 0.875rem 1.25rem;
-  background: rgba(255,255,255,0.03);
-  border: 1px solid rgba(255,255,255,0.07);
-  border-radius: var(--r-md) var(--r-md) 0 0;
-  border-bottom: none;
-}
-.cslide-num { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.16em; color: var(--green-2); }
-.cslide-title { font-size: 0.85rem; font-weight: 500; color: var(--white); }
-
-.cslide-body {
-  padding: 1.25rem;
-  background: rgba(255,255,255,0.02);
-  border: 1px solid rgba(255,255,255,0.07);
-  border-radius: 0 0 var(--r-md) var(--r-md);
-  display: flex; flex-direction: column; gap: 0.875rem;
-  min-height: 200px;
-}
-.cslide-body.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
-
-.cslide-stats { display: flex; flex-direction: column; gap: 0.75rem; }
-.cstat {
-  background: rgba(255,255,255,0.04);
-  border: 1px solid rgba(255,255,255,0.07);
-  border-radius: var(--r-sm); padding: 0.875rem 1rem;
-}
-.cstat-val { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--green-2); line-height: 1; }
-.cstat-label { font-size: 0.72rem; color: rgba(255,255,255,0.65); margin-top: 3px; line-height: 1.4; }
-
-.cquote {
-  border-left: 2px solid rgba(220,80,80,0.4);
-  padding: 0.75rem 1rem;
-  background: rgba(220,80,80,0.05);
-  border-radius: 0 var(--r-sm) var(--r-sm) 0;
-  font-size: 0.875rem; color: rgba(255,255,255,0.65);
-  line-height: 1.6; font-style: italic;
-  margin-bottom: 0.75rem;
-}
-.cnote { font-size: 0.82rem; color: rgba(255,255,255,0.65); line-height: 1.65; font-weight: 300; }
-
-.cdiag { display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.75rem 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
-.cdiag:last-child { border-bottom: none; padding-bottom: 0; }
-.cdiag-dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; margin-top: 5px; }
-.cdiag-dot.red { background: rgba(220,80,80,0.65); }
-.cdiag-dot.green { background: var(--green-2); }
-.cdiag p { font-size: 0.82rem; color: rgba(255,255,255,0.5); line-height: 1.6; font-weight: 300; }
-.cdiag p strong { color: rgba(255,255,255,0.78); font-weight: 500; }
-
-.cbefore-label, .cafter-label {
-  font-size: 0.65rem; font-weight: 700; letter-spacing: 0.14em;
-  text-transform: uppercase; margin-bottom: 0.6rem;
-  display: flex; align-items: center; gap: 5px;
-}
-.cbefore-label { color: rgba(220,80,80,0.65); }
-.cafter-label { color: var(--green-2); }
-.cbefore-label::before { content:''; width:5px; height:5px; border-radius:50%; background:rgba(220,80,80,0.65); }
-.cafter-label::before { content:''; width:5px; height:5px; border-radius:50%; background:var(--green-2); }
-
-.cbubble {
-  max-width: 90%; padding: 0.65rem 0.875rem;
-  font-size: 0.8rem; line-height: 1.55; margin-bottom: 0.4rem;
-}
-.cbubble.user {
-  background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.5);
-  border-radius: 12px 12px 4px 12px; margin-left: auto;
-  font-style: italic;
-}
-.cbubble.bot-before {
-  background: rgba(255,255,255,0.04); color: rgba(255,255,255,0.5);
-  border-radius: 4px 12px 12px 12px;
-  border-left: 2px solid rgba(220,80,80,0.25);
-}
-.cbubble.bot-after {
-  background: rgba(26,155,118,0.1);
-  border: 1px solid rgba(26,155,118,0.2);
-  color: rgba(255,255,255,0.78);
-  border-radius: 4px 12px 12px 12px;
-}
-.cdecision {
-  font-size: 0.78rem; color: rgba(255,255,255,0.38);
-  line-height: 1.6; font-style: italic;
-  border-left: 2px solid rgba(26,155,118,0.25);
-  padding: 0.6rem 0.875rem;
-  background: rgba(26,155,118,0.05);
-  border-radius: 0 var(--r-sm) var(--r-sm) 0;
-  margin-top: 0.5rem;
-}
-.cdecision.green strong { color: var(--green-2); font-style: normal; }
-
-.cresult-metrics { display: flex; gap: 0.875rem; margin-bottom: 1rem; }
-.cresult-metric {
-  background: rgba(26,155,118,0.08);
-  border: 1px solid rgba(26,155,118,0.15);
-  border-radius: var(--r-sm); padding: 0.875rem 1rem; flex: 1; text-align: center;
-}
-.crval { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--green-2); line-height: 1; }
-.crlabel { font-size: 0.7rem; color: rgba(255,255,255,0.35); margin-top: 3px; }
-.cfeedback-label {
-  font-size: 0.65rem; font-weight: 600; letter-spacing: 0.14em;
-  text-transform: uppercase; color: rgba(255,255,255,0.2); margin-bottom: 0.6rem;
-}
-.cfeedbacks { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 0.875rem; }
-.cfeed {
-  font-size: 0.75rem; padding: 3px 10px; border-radius: var(--r-full);
-  background: rgba(255,255,255,0.05); color: rgba(255,255,255,0.4);
-  border: 1px solid rgba(255,255,255,0.08);
-}
-.cresult-note {
-  font-size: 0.82rem; color: rgba(255,255,255,0.42);
-  line-height: 1.65; font-style: italic;
-  padding-top: 0.875rem; border-top: 1px solid rgba(255,255,255,0.05);
-}
-
-.carousel-controls {
-  display: flex; justify-content: space-between;
-  align-items: center; margin-top: 1rem;
-}
-.carousel-dots { display: flex; gap: 6px; }
-.cdot {
-  width: 20px; height: 3px; border-radius: 2px;
-  background: rgba(255,255,255,0.12);
-  border: none; cursor: pointer;
-  transition: all 0.2s; padding: 0;
-}
-.cdot.active { background: var(--green-2); width: 32px; }
-.carousel-btns { display: flex; gap: 6px; }
-.carousel-btn {
-  font-family: var(--font-body); font-size: 0.8rem; font-weight: 500;
-  padding: 6px 14px; border-radius: var(--r-full);
-  background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.5);
-  border: 1px solid rgba(255,255,255,0.1);
-  cursor: pointer; transition: all 0.2s;
-}
-.carousel-btn:hover { background: rgba(255,255,255,0.12); color: var(--white); }
-.carousel-btn:disabled { opacity: 0.3; cursor: not-allowed; }
-
-@media (max-width: 700px) {
-  .cslide-body.two-col { grid-template-columns: 1fr; }
-  .cresult-metrics { flex-direction: column; }
-}
-@media (max-width: 1024px) {
-  .hero { grid-template-columns: 1fr; min-height: auto; }
-  .hero-left { order: 2; padding: 5rem 2.5rem 3rem; }
-  .hero-right { order: 1; min-height: 50vw; max-height: 420px; padding-top: var(--nav-height); }
-  .hero-photo-frame { width: 65%; max-width: 280px; }
-}
-@media (max-width: 768px) {
-  .about-sec { grid-template-columns: 1fr; }
-  .about-left, .about-right { padding: 3rem 1.25rem; }
-  .manifesto-sec { grid-template-columns: 1fr; }
-  .manifesto-title-line { display: inline; }
-  .manifesto-left, .manifesto-right { padding: 3rem 1.25rem; }
-  .manifesto-item { gap: 1rem; padding: 1.25rem 0; }
-  .process-layout { grid-template-columns: 1fr; gap: 2rem; }
-  .process-step { grid-template-columns: 1fr; gap: 1rem; }
-  .skill-row { grid-template-columns: 1fr; }
-  .cases-grid { grid-template-columns: 1fr; }
-  .case-featured { grid-template-columns: 1fr; }
-  .case-featured-right { border-left: none; border-top: 1px solid rgba(255,255,255,0.06); }
-  .timeline-item { grid-template-columns: 1fr; gap: 0.35rem; }
-  .testimonials-grid { grid-template-columns: 1fr; }
-  /* Hero mobile: texto em cima, foto embaixo */
-  .hero { grid-template-columns: 1fr; min-height: auto; }
-  .hero-left { order: 1; padding: 6.5rem 1.25rem 2rem; width: 100%; }
-  .hero-name { word-break: normal; overflow-wrap: break-word; line-height: 1.05; }
-  .hero-roles { margin-bottom: 2rem; }
-  .hero-right { order: 2; min-height: 48vw; max-height: 260px; padding-top: 0; }
-  .hero-photo-frame { align-self: center; width: 55%; max-width: 200px; }
-}
-</style>
-<defs><marker id="il-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M2 2L8 5L2 8" fill="none" stroke="rgba(26,155,118,0.3)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<!-- Frame app esquerda -->
-<rect x="20" y="40" width="200" height="300" rx="14" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.08)" stroke-width="0.8"/>
-<circle cx="48" cy="62" r="3" fill="rgba(255,255,255,0.1)"/><circle cx="60" cy="62" r="3" fill="rgba(255,255,255,0.1)"/><circle cx="72" cy="62" r="3" fill="rgba(255,255,255,0.1)"/>
-<line x1="44" y1="90" x2="160" y2="90" stroke="rgba(255,255,255,0.2)" stroke-width="1.4" stroke-linecap="round"/>
-<line x1="44" y1="104" x2="196" y2="104" class="il-ld"/><line x1="44" y1="114" x2="172" y2="114" class="il-ld"/>
-<rect x="44" y="136" width="160" height="30" rx="6" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.8"/>
-<line x1="56" y1="148" x2="110" y2="148" class="il-ld"/><line x1="56" y1="158" x2="140" y2="158" class="il-ld" style="opacity:.5"/>
-<text x="56" y="132" class="il-lb">nome completo</text>
-<rect x="44" y="180" width="160" height="26" rx="6" fill="rgba(230,80,80,0.05)" stroke="rgba(230,80,80,0.18)" stroke-width="0.8"/>
-<circle cx="56" cy="193" r="3" class="il-dr"/>
-<line x1="66" y1="189" x2="186" y2="189" class="il-le"/><line x1="66" y1="199" x2="160" y2="199" class="il-le" style="opacity:.5"/>
-<rect x="44" y="220" width="160" height="34" rx="17" fill="rgba(26,155,118,0.15)" stroke="rgba(26,155,118,0.3)" stroke-width="0.8"/>
-<text x="124" y="242" text-anchor="middle" class="il-lg">continuar</text>
-<text x="80" y="276" class="il-lb">precisa de ajuda?</text>
-<line x1="80" y1="279" x2="176" y2="279" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
-<rect x="44" y="296" width="160" height="26" rx="7" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" stroke-width="0.8"/>
-<circle cx="58" cy="309" r="4" fill="rgba(26,155,118,0.25)" stroke="rgba(26,155,118,0.35)" stroke-width="0.5"/>
-<line x1="70" y1="305" x2="186" y2="305" class="il-ld"/><line x1="70" y1="315" x2="160" y2="315" class="il-ld" style="opacity:.5"/>
-<!-- Linha divisória central -->
-<line x1="340" y1="20" x2="340" y2="380" stroke="rgba(26,155,118,0.08)" stroke-width="0.5" stroke-dasharray="2 10"/>
-<!-- Bolhas chat direita -->
-<rect x="380" y="44" width="240" height="60" rx="18" fill="rgba(26,155,118,0.06)" stroke="rgba(26,155,118,0.22)" stroke-width="0.8"/>
-<line x1="400" y1="66" x2="568" y2="66" class="il-lt"/><line x1="400" y1="78" x2="530" y2="78" class="il-lt"/><line x1="400" y1="90" x2="480" y2="90" class="il-lt"/>
-<rect x="484" y="84" width="1.5" height="10" class="il-cur"/>
-<path d="M400 104 L382 118 L418 104" fill="rgba(26,155,118,0.06)" stroke="rgba(26,155,118,0.22)" stroke-width="0.8" stroke-linejoin="round"/>
-<rect x="420" y="134" width="200" height="44" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.1)" stroke-width="0.8"/>
-<line x1="440" y1="154" x2="590" y2="154" class="il-ld"/><line x1="440" y1="166" x2="548" y2="166" class="il-ld"/>
-<path d="M616 178 L636 190 L612 178" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.1)" stroke-width="0.8" stroke-linejoin="round"/>
-<path d="M480 118 Q450 126 480 134" class="il-da" marker-end="url(#il-a)"/>
-<path d="M510 178 Q530 188 510 202" class="il-da" marker-end="url(#il-a)"/>
-<rect x="380" y="202" width="240" height="70" rx="18" fill="rgba(26,155,118,0.06)" stroke="rgba(26,155,118,0.22)" stroke-width="0.8"/>
-<line x1="400" y1="224" x2="568" y2="224" class="il-lt"/><line x1="400" y1="236" x2="548" y2="236" class="il-lt"/><line x1="400" y1="248" x2="556" y2="248" class="il-lt"/><line x1="400" y1="260" x2="440" y2="260" class="il-lt"/>
-<rect x="444" y="254" width="1.5" height="10" class="il-cur"/>
-<!-- Tags processo -->
-<circle cx="394" cy="308" r="2" class="il-dg"/>
-<rect x="402" y="299" width="64" height="18" rx="9" fill="rgba(26,155,118,0.1)" stroke="rgba(26,155,118,0.25)" stroke-width="0.7"/>
-<text x="434" y="312" text-anchor="middle" class="il-lg">intenção</text>
-<circle cx="394" cy="336" r="2" class="il-dw"/>
-<rect x="402" y="327" width="58" height="18" rx="9" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)" stroke-width="0.7"/>
-<text x="431" y="340" text-anchor="middle" class="il-lb">contexto</text>
-<line x1="394" y1="312" x2="394" y2="326" stroke="rgba(26,155,118,0.15)" stroke-width="0.6"/>
-<!-- Base -->
-<line x1="20" y1="376" x2="640" y2="376" stroke="rgba(255,255,255,0.05)" stroke-width="0.6"/>
-<text x="44" y="392" class="il-lb">app · faq · e-mail · notificação · landing page · chatbot · ia generativa</text>
-      </svg>
-      <!-- Foto principal -->
-      <div class="hero-photo-frame">
-        <img class="hero-photo" src="assets/foto.jpg" data-field="seo.images.heroPhoto.alt" data-alt-pt="Samantha Barreto, Content Designer" data-alt-en="Samantha Barreto, Content Designer" alt="Samantha Barreto, Content Designer">
+  <div id="v1-menu" class="v1-menu" hidden>
+    <div class="v1-listras" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="v1-menu-in">
+      <nav class="v1-menu-links" aria-label="Mais seções"><ul></ul></nav>
+      <div class="v1-menu-pref" hidden>
+        <p data-pt="Preferência de leitura" data-en="Reading preference">Preferência de leitura</p>
+        <ul><li><span aria-hidden="true" data-pt="Menos movimento" data-en="Reduce motion">Menos movimento</span><button type="button" class="v1-icone-btn" data-calmo-toggle aria-pressed="false" aria-label="Menos movimento: desligado"><svg class="v1-icone so-movimento" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12.5c4-4 8-4 12 0s8 4 12 0M4 20c4-4 8-4 12 0s8 4 12 0"/></svg><svg class="v1-icone so-calmo" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12.5c7-1 15-1 22 0M5 20c7 1 15 1 22 0"/></svg></button></li></ul>
       </div>
     </div>
   </div>
+</header>
 
-  <div class="scroll-hint">
-    <span>scroll</span>
-    <div class="scroll-line"></div>
-  </div>
-</section>
+<main id="conteudo" class="v1-home">
 
-<!-- TRAJETÓRIA -->
-<section class="companies-sec" id="main-content" aria-label="Trajetória profissional">
-  <p class="companies-label" data-pt="Trajetória" data-en="Career">Trajetória</p>
-  <ol class="timeline fade">
-    <li class="timeline-item">
-      <div class="timeline-period">2025 – <span data-field="index.timeline.0.period" data-pt="presente" data-en="present">presente</span></div>
-      <div>
-        <div class="timeline-company" data-field="index.timeline.0.company">Avenue Securities</div>
-        <p class="timeline-desc" data-field="index.timeline.0.desc" data-pt="IA generativa, governança de conteúdo e voz de marca." data-en="Generative AI, content governance and brand voice.">IA generativa, governança de conteúdo e voz de marca.</p>
+  <!-- ── Início ─────────────────────────────────────────────── -->
+  <section id="inicio" class="v1-inicio" data-rail="inicio" data-rail-pt="Início" data-rail-en="Home" aria-labelledby="nome">
+    <div class="v1-aurora-ceu" aria-hidden="true"><span></span><span></span><span></span></div>
+    <svg aria-hidden="true" viewBox="0 0 240 170" class="v1-planeta" fill="none"><defs><clipPath id="corpohero"><circle cx="120" cy="86" r="54"></circle></clipPath><clipPath id="frentehero"><rect x="-40" y="86" width="320" height="120" transform="rotate(-14 120 86)"></rect></clipPath></defs><ellipse cx="120" cy="86" rx="114" ry="28" stroke="#E2BE63" stroke-width="4.2" transform="rotate(-14 120 86)"></ellipse><ellipse cx="120" cy="86" rx="104" ry="25" stroke="#E0A040" stroke-width="2.6" transform="rotate(-14 120 86)"></ellipse><ellipse cx="120" cy="86" rx="95" ry="22" stroke="#C98A3E" stroke-width="2" transform="rotate(-14 120 86)"></ellipse><ellipse cx="120" cy="86" rx="88" ry="20" stroke="#E2BE63" stroke-width="1.4" transform="rotate(-14 120 86)"></ellipse><circle cx="120" cy="86" r="54" fill="#8E9BB0"></circle><g clip-path="url(#corpohero)" transform="rotate(-10 120 86)"><path d="M62 36.0 c 16 -4.0, 30 4.0, 46 0 s 30 -4.0, 46 0 s 30 4.0, 46 0" stroke="#2B3550" stroke-width="2.4" stroke-linecap="round"></path><path d="M62 44.4 c 16 -4.5, 30 4.5, 46 0 s 30 -4.5, 46 0 s 30 4.5, 46 0" stroke="#2B3550" stroke-width="2.4" stroke-linecap="round"></path><path d="M62 52.9 c 16 -5.5, 30 5.5, 46 0 s 30 -5.5, 46 0 s 30 5.5, 46 0" stroke="#2B3550" stroke-width="2.4" stroke-linecap="round"></path><path d="M62 60.0 c 16 -3.1, 30 3.1, 46 0 s 30 -3.1, 46 0 s 30 3.1, 46 0" stroke="#2B3550" stroke-width="2.4" stroke-linecap="round"></path><path d="M62 69.1 c 16 -4.0, 30 4.0, 46 0 s 30 -4.0, 46 0 s 30 4.0, 46 0" stroke="#2B3550" stroke-width="2.4" stroke-linecap="round"></path><path d="M62 76.7 c 16 -7.0, 30 7.0, 46 0 s 30 -7.0, 46 0 s 30 7.0, 46 0" stroke="#2B3550" stroke-width="2.4" stroke-linecap="round"></path><path d="M62 84.9 c 16 -6.3, 30 6.3, 46 0 s 30 -6.3, 46 0 s 30 6.3, 46 0" stroke="#2B3550" stroke-width="2.4" stroke-linecap="round"></path><path d="M62 93.1 c 16 -5.6, 30 5.6, 46 0 s 30 -5.6, 46 0 s 30 5.6, 46 0" stroke="#2B3550" stroke-width="2.4" stroke-linecap="round"></path><path d="M62 100.5 c 16 -5.5, 30 5.5, 46 0 s 30 -5.5, 46 0 s 30 5.5, 46 0" stroke="#2B3550" stroke-width="2.4" stroke-linecap="round"></path><path d="M62 109.6 c 16 -5.1, 30 5.1, 46 0 s 30 -5.1, 46 0 s 30 5.1, 46 0" stroke="#2B3550" stroke-width="2.4" stroke-linecap="round"></path><path d="M62 118.5 c 16 -5.7, 30 5.7, 46 0 s 30 -5.7, 46 0 s 30 5.7, 46 0" stroke="#2B3550" stroke-width="2.4" stroke-linecap="round"></path><path d="M62 125.6 c 16 -6.0, 30 6.0, 46 0 s 30 -6.0, 46 0 s 30 6.0, 46 0" stroke="#2B3550" stroke-width="2.4" stroke-linecap="round"></path><path d="M62 134.1 c 16 -4.2, 30 4.2, 46 0 s 30 -4.2, 46 0 s 30 4.2, 46 0" stroke="#2B3550" stroke-width="2.4" stroke-linecap="round"></path></g><circle cx="120" cy="86" r="54" stroke="#2B3550" stroke-width="1.2"></circle><g clip-path="url(#frentehero)"><ellipse cx="120" cy="86" rx="114" ry="28" stroke="#E2BE63" stroke-width="4.2" transform="rotate(-14 120 86)"></ellipse><ellipse cx="120" cy="86" rx="104" ry="25" stroke="#E0A040" stroke-width="2.6" transform="rotate(-14 120 86)"></ellipse><ellipse cx="120" cy="86" rx="95" ry="22" stroke="#C98A3E" stroke-width="2" transform="rotate(-14 120 86)"></ellipse><ellipse cx="120" cy="86" rx="88" ry="20" stroke="#E2BE63" stroke-width="1.4" transform="rotate(-14 120 86)"></ellipse></g><path d="M138.6,51.5 L139.3,54.6 L142.4,55.2 L139.7,56.8 L140.1,60.0 L137.7,57.9 L134.9,59.2 L136.1,56.3 L134.0,54.0 L137.1,54.3Z" fill="#E2BE63"></path><path d="M147.4,61.1 L148.5,62.8 L150.6,62.5 L149.3,64.1 L150.2,66.0 L148.3,65.2 L146.8,66.7 L146.9,64.6 L145.0,63.7 L147.1,63.2Z" fill="#E2BE63"></path><path d="M128.9,45.6 L128.9,47.4 L130.6,48.1 L128.9,48.7 L128.7,50.5 L127.6,49.0 L125.8,49.5 L126.9,48.0 L126.0,46.4 L127.7,47.0Z" fill="#E2BE63"></path></svg>
+    <div class="v1-inicio-grade">
+      <div class="v1-inicio-nome">
+        <p class="v1-inicio-sub" data-field="index.hero.greet" data-pt="Content Designer na Avenue Securities" data-en="Content Designer at Avenue Securities">Content Designer na Avenue Securities</p>
+        <h1 id="nome" class="v1-nome">Samantha<br><span class="recuo">Barreto</span></h1>
       </div>
-    </li>
-    <li class="timeline-item">
-      <div class="timeline-period" data-field="index.timeline.1.period">2023 – 2025</div>
-      <div>
-        <div class="timeline-company" data-field="index.timeline.1.company">Stone &amp; Co</div>
-        <p class="timeline-desc" data-field="index.timeline.1.desc" data-pt="Design conversacional orientado a resultados e métricas." data-en="Conversational design driven by outcomes and metrics.">Design conversacional orientado a resultados e métricas.</p>
-      </div>
-    </li>
-    <li class="timeline-item">
-      <div class="timeline-period" data-field="index.timeline.2.period">2019 – 2023</div>
-      <div>
-        <div class="timeline-company" data-field="index.timeline.2.company" data-pt="Banco Itaú (via IBM e Cognizant)" data-en="Itaú Bank (via IBM and Cognizant)">Banco Itaú (via IBM e Cognizant)</div>
-        <p class="timeline-desc" data-field="index.timeline.2.desc" data-pt="UX Writing, chatbots e assistentes virtuais em escala." data-en="UX Writing, chatbots and virtual assistants at scale.">UX Writing, chatbots e assistentes virtuais em escala.</p>
-      </div>
-    </li>
-    <li class="timeline-item">
-      <div class="timeline-period" data-field="index.timeline.3.period">2017 – 2019</div>
-      <div>
-        <div class="timeline-company" data-field="index.timeline.3.company">Cognizant</div>
-        <p class="timeline-desc" data-field="index.timeline.3.desc" data-pt="Conteúdo digital e revisão de conteúdo para plataformas globais." data-en="Digital content and content review for global platforms.">Conteúdo digital e revisão de conteúdo para plataformas globais.</p>
-      </div>
-    </li>
-  </ol>
-</section>
 
-<!-- MANIFESTO -->
-<section class="manifesto-sec" id="manifesto" aria-label="Manifesto">
-  <div class="manifesto-left fade">
-    <div class="sec-label" data-pt="Como eu penso" data-en="How I think">Como eu penso</div>
-    <h2 class="sec-title manifesto-title"><span class="manifesto-title-line" data-pt="Princípios" data-en="Principles">Princípios</span> <span class="manifesto-title-line" data-pt="antes das" data-en="before">antes das</span> <span class="manifesto-title-line" data-pt="ferramentas." data-en="tools.">ferramentas.</span></h2>
-  </div>
-  <div class="manifesto-right">
-    <ol class="manifesto-list fade" data-delay="80">
-      <li class="manifesto-item">
-        <span class="manifesto-text" data-pt="Clareza também é uma forma de cuidado." data-en="Clarity is a form of care.">Clareza também é uma forma de cuidado.</span>
-      </li>
-      <li class="manifesto-item">
-        <span class="manifesto-text" data-pt="Quase nunca é a primeira pergunta que revela o problema." data-en="The first question is rarely the one that reveals the problem.">Quase nunca é a primeira pergunta que revela o problema.</span>
-      </li>
-      <li class="manifesto-item">
-        <span class="manifesto-text" data-pt="Comunicar é importante. Resolver é melhor." data-en="Communicating matters. Solving matters more.">Comunicar é importante. Resolver é melhor.</span>
-      </li>
-      <li class="manifesto-item">
-        <span class="manifesto-text" data-pt="Antes de defender uma opinião, eu prefiro entender o que os dados estão tentando dizer." data-en="Before I defend an opinion, I'd rather understand what the data is trying to say.">Antes de defender uma opinião, eu prefiro entender o que os dados estão tentando dizer.</span>
-      </li>
-      <li class="manifesto-item">
-        <span class="manifesto-text" data-pt="Eu não me apaixono por palavras bonitas. Eu me apaixono por palavras que funcionam." data-en="I don't fall for beautiful words. I fall for words that work.">Eu não me apaixono por palavras bonitas. Eu me apaixono por palavras que funcionam.</span>
-      </li>
+      <div class="v1-inicio-texto">
+        <section id="v1-aurora" class="v1-papel v1-aurora" aria-labelledby="aurora-titulo">
+          <span class="v1-fita" aria-hidden="true"></span>
+          <div class="aurora-cabeca">
+            <svg class="aurora-rosto" role="img" aria-label="Ilustração da Aurora, assistente deste portfólio" viewBox="0 0 100 100">
+              <defs><clipPath id="aurora-moldura"><circle cx="50" cy="50" r="48"/></clipPath></defs>
+              <circle cx="50" cy="50" r="49" fill="#E9DCC6" stroke="#2A2622" stroke-width="1.5"/>
+              <g clip-path="url(#aurora-moldura)">
+                <g class="cabeca">
+                  <path d="M26 46c-6 22-4 40 4 54h40c8-14 10-32 4-54-4-18-14-26-24-26s-20 8-24 26z" fill="#2B1B14"/>
+                  <path d="M44 62h12v12H44z" fill="#B9805A"/>
+                  <path d="M18 100c2-16 14-26 32-26s30 10 32 26z" fill="#1C1A1C"/>
+                  <path d="M42 76c2 6 5 9 8 9s6-3 8-9" fill="none" stroke="#D4A72C" stroke-width="1.4"/>
+                  <circle cx="50" cy="86" r="2.6" fill="#D4A72C"/>
+                  <ellipse cx="50" cy="45" rx="17" ry="20" fill="#C68B62"/>
+                  <path d="M32 44c2-14 10-22 20-22 9 0 16 6 18 16-6-6-14-8-22-6-6 2-11 6-16 12z" fill="#2B1B14"/>
+                  <path d="M40 38c2-1.5 5-1.6 7-0.6M53 37.4c2-1 5-0.9 7 0.6" stroke="#2B1B14" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+                  <g class="olhos"><ellipse cx="43.5" cy="44" rx="2.3" ry="2.8" fill="#2B1B14"/><ellipse cx="56.5" cy="44" rx="2.3" ry="2.8" fill="#2B1B14"/></g>
+                  <circle cx="40" cy="51" r="2.6" fill="#D98C7A" opacity="0.55"/>
+                  <circle cx="60" cy="51" r="2.6" fill="#D98C7A" opacity="0.55"/>
+                  <ellipse class="boca-aberta" cx="50" cy="56" rx="3.8" ry="2.8" fill="#7A2E2E"/>
+                  <path class="boca-fechada" d="M45.5 55.5c2.5 2.4 6.5 2.4 9 0" stroke="#7A2E2E" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+                </g>
+              </g>
+            </svg>
+            <h2 id="aurora-titulo" class="aurora-titulo">Aurora, assistente deste portfólio</h2>
+          </div>
+          <p class="aurora-saudacao" data-pt="Oi. Eu sou a Aurora, assistente deste portfólio. A Samantha me desenhou do jeito que desenha tudo: começando pela intenção. O que te traz aqui?" data-en="Hi. I'm Aurora, this portfolio's assistant. Samantha designed me the way she designs everything: starting with intent. What brings you here?">Oi. Eu sou a Aurora, assistente deste portfólio. A Samantha me desenhou do jeito que desenha tudo: começando pela intenção. O que te traz aqui?</p>
+          <ul class="aurora-opcoes" aria-label="Respostas para a Aurora"></ul>
+          <p class="aurora-resposta" aria-hidden="true" hidden></p>
+          <div aria-live="polite">
+            <p class="aurora-anuncio sr-only"></p>
+            <div class="aurora-levar" hidden>
+              <p class="aurora-frase"></p>
+              <button type="button" class="aurora-ir">Me leva agora</button>
+              <button type="button" class="aurora-ficar">Prefiro ficar aqui</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="v1-inicio-acoes">
+          <a href="#cases" class="v1-botao" data-pt="Explorar cases" data-en="See work">Explorar cases</a>
+          <a href="#contato" class="link" data-pt="Vamos conversar" data-en="Let's talk">Vamos conversar</a>
+        </div>
+      </div>
+
+      <div class="v1-polaroid">
+        <svg class="v1-disco" viewBox="0 0 300 300" aria-hidden="true">
+          <circle cx="150" cy="150" r="148" fill="#16110E"/>
+          <circle cx="150" cy="150" r="124" fill="none" stroke="#3A2C22" stroke-width="1"/>
+          <circle cx="150" cy="150" r="104" fill="none" stroke="#3A2C22" stroke-width="1"/>
+          <circle cx="150" cy="150" r="84" fill="none" stroke="#3A2C22" stroke-width="1"/>
+          <circle cx="150" cy="150" r="48" fill="#4E2A75"/>
+          <path d="M150 104a46 46 0 0 1 40 24" stroke="#E2BE63" stroke-width="6" fill="none"/>
+          <circle cx="150" cy="150" r="5" fill="#F1EBDD"/>
+        </svg>
+        <div class="v1-polaroid-saida">
+          <svg viewBox="0 0 400 72" aria-hidden="true">
+            <path d="M8 0h384v40a24 24 0 0 1-24 24H32A24 24 0 0 1 8 40z" fill="#E9DCC6" stroke="#2A2622" stroke-width="2"/>
+            <path d="M8 0h384" stroke="#E9DCC6" stroke-width="3"/>
+            <rect x="34" y="0" width="8" height="64" fill="#2E8B8B"/><rect x="42" y="0" width="8" height="64" fill="#6BAF5A"/><rect x="50" y="0" width="8" height="64" fill="#E2B33C"/><rect x="58" y="0" width="8" height="64" fill="#E07A2E"/><rect x="66" y="0" width="8" height="64" fill="#C2412D"/>
+            <path d="M8 18h384" stroke="#2A2622" stroke-width="1" opacity="0.25"/>
+            <rect x="56" y="38" width="288" height="9" rx="4.5" fill="#16110E"/>
+            <circle cx="364" cy="26" r="5" fill="#2A2622" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="v1-polaroid-foto">
+          <figure>
+            <span class="sombra-topo" aria-hidden="true"></span>
+            <img src="assets/images/foto-hero.jpg" width="640" height="800" alt="Samantha Barreto, de camisa branca e colete bege, sorrindo diante de uma parede de madeira" data-alt-pt="Samantha Barreto, de camisa branca e colete bege, sorrindo diante de uma parede de madeira" data-alt-en="Samantha Barreto in a white shirt and beige vest, smiling in front of a wood-paneled wall">
+            <div class="rodape" aria-hidden="true"><span style="background: var(--listra-1)"></span><span style="background: var(--listra-2)"></span><span style="background: var(--listra-3)"></span><span style="background: var(--listra-4)"></span><span style="background: var(--listra-5)"></span></div>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Trajetória ─────────────────────────────────────────── -->
+  <section id="trajetoria" class="v1-secao" data-rail="trajetoria" data-rail-pt="Trajetória" data-rail-en="Career" aria-labelledby="traj-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <h2 id="traj-titulo" class="v1-titulo" data-pt="Trajetória" data-en="Career">Trajetória</h2>
+    <ol class="v1-linha-tempo">
+      <li><span class="marco" aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18"><path d="M10 0l2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4z"/></svg></span><span class="periodo"><span>2025 – </span><span data-field="index.timeline.0.period" data-pt="presente" data-en="present">presente</span></span><span class="onde"><span class="empresa" data-field="index.timeline.0.company">Avenue Securities</span><span class="desc" data-field="index.timeline.0.desc" data-pt="IA generativa, governança de conteúdo e voz de marca." data-en="Generative AI, content governance and brand voice.">IA generativa, governança de conteúdo e voz de marca.</span></span></li>
+      <li><span class="marco" aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18"><path d="M10 0l2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4z"/></svg></span><span class="periodo" data-field="index.timeline.1.period">2023 – 2025</span><span class="onde"><span class="empresa" data-field="index.timeline.1.company">Stone &amp; Co</span><span class="desc" data-field="index.timeline.1.desc" data-pt="Design conversacional orientado a resultados e métricas." data-en="Conversational design driven by outcomes and metrics.">Design conversacional orientado a resultados e métricas.</span></span></li>
+      <li><span class="marco" aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18"><path d="M10 0l2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4z"/></svg></span><span class="periodo" data-field="index.timeline.2.period">2019 – 2023</span><span class="onde"><span class="empresa" data-field="index.timeline.2.company" data-pt="Banco Itaú (via IBM e Cognizant)" data-en="Itaú Bank (via IBM and Cognizant)">Banco Itaú (via IBM e Cognizant)</span><span class="desc" data-field="index.timeline.2.desc" data-pt="UX Writing, chatbots e assistentes virtuais em escala." data-en="UX Writing, chatbots and virtual assistants at scale.">UX Writing, chatbots e assistentes virtuais em escala.</span></span></li>
+      <li><span class="marco" aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18"><path d="M10 0l2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4z"/></svg></span><span class="periodo" data-field="index.timeline.3.period">2017 – 2019</span><span class="onde"><span class="empresa" data-field="index.timeline.3.company">Cognizant</span><span class="desc" data-field="index.timeline.3.desc" data-pt="Conteúdo digital e revisão de conteúdo para plataformas globais." data-en="Digital content and content review for global platforms.">Conteúdo digital e revisão de conteúdo para plataformas globais.</span></span></li>
     </ol>
-  </div>
-</section>
+    <a href="sobre.html" class="v1-botao-contorno v1-link-contorno" data-pt="Ver a experiência completa na página Sobre" data-en="See my full experience on the About page">Ver a experiência completa na página Sobre</a>
+  </section>
 
-<!-- ABOUT -->
-<section class="about-sec" id="sobre" aria-label="Sobre Samantha Barreto">
-  <div class="about-left fade">
-    <div class="sec-label" data-pt="Sobre mim" data-en="About me">Sobre mim</div>
-    <h2 class="about-quote" data-pt="Conteúdo que <em>resolve</em>, não só comunica." data-en="Content that <em>solves</em>, not just communicates.">Conteúdo que <em>resolve</em>, não só comunica.</h2>
-    <div class="about-body">
+  <!-- ── Princípios ─────────────────────────────────────────── -->
+  <section id="principios" class="v1-secao" data-rail="principios" data-rail-pt="Princípios" data-rail-en="Principles" aria-labelledby="princ-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <div class="v1-principios">
+      <div>
+        <p class="v1-rotulo" data-pt="Como eu penso" data-en="How I think">Como eu penso</p>
+        <h2 id="princ-titulo" class="v1-titulo" data-pt="Princípios antes das ferramentas." data-en="Principles before tools.">Princípios antes das ferramentas.</h2>
+      </div>
+      <ol>
+        <li><span class="n" aria-hidden="true">01</span><span class="frase" data-pt="Clareza também é uma forma de cuidado." data-en="Clarity is a form of care.">Clareza também é uma forma de cuidado.</span></li>
+        <li><span class="n" aria-hidden="true">02</span><span class="frase" data-pt="Quase nunca é a primeira pergunta que revela o problema." data-en="The first question is rarely the one that reveals the problem.">Quase nunca é a primeira pergunta que revela o problema.</span></li>
+        <li><span class="n" aria-hidden="true">03</span><span class="frase" data-pt="Comunicar é importante. Resolver é melhor." data-en="Communicating matters. Solving matters more.">Comunicar é importante. Resolver é melhor.</span></li>
+        <li><span class="n" aria-hidden="true">04</span><span class="frase" data-pt="Antes de defender uma opinião, eu prefiro entender o que os dados estão tentando dizer." data-en="Before I defend an opinion, I'd rather understand what the data is trying to say.">Antes de defender uma opinião, eu prefiro entender o que os dados estão tentando dizer.</span></li>
+        <li><span class="n" aria-hidden="true">05</span><span class="frase" data-pt="Eu não me apaixono por palavras bonitas. Eu me apaixono por palavras que funcionam." data-en="I don't fall for beautiful words. I fall for words that work.">Eu não me apaixono por palavras bonitas. Eu me apaixono por palavras que funcionam.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ── Sobre ──────────────────────────────────────────────── -->
+  <section id="sobre" class="v1-secao" data-rail="sobre" data-rail-pt="Sobre mim" data-rail-en="About me" aria-labelledby="sobre-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <div class="v1-sobre-texto">
+      <h2 id="sobre-titulo" class="v1-titulo" data-pt="Sobre mim" data-en="About me">Sobre mim</h2>
+      <p class="v1-sobre-lema" data-pt="Conteúdo que resolve, não só comunica." data-en="Content that solves, not just communicates.">Conteúdo que resolve, não só comunica.</p>
       <p data-pt="Sou apaixonada por &lt;strong&gt;tecnologia&lt;/strong&gt;, &lt;strong&gt;escrita&lt;/strong&gt; e por tudo que envolve &lt;strong&gt;gente de verdade&lt;/strong&gt;." data-en="I'm passionate about &lt;strong&gt;technology&lt;/strong&gt;, &lt;strong&gt;writing&lt;/strong&gt;, and everything that involves &lt;strong&gt;real people&lt;/strong&gt;.">Sou apaixonada por <strong>tecnologia</strong>, <strong>escrita</strong> e por tudo que envolve <strong>gente de verdade</strong>.</p>
-      <p data-pt="Minha especialidade está na interseção entre &lt;strong&gt;linguagem&lt;/strong&gt;, &lt;strong&gt;comportamento e dados&lt;/strong&gt;. É ali que eu desenho experiências que fazem sentido e fluem." data-en="My specialty lies at the intersection of &lt;strong&gt;language&lt;/strong&gt;, &lt;strong&gt;behavior, and data&lt;/strong&gt;. That's where I design experiences that make sense, and flow naturally.">Minha especialidade está na interseção entre <strong>linguagem</strong>, <strong>comportamento e dados</strong>. É ali que eu desenho experiências que fazem sentido e fluem.</p>
-      <p data-pt="Crio &lt;strong&gt;fluxos conversacionais e sistemas de conteúdo&lt;/strong&gt; que funcionam, acolhem e são entendidos já na primeira leitura. Porque &lt;strong&gt;clareza também é cuidado&lt;/strong&gt;." data-en="I create &lt;strong&gt;conversational flows and content systems&lt;/strong&gt; that work, embrace, and that people understand on first read. Because &lt;strong&gt;clarity is also care&lt;/strong&gt;.">Crio <strong>fluxos conversacionais e sistemas de conteúdo</strong> que funcionam, acolhem são entendidos já na primeira leitura. Porque <strong>clareza também é cuidado</strong>.</p>
-      <p data-pt="Trabalho junto com &lt;strong&gt;times de produto&lt;/strong&gt;, &lt;strong&gt;design e engenharia&lt;/strong&gt; para transformar &lt;strong&gt;evidências em decisões&lt;/strong&gt;." data-en="I work alongside &lt;strong&gt;product&lt;/strong&gt;, &lt;strong&gt;design, and engineering&lt;/strong&gt; teams to turn &lt;strong&gt;evidence into decisions&lt;/strong&gt;.">Trabalho junto com <strong>times de produto</strong>, <strong>design e engenharia</strong> para transformar <strong>evidências em decisões</strong>.</p>
-      <p class="about-highlight" data-pt="E, no meio disso tudo, existe um momento que ainda me encanta:&lt;br&gt;Quando um número melhora por causa de uma &lt;strong&gt;frase bem colocada&lt;/strong&gt;." data-en="And in the middle of all that, there's a moment that still delights me:&lt;br&gt;When a number improves because of a &lt;strong&gt;well-placed sentence&lt;/strong&gt;.">E, no meio disso tudo, existe um momento que ainda me encanta:<br>Quando um número melhora por causa de uma <strong>frase bem colocada</strong>.</p>
-    </div>
-    <div class="about-links">
-      <a href="https://www.linkedin.com/in/samanthabarretoux/" class="btn btn-ghost" target="_blank">LinkedIn</a>
-      <a href="https://wa.me/5511952054102?text=Oi%2C%20Samantha!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar" class="btn btn-ghost" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="sobre.html" class="btn btn-outline" data-pt="Conheça mais sobre mim →" data-en="Get to know me better →">Conheça mais sobre mim →</a>
-    </div>
-  </div>
-  <div class="about-right fade" data-delay="100">
-    <div class="sec-label" data-pt="Habilidades" data-en="Skills">Habilidades</div>
-    <p class="skills-intro" data-pt="Os princípios acima orientam a escolha das ferramentas abaixo: com o que eu trabalho no dia a dia." data-en="The principles above guide the choice of tools below: what I work with day to day.">Os princípios acima orientam a escolha das ferramentas abaixo: com o que eu trabalho no dia a dia.</p>
-    <div class="skills-grid">
-      <div class="skill-row">
-        <span class="skill-cat" data-pt="Conversacional" data-en="Conversational">Conversacional</span>
-        <div class="skill-items">
-          <span class="skill-pill skill-pill-green">Chatbot</span>
-          <span class="skill-pill skill-pill-green">NLP / Intents</span>
-          <span class="skill-pill skill-pill-green">NLU</span>
-          <span class="skill-pill skill-pill-green">NLG</span>
-          <span class="skill-pill skill-pill-green" data-pt="Fluxos" data-en="Flows">Fluxos</span>
-        </div>
+      <div class="v1-so-completo">
+        <p data-pt="Minha especialidade está na interseção entre &lt;strong&gt;linguagem&lt;/strong&gt;, &lt;strong&gt;comportamento e dados&lt;/strong&gt;. É ali que eu desenho experiências que fazem sentido e fluem." data-en="My specialty lies at the intersection of &lt;strong&gt;language&lt;/strong&gt;, &lt;strong&gt;behavior, and data&lt;/strong&gt;. That's where I design experiences that make sense and flow.">Minha especialidade está na interseção entre <strong>linguagem</strong>, <strong>comportamento e dados</strong>. É ali que eu desenho experiências que fazem sentido e fluem.</p>
+        <p data-pt="Crio &lt;strong&gt;fluxos conversacionais e sistemas de conteúdo&lt;/strong&gt; que funcionam, acolhem e são entendidos já na primeira leitura. Porque &lt;strong&gt;clareza também é cuidado&lt;/strong&gt;." data-en="I create &lt;strong&gt;conversational flows and content systems&lt;/strong&gt; that work, embrace, and that people understand on first read. Because &lt;strong&gt;clarity is also care&lt;/strong&gt;.">Crio <strong>fluxos conversacionais e sistemas de conteúdo</strong> que funcionam, acolhem e são entendidos já na primeira leitura. Porque <strong>clareza também é cuidado</strong>.</p>
+        <p data-pt="Trabalho junto com &lt;strong&gt;times de produto&lt;/strong&gt;, &lt;strong&gt;design e engenharia&lt;/strong&gt; para transformar &lt;strong&gt;evidências em decisões&lt;/strong&gt;." data-en="I work alongside &lt;strong&gt;product&lt;/strong&gt;, &lt;strong&gt;design, and engineering&lt;/strong&gt; teams to turn &lt;strong&gt;evidence into decisions&lt;/strong&gt;.">Trabalho junto com <strong>times de produto</strong>, <strong>design e engenharia</strong> para transformar <strong>evidências em decisões</strong>.</p>
+        <p class="destaque" data-pt="E, no meio disso tudo, existe um momento que ainda me encanta: quando um número melhora por causa de uma &lt;strong&gt;frase bem colocada&lt;/strong&gt;." data-en="And in the middle of all that, there's a moment that still delights me: when a number improves because of a &lt;strong&gt;well-placed sentence&lt;/strong&gt;.">E, no meio disso tudo, existe um momento que ainda me encanta: quando um número melhora por causa de uma <strong>frase bem colocada</strong>.</p>
       </div>
-      <div class="skill-row">
-        <span class="skill-cat">IA Generativa</span>
-        <div class="skill-items">
-          <span class="skill-pill skill-pill-green" data-pt="Engenharia de Prompt" data-en="Prompt Engineering">Engenheria de Prompt</span>
-          <span class="skill-pill skill-pill-green" data-pt="Base de conhecimento (KB)" data-en="Knowledge Base">Base de conhecimento (KB)</span>
-          <span class="skill-pill skill-pill-green">LLM</span>
-          <span class="skill-pill skill-pill-green" data-pt="Curadoria" data-en="Curation">Curadoria</span>
-        </div>
-      </div>
-      <div class="skill-row">
-        <span class="skill-cat">UX Writing</span>
-        <div class="skill-items">
-          <span class="skill-pill">Microcopy</span>
-          <span class="skill-pill" data-pt="Tom de Voz" data-en="Tone of Voice">Tom de Voz</span>
-          <span class="skill-pill">Personas</span>
-          <span class="skill-pill">Guidelines</span>
-        </div>
-      </div>
-      <div class="skill-row">
-        <span class="skill-cat" data-pt="Pesquisa" data-en="Research">Pesquisa</span>
-        <div class="skill-items">
-          <span class="skill-pill" data-pt="Entrevistas" data-en="Interviews">Entrevistas</span>
-          <span class="skill-pill">Card Sorting</span>
-          <span class="skill-pill" data-pt="Testes de conteúdo" data-en=Content Tests">Testes de conteúdo</span>
-          <span class="skill-pill">CSAT</span>
-        </div>
-      </div>
-      <div class="skill-row">
-        <span class="skill-cat" data-pt="Métricas" data-en="Metrics">Métricas</span>
-        <div class="skill-items">
-          <span class="skill-pill">KPIs</span>
-          <span class="skill-pill" data-pt="Teste A/B" data-en="A/B Test">Teste A/B</span> 
-          <span class="skill-pill" data-pt="Análise dados" data-en="Data Analisys">Análise de dados</span>
-          <span class="skill-pill" data-pt="Retenção" data-en="Retention">Retenção</span>
-        </div>
-      </div>
-      <div class="skill-row">
-        <span class="skill-cat" data-pt="Ferramentas" data-en="Tools">Ferramentas</span>
-        <div class="skill-items">
-          <span class="skill-pill">Figma</span>
-          <span class="skill-pill">Miro</span>
-          <span class="skill-pill">Jira</span>
-          <span class="skill-pill">Confluence</span>
-          <span class="skill-pill">Salesforce</span>
-        </div>
-      </div>
-      <div class="skill-row">
-        <span class="skill-cat" data-pt="Metodologias" data-en="Methodologies">Metodologias</span>
-        <div class="skill-items">
-          <span class="skill-pill" data-pt="Scrum" data-en="Scrum">Scrum</span>
-          <span class="skill-pill" data-pt="Agile" data-en="Agile">Agile</span>
-          <span class="skill-pill" data-pt="Kanban" data-en="Kanban">Kanban</span>
-          <span class="skill-pill" data-pt="Content First" data-en="Content First">Content First</span>
-          <span class="skill-pill" data-pt="Estratégia de Conteúdo" data-en="Content Strategy">Content Strategy</span>
-          <span class="skill-pill" data-pt="Design de Tom e Voz" data-en="Tone of Voice Design">Tone of Voice Design</span>
-          <span class="skill-pill" data-pt="Design Conversacional" data-en="Conversational Design">Conversational Design</span>
-        </div>
-      </div>
-      <div class="skill-row">
-        <span class="skill-cat" data-pt="Idiomas" data-en="Languages">Idiomas</span>
-        <div class="skill-items">
-          <span class="skill-pill" data-pt="Português nativo" data-en="Native Portuguese">Português nativo</span>
-          <span class="skill-pill" data-pt="Inglês fluente" data-en="Fluent English">Inglês fluente</span>
-          <span class="skill-pill" data-pt="Espanhol intermediário" data-en="Intermediate Spanish">Espanhol intermediário</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CASES -->
-<section class="sec cases-sec" id="cases" aria-label="Cases selecionados">
-  <div class="cases-header fade">
-    <div>
-      <div class="sec-label" data-pt="Cases selecionados" data-en="Selected work">Cases selecionados</div>
-      <h2 class="sec-title sec-title-light">
-        <span class="sec-marker" aria-hidden="true">§01</span>
-        <span data-pt="Cada projeto começa<br>com uma dor real." data-en="Every project starts<br>with a real problem.">Cada projeto começa<br>com uma dor real.</span>
-      </h2>
-    </div>
-  </div>
-
-  <!-- Case âncora: Crédito PJ -->
-  <a href="cases/case-05.html" class="case-featured fade" data-case-cat="ux-writing conversacional">
-    <div class="case-featured-left">
-      <div class="case-card-number" data-field="index.cards.case-05.card.eyebrow" data-pt="Case 05 · UX Writing" data-en="Case 05 · UX Writing">Case 05 · UX Writing</div>
-      <div class="case-card-co" data-field="index.cards.case-05.card.company" data-pt="grande instituição brasileira de pagamentos · 2023/2025" data-en="leading brazilian payments company · 2023/2025">grande instituição brasileira de pagamentos · 2023/2025</div>
-      <h3 class="case-card-title" data-field="index.cards.case-05.card.title" data-pt="+10 pontos de CSAT no principal atrito da experiência" data-en="+10 CSAT points on the experience's biggest friction point">+10 pontos de CSAT no principal atrito da experiência</h3>
-      <p class="case-card-desc" data-field="index.cards.case-05.card.desc" data-pt="O maior ofensor de CSAT do produto, com mais de 3 mil acessos por mês. Hierarquia da informação e cenários invisíveis que mudaram tudo." data-en="Information hierarchy and unmapped scenarios. Biggest CSAT offender turned into real improvement.">O maior ofensor de CSAT do produto, com mais de 3 mil acessos por mês. Hierarquia da informação e cenários invisíveis que mudaram tudo.</p>
-      <div class="case-card-tags">
-        <span class="tag" data-field="index.cards.case-05.card.tags.0" data-pt="Redesign Conversacional" data-en="Conversational Redesign">Redesign Conversacional</span>
-        <span class="tag" data-field="index.cards.case-05.card.tags.1" data-pt="UX Writing" data-en="UX Writing">UX Writing</span>
-      </div>
-    </div>
-    <div class="case-featured-right">
-      <div class="case-card-metrics" style="flex-direction:column; gap:1.25rem; border:none; padding:0; margin:0;">
-        <div>
-          <div class="case-metric-val" data-field="index.cards.case-05.card.metrics.0.value" data-pt="+10pp" data-en="+10pp">+10pp</div>
-          <div class="case-metric-label" data-field="index.cards.case-05.card.metrics.0.label" data-pt="CSAT" data-en="CSAT">CSAT</div>
-        </div>
-        <div>
-          <div class="case-metric-val" data-field="index.cards.case-05.card.metrics.1.value" data-pt="+3pp" data-en="+3pp">+3pp</div>
-          <div class="case-metric-label" data-field="index.cards.case-05.card.metrics.1.label" data-pt="Retenção" data-en="Retention">Retenção</div>
-        </div>
-      </div>
-    </div>
-  </a>
-
-  <!-- Curadoria: 4 cases âncora (05 já exibido acima como featured) -->
-  <div class="cases-grid fade" data-delay="120">
-
-    <a href="cases/case-06.html" class="case-card" data-case-cat="ia tom-de-voz conversacional">
-      <div class="case-card-body">
-        <div class="case-card-number" data-field="index.cards.case-06.card.eyebrow" data-pt="Case 06 · IA Generativa" data-en="Case 06 · IA Generativa">Case 06 · IA Generativa</div>
-        <div class="case-card-co" data-field="index.cards.case-06.card.company" data-pt="grande empresa financeira de investimentos nos estados unidos · 2026" data-en="leading US-based investment platform · 2026">grande empresa financeira de investimentos nos estados unidos · 2026</div>
-        <h3 class="case-card-title" data-field="index.cards.case-06.card.title" data-pt="Uma voz, vários canais" data-en="One voice, multiple channels">Uma voz, vários canais</h3>
-        <p class="case-card-desc" data-field="index.cards.case-06.card.desc" data-pt="Copiloto com IA para garantir consistência de voz em todos os canais, adaptado por segmento e momento de jornada." data-en="AI copilot to ensure voice consistency across all channels, adapted by segment and journey moment.">Copiloto com IA para garantir consistência de voz em todos os canais, adaptado por segmento e momento de jornada.</p>
-        <div class="case-card-tags">
-          <span class="tag-amber tag" style="background:#FAEEDA;color:#854F0B;" data-field="index.cards.case-06.card.tags.0" data-pt="Em piloto" data-en="In pilot">Em piloto</span>
-          <span class="tag" data-field="index.cards.case-06.card.tags.1" data-pt="Gen AI" data-en="Gen AI">Gen AI</span>
-        </div>
-      </div>
-    </a>
-
-    <a href="cases/case-01.html" class="case-card" data-case-cat="ia conversacional tom-de-voz">
-      <div class="case-card-body">
-        <div class="case-card-number" data-field="index.cards.case-01.card.eyebrow" data-pt="Case 01 · Personalidade &amp; Tom de Voz" data-en="Case 01 · Personality &amp; Tone of Voice">Case 01 · Personalidade &amp; Tom de Voz</div>
-        <div class="case-card-co" data-field="index.cards.case-01.card.company" data-pt="grande instituição financeira nacional · 2020/2022" data-en="leading national financial institution · 2020/2022">grande instituição financeira nacional · 2020/2022</div>
-        <h3 class="case-card-title" data-field="index.cards.case-01.card.title" data-pt="Quando uma mudança de tom gerou 64% mais conversas" data-en="When a change in tone led to 64% more conversations">Quando uma mudança de tom gerou 64% mais conversas</h3>
-        <p class="case-card-desc" data-field="index.cards.case-01.card.desc" data-pt="+600 colaboradores ouvidos, 40h de testes de conteúdo, 24h de Design Sprint. Do zero à personalidade que mudou os números do bot." data-en="+600 employees interviewed, 40h of content testing, 24h of Design Sprint. From scratch to a personality that changed the bot's numbers.">+600 colaboradores ouvidos, 40h de testes de conteúdo, 24h de Design Sprint. Do zero à personalidade que mudou os números do bot.</p>
-        <div class="case-card-metrics">
-          <div>
-            <div class="case-metric-val" data-field="index.cards.case-01.card.metrics.0.value" data-pt="+64%" data-en="+64%">+64%</div>
-            <div class="case-metric-label" data-field="index.cards.case-01.card.metrics.0.label" data-pt="conversas" data-en="conversations">conversas</div>
-          </div>
-          <div>
-            <div class="case-metric-val" data-field="index.cards.case-01.card.metrics.1.value" data-pt="+25%" data-en="+25%">+25%</div>
-            <div class="case-metric-label" data-field="index.cards.case-01.card.metrics.1.label" data-pt="atend. digital" data-en="digital support">atend. digital</div>
-          </div>
-        </div>
-      </div>
-    </a>
-
-    <a href="cases/case-10.html" class="case-card" data-case-cat="ia tom-de-voz">
-      <div class="case-card-body">
-        <div class="case-card-number" data-field="index.cards.case-10.card.eyebrow" data-pt="Case 10 · Tom de Voz" data-en="Case 10 · Tone of Voice">Case 10 · Tom de Voz</div>
-        <div class="case-card-co" data-field="index.cards.case-10.card.company" data-pt="projeto pessoal · 2026" data-en="personal project · 2026">projeto pessoal · 2026</div>
-        <h3 class="case-card-title" data-field="index.cards.case-10.card.title" data-pt="Da Niara à Aurora: desenhando para marcas e para mim" data-en="From Niara to Aurora: designing for brands and for myself">Da Niara à Aurora: desenhando para marcas e para mim</h3>
-        <p class="case-card-desc" data-field="index.cards.case-10.card.desc" data-pt="Em 2020, criei a personalidade de um assistente para 600 colaboradores. Em 2026, apliquei o mesmo método na minha própria assistente de IA, que vive em dois contextos com dois registros." data-en="In 2020, I created an assistant's personality for 600 employees. In 2026, I applied the same method to my own AI assistant, which lives in two contexts with two registers.">Em 2020, criei a personalidade de um assistente para 600 colaboradores. Em 2026, apliquei o mesmo método na minha própria assistente de IA, que vive em dois contextos com dois registros.</p>
-        <div class="case-card-tags">
-          <span class="tag" data-field="index.cards.case-10.card.tags.0" data-pt="Tom de Voz" data-en="Tone of Voice">Tom de Voz</span>
-          <span class="tag" data-field="index.cards.case-10.card.tags.1" data-pt="Gen AI" data-en="Gen AI">Gen AI</span>
-        </div>
-      </div>
-    </a>
-
-  </div>
-
-  <div class="cases-cta fade">
-    <a href="cases/index.html" class="btn btn-outline" data-pt="Ver todos os projetos →" data-en="View all projects →">Ver todos os projetos →</a>
-  </div>
-</section>
-
-<!-- PROCESS -->
-<section class="sec process-sec" id="processo" aria-label="Processo de trabalho">
-  <div class="sec-label" data-pt="Como trabalho" data-en="How I work">Como trabalho</div>
-  <h2 class="sec-title sec-title-light">
-    <span class="sec-marker" aria-hidden="true">§02</span>
-    <span data-pt="Do problema real ao resultado real." data-en="From real problem to real result.">Do problema real ao resultado real.</span>
-  </h2>
-  <p class="process-subtitle fade" data-pt="Do Discovery ao Delivery: CX Research, Content First e validação por dados." data-en="From Discovery to Delivery: CX Research, Content First, and data-driven validation.">Do Discovery ao Delivery: CX Research, Content First e validação por dados.</p>
-
-  <div class="process-layout">
-    <div class="process-steps fade">
-      <div class="process-step">
-        <span class="p-num">01</span>
-        <div>
-          <div class="p-title" data-pt="Entendo antes de escrever" data-en="Understand before writing">Entendo antes de escrever</div>
-          <div class="p-desc" data-pt="Converso com quem usa, leio os dados, ouço o atendimento. A pergunta certa raramente é a primeira que aparece." data-en="I talk to users, read the data, listen to support. The right question is rarely the first one that comes up.">Converso com quem usa, leio os dados, ouço o atendimento. A pergunta certa raramente é a primeira que aparece.</div>
-        </div>
-      </div>
-      <div class="process-step">
-        <span class="p-num">02</span>
-        <div>
-          <div class="p-title" data-pt="Mapeio o contexto" data-en="Map the context">Mapeio o contexto</div>
-          <div class="p-desc" data-pt="Onde a pessoa está na jornada, o que ela já sabe, o que precisa saber. Vale para chatbot, e-mail, botão ou FAQ." data-en="Where the person is in the journey, what they already know, what they need to know. Works for chatbot, email, button or FAQ.">Onde a pessoa está na jornada, o que ela já sabe, o que precisa saber. Vale para chatbot, e-mail, botão ou FAQ.</div>
-        </div>
-      </div>
-      <div class="process-step">
-        <span class="p-num">03</span>
-        <div>
-          <div class="p-title" data-pt="Tomo decisões intencionais" data-en="Make intentional decisions">Tomo decisões intencionais</div>
-          <div class="p-desc" data-pt="Tom, hierarquia, canal, formato. Cada escolha tem uma razão. Nada é por instinto ou convenção." data-en="Tone, hierarchy, channel, format. Every choice has a reason. Nothing is by instinct or convention.">Tom, hierarquia, canal, formato. Cada escolha tem uma razão. Nada é por instinto ou convenção.</div>
-        </div>
-      </div>
-      <div class="process-step">
-        <span class="p-num">04</span>
-        <div>
-          <div class="p-title" data-pt="Meço e ajusto" data-en="Measure and adjust">Meço e ajusto</div>
-          <div class="p-desc" data-pt="OKRs e KPIs definidos antes de publicar. Ciclos de melhoria contínua. O trabalho não termina no go-live." data-en="OKRs and KPIs defined before publishing. Continuous improvement cycles. The work doesn't end at go-live.">OKRs e KPIs definidos antes de publicar. Ciclos de melhoria contínua. O trabalho não termina no go-live.</div>
-        </div>
-      </div>
+      <a href="sobre.html" class="link" data-pt="Conheça mais sobre mim" data-en="Get to know me better">Conheça mais sobre mim</a>
     </div>
 
-    <!-- Carrossel do processo -->
-    <div class="process-carousel fade" data-delay="150" role="region" aria-label="Exemplo prático do processo de trabalho">
-      <div class="carousel-eyebrow" data-pt="Na prática · Chatbot de Crédito PJ · grande instituição brasileira de pagamentos · 2023/2025" data-en="In practice · Business Credit Chatbot · major Brazilian payments institution · 2023/2025">Na prática · Chatbot de Crédito PJ · grande instituição brasileira de pagamentos · 2023/2025</div>
-      <div class="carousel-slides">
-
-        <div class="carousel-slide active" id="cs1">
-          <div class="cslide-header">
-            <span class="cslide-num" aria-label="Slide 1 de 4">01 / 04</span>
-            <span class="cslide-title" data-pt="O problema" data-en="The problem">O problema</span>
-          </div>
-          <div class="cslide-body two-col">
-            <div class="cslide-stats">
-              <div class="cstat"><div class="cstat-val">3k+</div><div class="cstat-label" data-pt="acessos mensais no fluxo de crédito" data-en="monthly accesses in the credit flow">acessos mensais no fluxo de crédito</div></div>
-              <div class="cstat"><div class="cstat-val">60%</div><div class="cstat-label" data-pt="CSAT médio. Maior ofensor do produto." data-en="Average CSAT. Biggest product offender.">CSAT médio. Maior ofensor do produto.</div></div>
-            </div>
-            <div>
-              <blockquote class="cquote" data-pt="&quot;Não entendi, tenho empréstimo ou não?&quot;" data-en="&quot;I didn't get it, do I have a loan or not?&quot;">"Não entendi, tenho empréstimo ou não?"</blockquote>
-              <p class="cnote" data-pt="O bot usava quatro mensagens para não responder à pergunta mais básica. O problema não era técnico. Era de conteúdo." data-en="The bot used four messages to avoid answering the most basic question. The problem wasn't technical. It was content.">O bot usava quatro mensagens para não responder à pergunta mais básica. O problema não era técnico. Era de conteúdo.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="carousel-slide" id="cs2">
-          <div class="cslide-header">
-            <span class="cslide-num" aria-label="Slide 2 de 4">02 / 04</span>
-            <span class="cslide-title" data-pt="O diagnóstico" data-en="The diagnosis">O diagnóstico</span>
-          </div>
-          <div class="cslide-body">
-            <div class="cdiag"><span class="cdiag-dot red"></span><p data-pt="A resposta não respondia à pergunta. O cliente perguntava <strong>se tinha crédito</strong> e o bot explicava como o sistema de análise funcionava." data-en="The response didn't answer the question. The customer asked <strong>if they had credit</strong> and the bot explained how the analysis system worked.">A resposta não respondia à pergunta. O cliente perguntava <strong>se tinha crédito</strong> e o bot explicava como o sistema de análise funcionava.</p></div>
-            <div class="cdiag"><span class="cdiag-dot red"></span><p data-pt="Clientes que recebiam e-mail com oferta chegavam ao chatbot e <strong>a oferta já tinha expirado</strong>, sem nenhuma explicação no fluxo." data-en="Customers who received offer emails arrived at the chatbot and <strong>the offer had already expired</strong>, with no explanation in the flow.">Clientes que recebiam e-mail com oferta chegavam ao chatbot e <strong>a oferta já tinha expirado</strong>, sem nenhuma explicação no fluxo.</p></div>
-            <div class="cdiag"><span class="cdiag-dot red"></span><p data-pt="Clientes que buscavam crédito mais de uma vez no mês <strong>caíam no mesmo fluxo genérico</strong>, sem reconhecimento do contexto." data-en="Customers searching for credit more than once a month <strong>fell into the same generic flow</strong>, with no context recognition.">Clientes que buscavam crédito mais de uma vez no mês <strong>caíam no mesmo fluxo genérico</strong>, sem reconhecimento do contexto.</p></div>
-            <div class="cdiag"><span class="cdiag-dot green"></span><p data-pt="Esses cenários foram identificados lendo conversas reais. <strong>Não apareciam nos tickets</strong> como problema de conteúdo. Revelavam-se como clientes insatisfeitos." data-en="These scenarios were found by reading real conversations. <strong>They didn't appear in tickets</strong> as content problems. They showed up as unsatisfied customers.">Esses cenários foram identificados lendo conversas reais. <strong>Não apareciam nos tickets</strong> como problema de conteúdo. Revelavam-se como clientes insatisfeitos.</p></div>
-          </div>
-        </div>
-
-        <div class="carousel-slide" id="cs3">
-          <div class="cslide-header">
-            <span class="cslide-num" aria-label="Slide 3 de 4">03 / 04</span>
-            <span class="cslide-title" data-pt="Antes e depois" data-en="Before and after">Antes e depois</span>
-          </div>
-          <div class="cslide-body two-col">
-            <div>
-              <div class="cbefore-label" data-pt="Antes" data-en="Before">Antes</div>
-              <div class="cbubble user" data-pt="Tenho empréstimo disponível?" data-en="Is there a loan available for me?">Tenho empréstimo disponível?</div>
-              <div class="cbubble bot-before" data-pt="Sabemos que o empréstimo pode fazer a diferença no seu negócio e é por isso que estamos fazendo melhorias. Por enquanto, apenas uma pequena base de clientes tem o produto disponível." data-en="We know that a loan can make a difference for your business and that's why we're making improvements. For now, only a small customer base has the product available.">Sabemos que o empréstimo pode fazer a diferença no seu negócio e é por isso que estamos fazendo melhorias. Por enquanto, apenas uma pequena base de clientes tem o produto disponível.</div>
-              <div class="cbubble bot-before" data-pt="A gente não consegue te garantir uma oferta no momento, mas temos algumas dicas que podem te ajudar a aumentar suas chances de passar pela análise de crédito." data-en="We can't guarantee you an offer right now, but we have some tips that can help you increase your chances of passing the credit analysis.">A gente não consegue te garantir uma oferta no momento, mas temos algumas dicas que podem te ajudar a aumentar suas chances de passar pela análise de crédito.</div>
-              <div class="cdecision" data-pt="Quatro mensagens. Sem responder se tem ou não tem. O cliente ainda perguntou de novo no final." data-en="Four messages. Without answering if available or not. The customer asked again at the end.">Quatro mensagens. Sem responder se tem ou não tem. O cliente ainda perguntou de novo no final.</div>
-            </div>
-            <div>
-              <div class="cafter-label" data-pt="Depois" data-en="After">Depois</div>
-              <div class="cbubble user" data-pt="Tenho empréstimo disponível?" data-en="Is there a loan available for me?">Tenho empréstimo disponível?</div>
-              <div class="cbubble bot-after" data-pt="Verifiquei aqui e no momento não há crédito disponível pra você. 😕&lt;br&gt;&lt;br&gt;Assim que surgir uma oferta, a gente te avisa!" data-en="I checked here and at the moment there's no credit available for you. 😕&lt;br&gt;&lt;br&gt;As soon as an offer comes up, we'll let you know!">Verifiquei aqui e no momento não há crédito disponível pra você. 😕<br><br>Assim que surgir uma oferta, a gente te avisa!</div>
-              <div class="cdecision green" data-pt="&lt;strong&gt;Resposta direta primeiro.&lt;/strong&gt; Sem dicas não solicitadas. Fechamento claro com próximo passo." data-en="&lt;strong&gt;Direct answer first.&lt;/strong&gt; No unsolicited tips. Clear closing with next step."><strong>Resposta direta primeiro.</strong> Sem dicas não solicitadas. Fechamento claro com próximo passo.</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="carousel-slide" id="cs4">
-          <div class="cslide-header">
-            <span class="cslide-num" aria-label="Slide 4 de 4">04 / 04</span>
-            <span class="cslide-title" data-pt="O resultado" data-en="The result">O resultado</span>
-          </div>
-          <div class="cslide-body">
-            <div class="cresult-metrics">
-              <div class="cresult-metric"><div class="crval">+10pp</div><div class="crlabel" data-pt="CSAT (66% para 76%)" data-en="CSAT (66% to 76%)">CSAT (66% para 76%)</div></div>
-              <div class="cresult-metric"><div class="crval">+3pp</div><div class="crlabel" data-pt="Retenção (76% para 79%)" data-en="Retention (76% to 79%)">Retenção (76% para 79%)</div></div>
-            </div>
-            <div class="cfeedback-label" data-pt="O que os clientes passaram a dizer" data-en="What customers started saying">O que os clientes passaram a dizer</div>
-            <div class="cfeedbacks">
-              <span class="cfeed" data-pt="&quot;respostas mais claras&quot;" data-en="&quot;clearer responses&quot;">"respostas mais claras"</span>
-              <span class="cfeed" data-pt="&quot;rapidez&quot;" data-en="&quot;speed&quot;">"rapidez"</span>
-              <span class="cfeed" data-pt="&quot;agilidade&quot;" data-en="&quot;agility&quot;">"agilidade"</span>
-              <span class="cfeed" data-pt="&quot;muito bom atendimento&quot;" data-en="&quot;excellent service&quot;">"muito bom atendimento"</span>
-              <span class="cfeed" data-pt="&quot;a informação&quot;" data-en="&quot;the information&quot;">"a informação"</span>
-            </div>
-            <p class="cresult-note" data-pt="Menos esforço cognitivo. Melhor percepção da experiência. O cliente queria saber se tinha ou não tinha e passou a receber exatamente isso." data-en="Less cognitive effort. Better perceived experience. The customer wanted to know if they had credit or not, and started receiving exactly that.">Menos esforço cognitivo. Melhor percepção da experiência. O cliente queria saber se tinha ou não tinha e passou a receber exatamente isso.</p>
-          </div>
-        </div>
-
+    <div class="v1-so-completo">
+      <div class="v1-sub">
+        <h3 data-pt="Três curiosidades, viradas para baixo" data-en="Three fun facts, face down">Três curiosidades, viradas para baixo</h3>
+        <p data-pt="Escolha uma carta para descobrir algo sobre mim que não está no currículo." data-en="Pick a card to find out something about me that isn't on my resume.">Escolha uma carta para descobrir algo sobre mim que não está no currículo.</p>
+        <ul class="v1-tarot">
+          <li><button type="button" class="v1-carta" aria-pressed="false" data-carta-pt="A Estrela" data-carta-en="The Star" aria-label="Carta A Estrela, virar para ler a curiosidade">
+            <span class="frente" aria-hidden="true"><span class="numeral">XVII</span><svg viewBox="0 0 120 120"><path d="M60 22l8 26 26 8-26 8-8 26-8-26-26-8 26-8z M30 30l2 6 6 2-6 2-2 6-2-6-6-2 6-2z M90 88l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><circle cx="60" cy="60" r="52" stroke-width="0.8" stroke-dasharray="2 5"/></svg><span class="nome" data-pt="A Estrela" data-en="The Star">A Estrela</span></span>
+            <span class="verso" aria-hidden="true"><span class="nome" data-pt="A Estrela" data-en="The Star">A Estrela</span><span class="texto" data-field="index.tarot.0.texto" data-pt="Tenho um mapa de lugares que ainda quero conhecer. Viajar o mundo é o sonho que mais me move, logo depois de escrever." data-en="I keep a map of places I still want to see. Traveling the world is the dream that moves me most, right after writing.">Tenho um mapa de lugares que ainda quero conhecer. Viajar o mundo é o sonho que mais me move, logo depois de escrever.</span></span>
+          </button></li>
+          <li><button type="button" class="v1-carta" aria-pressed="false" data-carta-pt="A Lua" data-carta-en="The Moon" aria-label="Carta A Lua, virar para ler a curiosidade">
+            <span class="frente" aria-hidden="true"><span class="numeral">XVIII</span><svg viewBox="0 0 120 120"><path d="M70 26a34 34 0 1 0 24 58 28 28 0 1 1-24-58z M28 92c10-6 20-6 30 0s20 6 30 0"/><circle cx="60" cy="60" r="52" stroke-width="0.8" stroke-dasharray="2 5"/></svg><span class="nome" data-pt="A Lua" data-en="The Moon">A Lua</span></span>
+            <span class="verso" aria-hidden="true"><span class="nome" data-pt="A Lua" data-en="The Moon">A Lua</span><span class="texto" data-field="index.tarot.1.texto" data-pt="Sou fascinada por true crime e psicologia. Quero sempre entender o porquê por trás das escolhas das pessoas. No trabalho, isso tem outro nome: pesquisa." data-en="I'm fascinated by true crime and psychology. I always want to understand the why behind people's choices. At work, that has another name: research.">Sou fascinada por true crime e psicologia. Quero sempre entender o porquê por trás das escolhas das pessoas. No trabalho, isso tem outro nome: pesquisa.</span></span>
+          </button></li>
+          <li><button type="button" class="v1-carta" aria-pressed="false" data-carta-pt="O Sol" data-carta-en="The Sun" aria-label="Carta O Sol, virar para ler a curiosidade">
+            <span class="frente" aria-hidden="true"><span class="numeral">XIX</span><svg viewBox="0 0 120 120"><path d="M60 42a18 18 0 1 0 0.1 0z M60 14v14M60 92v14M14 60h14M92 60h14M28 28l10 10M82 82l10 10M92 28L82 38M38 82L28 92"/><circle cx="60" cy="60" r="52" stroke-width="0.8" stroke-dasharray="2 5"/></svg><span class="nome" data-pt="O Sol" data-en="The Sun">O Sol</span></span>
+            <span class="verso" aria-hidden="true"><span class="nome" data-pt="O Sol" data-en="The Sun">O Sol</span><span class="texto" data-field="index.tarot.2.texto" data-pt="Divido a casa com seis gatos: Anubis, Tueris, Milly, Nemo, Dory e Goose. Cada um tem uma personalidade, e eu juro que todos têm tom de voz." data-en="I share my home with six cats: Anubis, Tueris, Milly, Nemo, Dory and Goose. Each one has a personality, and I swear they all have a tone of voice.">Divido a casa com seis gatos: Anubis, Tueris, Milly, Nemo, Dory e Goose. Cada um tem uma personalidade, e eu juro que todos têm tom de voz.</span></span>
+          </button></li>
+        </ul>
       </div>
-      <div class="carousel-controls">
-        <div class="carousel-dots" role="tablist" aria-label="Slides do carrossel">
-          <button class="cdot active" role="tab" aria-selected="true" aria-controls="cs1" onclick="goSlide(0)"><span class="sr-only">Slide 1: O problema</span></button>
-          <button class="cdot" role="tab" aria-selected="false" aria-controls="cs2" onclick="goSlide(1)"><span class="sr-only">Slide 2: O diagnóstico</span></button>
-          <button class="cdot" role="tab" aria-selected="false" aria-controls="cs3" onclick="goSlide(2)"><span class="sr-only">Slide 3: Antes e depois</span></button>
-          <button class="cdot" role="tab" aria-selected="false" aria-controls="cs4" onclick="goSlide(3)"><span class="sr-only">Slide 4: O resultado</span></button>
-        </div>
-        <div class="carousel-btns">
-          <button class="carousel-btn" id="cprev" onclick="navSlide(-1)" disabled aria-label="Slide anterior">&#8592; Anterior</button>
-          <button class="carousel-btn" id="cnext" onclick="navSlide(1)" aria-label="Próximo slide">Próximo &#8594;</button>
-        </div>
+
+      <div class="v1-sub">
+        <h3 data-pt="Habilidades" data-en="Skills">Habilidades</h3>
+        <p data-pt="Os princípios acima orientam a escolha das ferramentas abaixo: com o que eu trabalho no dia a dia." data-en="The principles above guide the choice of tools below: what I work with day to day.">Os princípios acima orientam a escolha das ferramentas abaixo: com o que eu trabalho no dia a dia.</p>
+        <dl class="v1-habilidades">
+          <div><dt data-pt="Conversacional" data-en="Conversational">Conversacional</dt><dd data-pt="Chatbot, NLP e Intents, NLU, NLG, Fluxos" data-en="Chatbot, NLP and Intents, NLU, NLG, Flows">Chatbot, NLP e Intents, NLU, NLG, Fluxos</dd></div>
+          <div><dt data-pt="IA Generativa" data-en="Generative AI">IA Generativa</dt><dd data-pt="Engenharia de Prompt, Base de conhecimento (KB), LLM, Curadoria" data-en="Prompt Engineering, Knowledge Base (KB), LLM, Curation">Engenharia de Prompt, Base de conhecimento (KB), LLM, Curadoria</dd></div>
+          <div><dt data-pt="UX Writing" data-en="UX Writing">UX Writing</dt><dd data-pt="Microcopy, Tom de Voz, Personas, Guidelines" data-en="Microcopy, Tone of Voice, Personas, Guidelines">Microcopy, Tom de Voz, Personas, Guidelines</dd></div>
+          <div><dt data-pt="Pesquisa" data-en="Research">Pesquisa</dt><dd data-pt="Entrevistas, Card Sorting, Testes de conteúdo, CSAT" data-en="Interviews, Card Sorting, Content testing, CSAT">Entrevistas, Card Sorting, Testes de conteúdo, CSAT</dd></div>
+          <div><dt data-pt="Métricas" data-en="Metrics">Métricas</dt><dd data-pt="KPIs, Teste A/B, Análise de dados, Retenção" data-en="KPIs, A/B Testing, Data analysis, Retention">KPIs, Teste A/B, Análise de dados, Retenção</dd></div>
+          <div><dt data-pt="Metodologias" data-en="Methodologies">Metodologias</dt><dd data-pt="Scrum, Agile, Kanban, Content First, Estratégia de Conteúdo, Design de Tom e Voz, Design Conversacional" data-en="Scrum, Agile, Kanban, Content First, Content Strategy, Tone of Voice Design, Conversational Design">Scrum, Agile, Kanban, Content First, Estratégia de Conteúdo, Design de Tom e Voz, Design Conversacional</dd></div>
+          <div><dt data-pt="Idiomas" data-en="Languages">Idiomas</dt><dd data-pt="Português nativo, Inglês fluente, Espanhol intermediário" data-en="Native Portuguese, Fluent English, Intermediate Spanish">Português nativo, Inglês fluente, Espanhol intermediário</dd></div>
+        </dl>
+      </div>
+
+      <div class="v1-sub">
+        <h3 data-pt="Ferramentas" data-en="Tools">Ferramentas</h3>
+        <p data-pt="O que uso no dia a dia para pesquisar, desenhar, documentar e acompanhar entregas." data-en="What I use every day to research, design, document and track deliverables.">O que uso no dia a dia para pesquisar, desenhar, documentar e acompanhar entregas.</p>
+        <ul class="v1-ferramentas">
+          <li><svg viewBox="0 0 120 120" aria-hidden="true" style="transform: rotate(-6deg)"><circle cx="60" cy="60" r="57" fill="#16110E" stroke="#2E8B8B" stroke-width="3"/><circle cx="60" cy="60" r="49" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="43" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="37" fill="none" stroke="#3A2C22" stroke-width="0.8"/><path d="M60 14a46 46 0 0 1 34 15" stroke="#F1EBDD" stroke-width="1.2" stroke-linecap="round" opacity="0.25" fill="none"/><circle class="rotulo" cx="60" cy="60" r="27" stroke="#2E8B8B" stroke-width="1.5"/><text class="inicial" x="60" y="62" text-anchor="middle">F</text><circle cx="60" cy="71" r="1.8" fill="#16110E"/></svg><span>Figma</span></li>
+          <li><svg viewBox="0 0 120 120" aria-hidden="true" style="transform: rotate(4deg)"><circle cx="60" cy="60" r="57" fill="#16110E" stroke="#6BAF5A" stroke-width="3"/><circle cx="60" cy="60" r="49" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="43" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="37" fill="none" stroke="#3A2C22" stroke-width="0.8"/><path d="M60 14a46 46 0 0 1 34 15" stroke="#F1EBDD" stroke-width="1.2" stroke-linecap="round" opacity="0.25" fill="none"/><circle class="rotulo" cx="60" cy="60" r="27" stroke="#6BAF5A" stroke-width="1.5"/><text class="inicial" x="60" y="62" text-anchor="middle">M</text><circle cx="60" cy="71" r="1.8" fill="#16110E"/></svg><span>Miro</span></li>
+          <li><svg viewBox="0 0 120 120" aria-hidden="true" style="transform: rotate(-3deg)"><circle cx="60" cy="60" r="57" fill="#16110E" stroke="#B8862A" stroke-width="3"/><circle cx="60" cy="60" r="49" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="43" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="37" fill="none" stroke="#3A2C22" stroke-width="0.8"/><path d="M60 14a46 46 0 0 1 34 15" stroke="#F1EBDD" stroke-width="1.2" stroke-linecap="round" opacity="0.25" fill="none"/><circle class="rotulo" cx="60" cy="60" r="27" stroke="#B8862A" stroke-width="1.5"/><text class="inicial" x="60" y="62" text-anchor="middle">J</text><circle cx="60" cy="71" r="1.8" fill="#16110E"/></svg><span>Jira</span></li>
+          <li><svg viewBox="0 0 120 120" aria-hidden="true" style="transform: rotate(5deg)"><circle cx="60" cy="60" r="57" fill="#16110E" stroke="#E07A2E" stroke-width="3"/><circle cx="60" cy="60" r="49" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="43" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="37" fill="none" stroke="#3A2C22" stroke-width="0.8"/><path d="M60 14a46 46 0 0 1 34 15" stroke="#F1EBDD" stroke-width="1.2" stroke-linecap="round" opacity="0.25" fill="none"/><circle class="rotulo" cx="60" cy="60" r="27" stroke="#E07A2E" stroke-width="1.5"/><text class="inicial" x="60" y="62" text-anchor="middle">C</text><circle cx="60" cy="71" r="1.8" fill="#16110E"/></svg><span>Confluence</span></li>
+          <li><svg viewBox="0 0 120 120" aria-hidden="true" style="transform: rotate(-4deg)"><circle cx="60" cy="60" r="57" fill="#16110E" stroke="#C2412D" stroke-width="3"/><circle cx="60" cy="60" r="49" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="43" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="37" fill="none" stroke="#3A2C22" stroke-width="0.8"/><path d="M60 14a46 46 0 0 1 34 15" stroke="#F1EBDD" stroke-width="1.2" stroke-linecap="round" opacity="0.25" fill="none"/><circle class="rotulo" cx="60" cy="60" r="27" stroke="#C2412D" stroke-width="1.5"/><text class="inicial" x="60" y="62" text-anchor="middle">S</text><circle cx="60" cy="71" r="1.8" fill="#16110E"/></svg><span>Salesforce</span></li>
+        </ul>
       </div>
     </div>
-  </div>
+  </section>
 
-  <!-- Meu processo em prática -->
-  <div class="process-practice fade" data-delay="100">
-    <div class="practice-label" data-pt="Meu processo em prática" data-en="My process in practice">Meu processo em prática</div>
-    <div class="practice-pills">
-      <span class="practice-pill" data-pt="Pesquisa com clientes (CX Research)" data-en="Customer Research (CX Research)">Pesquisa com clientes (CX Research)</span>
-      <span class="practice-pill" data-pt="Mapeamento da Jornada da Pessoa Usuária" data-en="User Journey Mapping">Mapeamento da Jornada da Pessoa Usuária</span>
-      <span class="practice-pill" data-pt="Content First (Conteúdo Primeiro)" data-en="Content First Approach">Content First (Conteúdo Primeiro)</span>
-      <span class="practice-pill" data-pt="Construção de Content Systems e Content Ops" data-en="Content Systems &amp; Content Ops">Construção de Content Systems e Content Ops</span>
-      <span class="practice-pill" data-pt="Princípios de Conteúdo e Acessibilidade" data-en="Content Principles &amp; Accessibility">Princípios de Conteúdo e Acessibilidade</span>
-      <span class="practice-pill" data-pt="Integração com IA e Revisão Estratégica" data-en="AI Integration &amp; Strategic Review">Integração com IA e Revisão Estratégica</span>
-      <span class="practice-pill" data-pt="Storytelling" data-en="Storytelling">Storytelling</span>
+  <!-- ── Cases ──────────────────────────────────────────────── -->
+  <section id="cases" class="v1-secao" data-rail="cases" data-rail-pt="Cases" data-rail-en="Work" aria-labelledby="cases-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <p class="v1-rotulo" data-pt="Cases selecionados" data-en="Selected work">Cases selecionados</p>
+    <h2 id="cases-titulo" class="v1-titulo" data-pt="Cada projeto começa com uma dor real." data-en="Every project starts with a real problem.">Cada projeto começa com uma dor real.</h2>
+    <ul class="v1-cards">
+      <li class="v1-papel v1-card" style="transform: rotate(-0.8deg)">
+        <span class="v1-fita" style="left: 30px" aria-hidden="true"></span>
+        <p class="tipo v1-acento-papel" data-field="index.cards.case-05.card.eyebrow" data-pt="Case 05 · UX Writing" data-en="Case 05 · UX Writing">Case 05 · UX Writing</p>
+        <p class="empresa v1-sec-papel" data-field="index.cards.case-05.card.company" data-pt="grande instituição brasileira de pagamentos · 2023/2025" data-en="leading Brazilian payments company · 2023/2025">grande instituição brasileira de pagamentos · 2023/2025</p>
+        <h3><a href="cases/case-05.html"><span data-field="index.cards.case-05.card.title" data-pt="+10 pontos de CSAT no principal atrito da experiência" data-en="+10 CSAT points on the experience's biggest friction point">+10 pontos de CSAT no principal atrito da experiência</span></a></h3>
+        <p class="desc v1-sec-papel v1-so-completo" data-field="index.cards.case-05.card.desc" data-pt="O maior ofensor de CSAT do produto, com mais de 3 mil acessos por mês. Hierarquia da informação e cenários invisíveis que mudaram tudo." data-en="Information hierarchy and unmapped scenarios. Biggest CSAT offender turned into real improvement.">O maior ofensor de CSAT do produto, com mais de 3 mil acessos por mês. Hierarquia da informação e cenários invisíveis que mudaram tudo.</p>
+        <div class="v1-metricas"><p><span class="valor" data-field="index.cards.case-05.card.metrics.0.value" data-pt="+10pp" data-en="+10pp">+10pp</span><span class="rotulo" data-field="index.cards.case-05.card.metrics.0.label" data-pt="CSAT" data-en="CSAT">CSAT</span></p><p><span class="valor" data-field="index.cards.case-05.card.metrics.1.value" data-pt="+3pp" data-en="+3pp">+3pp</span><span class="rotulo" data-field="index.cards.case-05.card.metrics.1.label" data-pt="Retenção" data-en="Retention">Retenção</span></p></div>
+        <p class="tags v1-sec-papel v1-so-completo"><span data-field="index.cards.case-05.card.tags.0" data-pt="Redesign Conversacional" data-en="Conversational Redesign">Redesign Conversacional</span>, <span data-field="index.cards.case-05.card.tags.1" data-pt="UX Writing" data-en="UX Writing">UX Writing</span></p>
+      </li>
+      <li class="v1-papel v1-card" style="transform: rotate(0.7deg)">
+        <span class="v1-fita" style="left: 60%" aria-hidden="true"></span>
+        <p class="tipo v1-acento-papel" data-field="index.cards.case-06.card.eyebrow" data-pt="Case 06 · IA Generativa" data-en="Case 06 · Generative AI">Case 06 · IA Generativa</p>
+        <p class="empresa v1-sec-papel" data-field="index.cards.case-06.card.company" data-pt="grande empresa financeira de investimentos nos estados unidos · 2026" data-en="leading US-based investment platform · 2026">grande empresa financeira de investimentos nos estados unidos · 2026</p>
+        <h3><a href="cases/case-06.html"><span data-field="index.cards.case-06.card.title" data-pt="Uma voz, vários canais" data-en="One voice, multiple channels">Uma voz, vários canais</span></a></h3>
+        <p class="desc v1-sec-papel v1-so-completo" data-field="index.cards.case-06.card.desc" data-pt="De um teste de fim de semana a duas skills liberadas para o time de Design: uma régua única, dentro do Claude, para criar e revisar tudo o que a empresa escreve." data-en="From a weekend experiment to two skills released to the Design team: a single standard, inside Claude, for creating and reviewing everything the company writes.">De um teste de fim de semana a duas skills liberadas para o time de Design: uma régua única, dentro do Claude, para criar e revisar tudo o que a empresa escreve.</p>
+        <div class="v1-metricas"><p><span class="valor" data-field="index.cards.case-06.card.metrics.0.value" data-pt="2 skills" data-en="2 skills">2 skills</span><span class="rotulo" data-field="index.cards.case-06.card.metrics.0.label" data-pt="criação e revisão" data-en="creation and review">criação e revisão</span></p><p><span class="valor" data-field="index.cards.case-06.card.metrics.1.value" data-pt="6 meses" data-en="6 months">6 meses</span><span class="rotulo" data-field="index.cards.case-06.card.metrics.1.label" data-pt="do protótipo ao lançamento" data-en="from prototype to launch">do protótipo ao lançamento</span></p></div>
+        <p class="tags v1-sec-papel v1-so-completo"><span data-field="index.cards.case-06.card.tags.0" data-pt="Tom de Voz" data-en="Tone of Voice">Tom de Voz</span>, <span data-field="index.cards.case-06.card.tags.1" data-pt="Gen AI" data-en="Gen AI">Gen AI</span></p>
+      </li>
+      <li class="v1-papel v1-card" style="transform: rotate(0.5deg)">
+        <span class="v1-fita" style="left: 40%" aria-hidden="true"></span>
+        <p class="tipo v1-acento-papel" data-field="index.cards.case-01.card.eyebrow" data-pt="Case 01 · Personalidade &amp; Tom de Voz" data-en="Case 01 · Personality &amp; Tone of Voice">Case 01 · Personalidade &amp; Tom de Voz</p>
+        <p class="empresa v1-sec-papel" data-field="index.cards.case-01.card.company" data-pt="grande instituição financeira nacional · 2020/2022" data-en="leading national financial institution · 2020/2022">grande instituição financeira nacional · 2020/2022</p>
+        <h3><a href="cases/case-01.html"><span data-field="index.cards.case-01.card.title" data-pt="Quando uma mudança de tom gerou 64% mais conversas" data-en="When a change in tone led to 64% more conversations">Quando uma mudança de tom gerou 64% mais conversas</span></a></h3>
+        <p class="desc v1-sec-papel v1-so-completo" data-field="index.cards.case-01.card.desc" data-pt="+600 colaboradores ouvidos, 40h de testes de conteúdo, 24h de Design Sprint. Do zero à personalidade que mudou os números do bot." data-en="+600 employees interviewed, 40h of content testing, 24h of Design Sprint. From scratch to a personality that changed the bot's numbers.">+600 colaboradores ouvidos, 40h de testes de conteúdo, 24h de Design Sprint. Do zero à personalidade que mudou os números do bot.</p>
+        <div class="v1-metricas"><p><span class="valor" data-field="index.cards.case-01.card.metrics.0.value" data-pt="+64%" data-en="+64%">+64%</span><span class="rotulo" data-field="index.cards.case-01.card.metrics.0.label" data-pt="conversas" data-en="conversations">conversas</span></p><p><span class="valor" data-field="index.cards.case-01.card.metrics.1.value" data-pt="+25%" data-en="+25%">+25%</span><span class="rotulo" data-field="index.cards.case-01.card.metrics.1.label" data-pt="atend. digital" data-en="digital support">atend. digital</span></p></div>
+        <p class="tags v1-sec-papel v1-so-completo"></p>
+      </li>
+      <li class="v1-papel v1-card" style="transform: rotate(-0.6deg)">
+        <span class="v1-fita" style="left: 24px" aria-hidden="true"></span>
+        <p class="tipo v1-acento-papel" data-field="index.cards.case-10.card.eyebrow" data-pt="Case 10 · Tom de Voz" data-en="Case 10 · Tone of Voice">Case 10 · Tom de Voz</p>
+        <p class="empresa v1-sec-papel" data-field="index.cards.case-10.card.company" data-pt="projeto pessoal · 2026" data-en="personal project · 2026">projeto pessoal · 2026</p>
+        <h3><a href="cases/case-10.html"><span data-field="index.cards.case-10.card.title" data-pt="Da Niara à Aurora: desenhando para marcas e para mim" data-en="From Niara to Aurora: designing for brands and for myself">Da Niara à Aurora: desenhando para marcas e para mim</span></a></h3>
+        <p class="desc v1-sec-papel v1-so-completo" data-field="index.cards.case-10.card.desc" data-pt="Em 2020, criei a personalidade de um assistente para 600 colaboradores. Em 2026, apliquei o mesmo método na minha própria assistente de IA, que vive em dois contextos com dois registros." data-en="In 2020, I created an assistant's personality for 600 employees. In 2026, I applied the same method to my own AI assistant, which lives in two contexts with two registers.">Em 2020, criei a personalidade de um assistente para 600 colaboradores. Em 2026, apliquei o mesmo método na minha própria assistente de IA, que vive em dois contextos com dois registros.</p>
+        <div class="v1-metricas"><p><span class="valor" data-field="index.cards.case-10.card.metrics.0.value" data-pt="2 contextos" data-en="2 contexts">2 contextos</span><span class="rotulo" data-field="index.cards.case-10.card.metrics.0.label" data-pt="dois registros de voz" data-en="two voice registers">dois registros de voz</span></p></div>
+        <p class="tags v1-sec-papel v1-so-completo"><span data-field="index.cards.case-10.card.tags.0" data-pt="Tom de Voz" data-en="Tone of Voice">Tom de Voz</span>, <span data-field="index.cards.case-10.card.tags.1" data-pt="Gen AI" data-en="Gen AI">Gen AI</span></p>
+      </li>
+    </ul>
+    <a href="cases/index.html" class="v1-botao-contorno v1-link-contorno" data-field="interface.footer.allProjectsLink" data-pt="Ver todos os projetos" data-en="View all projects">Ver todos os projetos</a>
+  </section>
+
+  <!-- ── Freelas ────────────────────────────────────────────── -->
+  <section id="freelas" class="v1-secao" data-rail="freelas" data-rail-pt="Freelas" data-rail-en="Freelance" aria-labelledby="freelas-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 C 200 40, 350 2, 600 20 S 950 40, 1200 20"/></svg>
+    <p class="v1-rotulo" data-field="index.freelas.eyebrow" data-pt="Freelas" data-en="Freelance">Freelas</p>
+    <h2 class="v1-titulo" data-field="index.freelas.title" data-pt="Quando o conteúdo foi além e virou marca." data-en="When content went further and became a brand." id="freelas-titulo">Quando o conteúdo foi além e virou marca.</h2>
+    <p class="v1-freelas-intro" data-field="index.freelas.intro" data-pt="A Aurevo nasceu do meu trabalho com conteúdo. Hoje ajuda outros negócios a se comunicarem melhor e a construírem a própria estratégia de comunicação." data-en="Aurevo grew out of my content work. Today it helps other businesses communicate better and build their own communication strategy.">A Aurevo nasceu do meu trabalho com conteúdo. Hoje ajuda outros negócios a se comunicarem melhor e a construírem a própria estratégia de comunicação.</p>
+    <ul class="v1-freelas">
+      <li class="v1-papel v1-freela" style="transform: rotate(-0.5deg)">
+        <span class="faixa" aria-hidden="true"><span style="background: #4C7BD9"></span><span style="background: #E2B33C"></span><span style="background: #2E8B8B"></span></span>
+        <div class="corpo">
+          <p class="tipo v1-acento-papel" data-field="index.freelas.items.0.type" data-pt="Conteúdo B2B · Blog, redes e e-mail" data-en="B2B content · Blog, social and email">Conteúdo B2B · Blog, redes e e-mail</p>
+          <p class="empresa v1-sec-papel"><span data-field="index.freelas.items.0.client" data-pt="Empresa de brindes e kits corporativos" data-en="Corporate gifts and kits company">Empresa de brindes e kits corporativos</span> · <span data-field="index.freelas.items.0.period" data-pt="out/2026 a jan/2027" data-en="Oct 2026 to Jan 2027">out/2026 a jan/2027</span></p>
+          <h3 data-field="index.freelas.items.0.title" data-pt="Conteúdo para quem compra brinde corporativo" data-en="Content for people who buy corporate gifts">Conteúdo para quem compra brinde corporativo</h3>
+          <p class="desc v1-sec-papel v1-so-completo" data-field="index.freelas.items.0.desc" data-pt="O desafio era falar de brinde sem virar catálogo. Cada post parte da dúvida de um público, RH, Marketing ou Compras, e só depois mostra o que a empresa faz." data-en="The challenge was talking about gifts without turning into a catalog. Every post starts from a real question from HR, Marketing or Procurement, and only then shows what the company does.">O desafio era falar de brinde sem virar catálogo. Cada post parte da dúvida de um público, RH, Marketing ou Compras, e só depois mostra o que a empresa faz.</p>
+          <div class="v1-metricas"><p><span class="valor" data-field="index.freelas.items.0.numbers.0.value" data-pt="33" data-en="33">33</span><span class="rotulo" data-field="index.freelas.items.0.numbers.0.label" data-pt="carrosséis" data-en="carousels">carrosséis</span></p><p><span class="valor" data-field="index.freelas.items.0.numbers.1.value" data-pt="11" data-en="11">11</span><span class="rotulo" data-field="index.freelas.items.0.numbers.1.label" data-pt="artigos de blog" data-en="blog articles">artigos de blog</span></p></div>
+          <p class="status" data-field="index.freelas.items.0.status" data-pt="Em produção" data-en="In production">Em produção</p>
+        </div>
+      </li>
+      <li class="v1-papel v1-freela" style="transform: rotate(0.6deg)">
+        <span class="faixa" aria-hidden="true"><span style="background: #E6CBBB"></span><span style="background: #98523E"></span><span style="background: #5F6C57"></span></span>
+        <div class="corpo">
+          <p class="tipo v1-acento-papel" data-field="index.freelas.items.1.type" data-pt="Marca e Instagram do zero" data-en="Brand and Instagram from scratch">Marca e Instagram do zero</p>
+          <p class="empresa v1-sec-papel"><span data-field="index.freelas.items.1.client" data-pt="Enfermeira obstetra" data-en="Obstetric nurse">Enfermeira obstetra</span> · <span data-field="index.freelas.items.1.period" data-pt="2026" data-en="2026">2026</span></p>
+          <h3 data-field="index.freelas.items.1.title" data-pt="Cuidar de quem cuida" data-en="Caring for those who care">Cuidar de quem cuida</h3>
+          <p class="desc v1-sec-papel v1-so-completo" data-field="index.freelas.items.1.desc" data-pt="Como convidar uma mulher a se cuidar sem dizer que há algo errado com ela? Estratégia, voz, textos, roteiros e identidade visual para falar de estrias sem culpa e sem prometer resultado." data-en="How do you invite a woman to take care of herself without implying something is wrong with her? Strategy, voice, copy, scripts and visual identity to talk about stretch marks without guilt and without promising results.">Como convidar uma mulher a se cuidar sem dizer que há algo errado com ela? Estratégia, voz, textos, roteiros e identidade visual para falar de estrias sem culpa e sem prometer resultado.</p>
+          <div class="v1-metricas"><p><span class="valor" data-field="index.freelas.items.1.numbers.0.value" data-pt="9" data-en="9">9</span><span class="rotulo" data-field="index.freelas.items.1.numbers.0.label" data-pt="publicações" data-en="posts">publicações</span></p><p><span class="valor" data-field="index.freelas.items.1.numbers.1.value" data-pt="2" data-en="2">2</span><span class="rotulo" data-field="index.freelas.items.1.numbers.1.label" data-pt="roteiros de Reels" data-en="Reels scripts">roteiros de Reels</span></p></div>
+          <p class="status" data-field="index.freelas.items.1.status" data-pt="Lançamento em janeiro" data-en="Launching in January">Lançamento em janeiro</p>
+        </div>
+      </li>
+      <li class="v1-papel v1-freela" style="transform: rotate(-0.4deg)">
+        <span class="faixa" aria-hidden="true"><span style="background: #7FB8A4"></span><span style="background: #D9739A"></span><span style="background: #6BAF5A"></span></span>
+        <div class="corpo">
+          <p class="tipo v1-acento-papel" data-field="index.freelas.items.2.type" data-pt="Estratégia e redação para Instagram" data-en="Instagram strategy and copywriting">Estratégia e redação para Instagram</p>
+          <p class="empresa v1-sec-papel"><span data-field="index.freelas.items.2.client" data-pt="Espaço de terapias integrativas" data-en="Integrative therapy practice">Espaço de terapias integrativas</span> · <span data-field="index.freelas.items.2.period" data-pt="dez/2026" data-en="Dec 2026">dez/2026</span></p>
+          <h3 data-field="index.freelas.items.2.title" data-pt="Um caminho claro do post ao agendamento" data-en="A clear path from post to booking">Um caminho claro do post ao agendamento</h3>
+          <p class="desc v1-sec-papel v1-so-completo" data-field="index.freelas.items.2.desc" data-pt="Um perfil parado desde 2024, com serviços demais em destaque. Tarô, radiestesia e produtos viraram uma jornada de cuidado, com bio, guia de voz e roteiro de WhatsApp." data-en="A profile inactive since 2024, with too many services competing for attention. Tarot, radiesthesia and products became one care journey, with a new bio, a voice guide and a WhatsApp script.">Um perfil parado desde 2024, com serviços demais em destaque. Tarô, radiestesia e produtos viraram uma jornada de cuidado, com bio, guia de voz e roteiro de WhatsApp.</p>
+          <div class="v1-metricas"><p><span class="valor" data-field="index.freelas.items.2.numbers.0.value" data-pt="12" data-en="12">12</span><span class="rotulo" data-field="index.freelas.items.2.numbers.0.label" data-pt="temas de posts" data-en="post topics">temas de posts</span></p><p><span class="valor" data-field="index.freelas.items.2.numbers.1.value" data-pt="5" data-en="5">5</span><span class="rotulo" data-field="index.freelas.items.2.numbers.1.label" data-pt="pilares de conteúdo" data-en="content pillars">pilares de conteúdo</span></p></div>
+          <p class="status" data-field="index.freelas.items.2.status" data-pt="Estratégia entregue" data-en="Strategy delivered">Estratégia entregue</p>
+        </div>
+      </li>
+      <li class="v1-papel v1-freela" style="transform: rotate(0.5deg)">
+        <span class="faixa" aria-hidden="true"><span style="background: #46A6C9"></span><span style="background: #7A3B1E"></span><span style="background: #E2BE63"></span></span>
+        <div class="corpo">
+          <p class="tipo v1-acento-papel" data-field="index.freelas.items.3.type" data-pt="Gestão de Instagram" data-en="Instagram management">Gestão de Instagram</p>
+          <p class="empresa v1-sec-papel"><span data-field="index.freelas.items.3.client" data-pt="Confeitaria artesanal" data-en="Artisan bakery">Confeitaria artesanal</span> · <span data-field="index.freelas.items.3.period" data-pt="nov a dez/2026" data-en="Nov to Dec 2026">nov a dez/2026</span></p>
+          <h3 data-field="index.freelas.items.3.title" data-pt="Produto lindo, mas difícil de encomendar" data-en="Beautiful product, hard to order">Produto lindo, mas difícil de encomendar</h3>
+          <p class="desc v1-sec-papel v1-so-completo" data-field="index.freelas.items.3.desc" data-pt="O perfil funcionava como álbum de fotos. Em cinco semanas: diagnóstico, cardápio de Natal publicado, perfil reorganizado e um plano para 2027." data-en="The profile worked like a photo album. In five weeks: an audit, a published Christmas menu, a reorganized profile and a plan for 2027.">O perfil funcionava como álbum de fotos. Em cinco semanas: diagnóstico, cardápio de Natal publicado, perfil reorganizado e um plano para 2027.</p>
+          <div class="v1-metricas"><p><span class="valor" data-field="index.freelas.items.3.numbers.0.value" data-pt="8" data-en="8">8</span><span class="rotulo" data-field="index.freelas.items.3.numbers.0.label" data-pt="telas de cardápio" data-en="menu slides">telas de cardápio</span></p><p><span class="valor" data-field="index.freelas.items.3.numbers.1.value" data-pt="36" data-en="36">36</span><span class="rotulo" data-field="index.freelas.items.3.numbers.1.label" data-pt="posts planejados" data-en="planned posts">posts planejados</span></p></div>
+          <p class="status" data-field="index.freelas.items.3.status" data-pt="Gestão em andamento" data-en="Ongoing management">Gestão em andamento</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+  <!-- ── Processo ───────────────────────────────────────────── -->
+  <section id="processo" class="v1-processo" data-rail="processo" data-rail-pt="Processo" data-rail-en="Process" aria-labelledby="proc-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <div class="v1-processo-fixo">
+      <p class="v1-rotulo" data-pt="Como trabalho" data-en="How I work">Como trabalho</p>
+      <h2 id="proc-titulo" class="v1-titulo" data-pt="Do problema real ao resultado real." data-en="From real problem to real result.">Do problema real ao resultado real.</h2>
+      <p class="v1-processo-sub"><span data-pt="Do Discovery ao Delivery: CX Research, Content First e validação por dados." data-en="From Discovery to Delivery: CX Research, Content First, and data-driven validation.">Do Discovery ao Delivery: CX Research, Content First e validação por dados.</span> <span class="dica-largo" data-pt="Role a página ou use os botões para percorrer as etapas." data-en="Scroll the page or use the buttons to move through the steps.">Role a página ou use os botões para percorrer as etapas.</span><span class="dica-estreito" data-pt="Toque nas etapas ou use as setas para percorrer o processo." data-en="Tap a step or use the arrows to move through the process.">Toque nas etapas ou use as setas para percorrer o processo.</span></p>
+
+      <div class="v1-etapas-trilho">
+        <span class="trilho" aria-hidden="true"></span><span class="trilho-feito" aria-hidden="true"></span>
+        <ol class="v1-etapas" aria-label="Etapas do processo" data-label-pt="Etapas do processo" data-label-en="Process steps">
+          <li><button type="button" class="v1-etapa" data-etapa="0" aria-current="step"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="10"/><path d="M15 5a10 10 0 0 1 0 20a6 10 0 0 0 0-20z"/></svg><span data-pt="Entendo antes de escrever" data-en="Understand before writing">Entendo antes de escrever</span></button></li>
+          <li><button type="button" class="v1-etapa" data-etapa="1"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="10"/><path d="M15 5a10 10 0 0 1 0 20z"/></svg><span data-pt="Mapeio o contexto" data-en="Map the context">Mapeio o contexto</span></button></li>
+          <li><button type="button" class="v1-etapa" data-etapa="2"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="10"/><path d="M15 5a10 10 0 0 1 0 20a5 10 0 0 1 0-20z"/></svg><span data-pt="Tomo decisões intencionais" data-en="Make intentional decisions">Tomo decisões intencionais</span></button></li>
+          <li><button type="button" class="v1-etapa" data-etapa="3"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="10"/><path d="M15 5a10 10 0 1 1 0 20a10 10 0 1 1 0-20z"/></svg><span data-pt="Meço e ajusto" data-en="Measure and adjust">Meço e ajusto</span></button></li>
+        </ol>
+      </div>
+
+      <div class="v1-papel v1-etapa-cartao" aria-live="polite">
+        <p class="num" aria-hidden="true">01</p>
+        <div class="txt">
+          <div class="v1-etapa-conteudo" data-etapa="0"><h3 data-pt="Entendo antes de escrever" data-en="Understand before writing">Entendo antes de escrever</h3><p data-pt="Converso com quem usa, leio os dados, ouço o atendimento. A pergunta certa raramente é a primeira que aparece." data-en="I talk to users, read the data, listen to support. The right question is rarely the first one that comes up.">Converso com quem usa, leio os dados, ouço o atendimento. A pergunta certa raramente é a primeira que aparece.</p></div>
+          <div class="v1-etapa-conteudo" data-etapa="1" hidden><h3 data-pt="Mapeio o contexto" data-en="Map the context">Mapeio o contexto</h3><p data-pt="Onde a pessoa está na jornada, o que ela já sabe, o que precisa saber. Vale para chatbot, e-mail, botão ou FAQ." data-en="Where the person is in the journey, what they already know, what they need to know. Works for chatbot, email, button or FAQ.">Onde a pessoa está na jornada, o que ela já sabe, o que precisa saber. Vale para chatbot, e-mail, botão ou FAQ.</p></div>
+          <div class="v1-etapa-conteudo" data-etapa="2" hidden><h3 data-pt="Tomo decisões intencionais" data-en="Make intentional decisions">Tomo decisões intencionais</h3><p data-pt="Tom, hierarquia, canal, formato. Cada escolha tem uma razão. Nada é por instinto ou convenção." data-en="Tone, hierarchy, channel, format. Every choice has a reason. Nothing is by instinct or convention.">Tom, hierarquia, canal, formato. Cada escolha tem uma razão. Nada é por instinto ou convenção.</p></div>
+          <div class="v1-etapa-conteudo" data-etapa="3" hidden><h3 data-pt="Meço e ajusto" data-en="Measure and adjust">Meço e ajusto</h3><p data-pt="OKRs e KPIs definidos antes de publicar. Ciclos de melhoria contínua. O trabalho não termina no go-live." data-en="OKRs and KPIs defined before publishing. Continuous improvement cycles. The work doesn't end at go-live.">OKRs e KPIs definidos antes de publicar. Ciclos de melhoria contínua. O trabalho não termina no go-live.</p></div>
+        </div>
+        <div class="setas">
+          <button type="button" class="seta-ant" aria-label="Etapa anterior" data-label-pt="Etapa anterior" data-label-en="Previous step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+          <button type="button" class="seta-prox" aria-label="Próxima etapa" data-label-pt="Próxima etapa" data-label-en="Next step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <p class="v1-processo-pratica" data-pt="Meu processo em prática: Pesquisa com clientes (CX Research), Mapeamento da Jornada da Pessoa Usuária, Content First, Construção de Content Systems e Content Ops, Princípios de Conteúdo e Acessibilidade, Integração com IA e Revisão Estratégica, Storytelling." data-en="My process in practice: Customer Research (CX Research), User Journey Mapping, Content First, Content Systems and Content Ops, Content Principles and Accessibility, AI Integration and Strategic Review, Storytelling.">Meu processo em prática: Pesquisa com clientes (CX Research), Mapeamento da Jornada da Pessoa Usuária, Content First, Construção de Content Systems e Content Ops, Princípios de Conteúdo e Acessibilidade, Integração com IA e Revisão Estratégica, Storytelling.</p>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- TESTIMONIALS -->
-<section class="testimonials-sec sec" id="depoimentos" aria-label="Depoimentos">
-  <div class="sec-label fade" data-pt="Depoimentos" data-en="Testimonials">Depoimentos</div>
-  <h2 class="sec-title fade" data-pt="O que dizem sobre trabalhar comigo" data-en="What people say about working with me">O que dizem sobre trabalhar comigo</h2>
-  <p class="testimonials-note fade" data-pt="Os depoimentos abaixo estão em português, no idioma em que foram escritos originalmente." data-en="The testimonials below are kept in Portuguese, the language in which they were originally written.">Os depoimentos abaixo estão em português, no idioma em que foram escritos originalmente.</p>
-  <div class="testimonials-grid fade" data-delay="80">
-    <figure class="testimonial-card">
-      <blockquote lang="pt-BR">
-        <p>“Trabalhamos por quase 3 anos em projetos de chatbots, e ela sempre deu o melhor em todas as entregas, focando na centralidade no cliente, na solução de problemas e no aprendizado contínuo. Além de ótima UX Writer, ajuda muito também na frente de UX Research.”</p>
-      </blockquote>
-      <figcaption>
-        <div class="testimonial-name">Elísia Amaral</div>
-        <div class="testimonial-role" data-pt="Designer de IA Conversacional, Knowledge Engineer, Content Ops" data-en="Conversational AI Designer, Knowledge Engineer, Content Ops">Designer de IA Conversacional, Knowledge Engineer, Content Ops</div>
-        <div class="testimonial-context" data-pt="Quase 3 anos no mesmo time" data-en="Nearly 3 years on the same team">Quase 3 anos no mesmo time</div>
-        <a class="testimonial-link" href="https://www.linkedin.com/in/elísiaamaral" target="_blank" rel="noopener" data-pt="Ver perfil no LinkedIn →" data-en="View LinkedIn profile →">Ver perfil no LinkedIn →</a>
-      </figcaption>
-    </figure>
-    <figure class="testimonial-card">
-      <blockquote lang="pt-BR">
-        <p>“Samantha é uma profissional dedicada e comprometida com as suas entregas. Se envolvia na jornada das pessoas usuárias de ponta a ponta, identificando pontos de dor e melhorias para os fluxos. Além disso, estava envolvida na construção de conteúdos consistentes, simples e acessíveis.”</p>
-      </blockquote>
-      <figcaption>
-        <div class="testimonial-name">Karina Miguel</div>
-        <div class="testimonial-role" data-pt="Content Designer Sênior, Product Designer, Design Conversacional" data-en="Senior Content Designer, Product Designer, Conversational Design">Content Designer Sênior, Product Designer, Design Conversacional</div>
-        <div class="testimonial-context" data-pt="Trabalhou no mesmo time" data-en="Worked on the same team">Trabalhou no mesmo time</div>
-        <a class="testimonial-link" href="https://www.linkedin.com/in/karinamiguelkm" target="_blank" rel="noopener" data-pt="Ver perfil no LinkedIn →" data-en="View LinkedIn profile →">Ver perfil no LinkedIn →</a>
-      </figcaption>
-    </figure>
-    <figure class="testimonial-card">
-      <blockquote lang="pt-BR">
-        <p>“Super recomendo essa profissional comprometida, responsável, esforçada, organizada e que possui grande agilidade em suas entregas. Além de todos os elogios profissionais, ela consegue cativar a todos por onde passa.”</p>
-      </blockquote>
-      <figcaption>
-        <div class="testimonial-name">Valéria Azevedo da Silveira</div>
-        <div class="testimonial-role" data-pt="Coordenadora de Projetos de TI, PMO, Project Manager" data-en="IT Project Coordinator, PMO, Project Manager">Coordenadora de Projetos de TI, PMO, Project Manager</div>
-        <div class="testimonial-context" data-pt="Supervisionou a Samantha diretamente" data-en="Directly supervised Samantha">Supervisionou a Samantha diretamente</div>
-        <a class="testimonial-link" href="https://www.linkedin.com/in/valeria-azevedo" target="_blank" rel="noopener" data-pt="Ver perfil no LinkedIn →" data-en="View LinkedIn profile →">Ver perfil no LinkedIn →</a>
-      </figcaption>
-    </figure>
-    <figure class="testimonial-card">
-      <blockquote lang="pt-BR">
-        <p>“Trabalhar com a Samy é incrível, ela é uma pessoa muito dedicada e topa qualquer desafio. Aprende super rápido e busca melhorar todos os dias, além de sempre pensar no que é melhor para os nossos clientes.”</p>
-      </blockquote>
-      <figcaption>
-        <div class="testimonial-name">Elisa Ribeiro</div>
-        <div class="testimonial-role" data-pt="Líder de Design de Conteúdo em grande banco" data-en="Content Design Lead at a major bank">Líder de Design de Conteúdo em grande banco</div>
-        <div class="testimonial-context" data-pt="Trabalhou no mesmo time" data-en="Worked on the same team">Trabalhou no mesmo time</div>
-        <a class="testimonial-link" href="https://www.linkedin.com/in/elisa-ribeiro" target="_blank" rel="noopener" data-pt="Ver perfil no LinkedIn →" data-en="View LinkedIn profile →">Ver perfil no LinkedIn →</a>
-      </figcaption>
-    </figure>
-  </div>
-</section>
+  <!-- ── Na prática ─────────────────────────────────────────── -->
+  <section id="pratica" class="v1-secao" data-rail="pratica" data-rail-pt="Na prática" data-rail-en="In practice" aria-labelledby="pratica-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <p class="v1-rotulo" data-pt="Na prática · grande instituição brasileira de pagamentos · 2023/2025" data-en="In practice · major Brazilian payments institution · 2023/2025">Na prática · grande instituição brasileira de pagamentos · 2023/2025</p>
+    <h2 id="pratica-titulo" class="v1-titulo v1-titulo-curto" data-pt="Chatbot de crédito PJ" data-en="Business credit chatbot">Chatbot de crédito PJ</h2>
+    <p class="v1-pratica-intro"><span data-pt="O bot usava quatro mensagens para não responder à pergunta mais básica. O problema não era técnico. Era de conteúdo." data-en="The bot used four messages to avoid answering the most basic question. The problem wasn't technical. It was content.">O bot usava quatro mensagens para não responder à pergunta mais básica. O problema não era técnico. Era de conteúdo.</span> <span data-pt="Troque entre antes e depois para ver a diferença." data-en="Switch between before and after to see the difference.">Troque entre antes e depois para ver a diferença.</span></p>
 
-<!-- CONTACT -->
-<section class="contact-sec" id="contato" aria-label="Contato">
-  <div class="contact-availability fade">
-    <span class="hero-eyebrow-dot"></span>
-    <span data-field="index.contact.availability" data-pt="Atualmente na Avenue Securities" data-en="Currently at Avenue Securities">Atualmente na Avenue Securities</span>
-  </div>
-  <h2 class="contact-title fade">
-    <span class="sec-marker" aria-hidden="true">§03</span>
-    <span data-field="index.contact.title" data-pt="Vamos construir algo <em>juntos</em>?" data-en="Let's build something <em>together</em>?">Vamos construir algo <em>juntos</em>?</span>
-  </h2>
-  <p class="contact-sub fade" data-field="index.contact.sub" data-pt="Atualmente na Avenue Securities. Aberta a freelas e conversas sobre Content Design, Design Conversacional e IA Generativa, no Brasil ou internacionalmente." data-en="Currently at Avenue Securities. Open to freelance work and conversations about Content Design, Conversational Design, and Generative AI, in Brazil or internationally.">Atualmente na Avenue Securities. Aberta a freelas e conversas sobre Content Design, Design Conversacional e IA Generativa, no Brasil ou internacionalmente.</p>
-  <div class="contact-links fade">
-    <a href="mailto:silvabsamantha@gmail.com" class="btn btn-primary" data-field="index.contact.links.email">silvabsamantha@gmail.com</a>
-    <a href="https://www.linkedin.com/in/samanthabarretoux/" class="btn btn-outline" target="_blank" data-field="index.contact.links.linkedin">LinkedIn</a>
-    <a href="https://wa.me/5511952054102?text=Oi%2C%20Samantha!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar" class="btn btn-outline" target="_blank" rel="noopener" data-field="index.contact.links.whatsapp">WhatsApp</a>
-    <a href="assets/cv-samantha-barreto-pt.pdf" download class="btn btn-outline" data-lang-block="pt" data-field="index.contact.links.cvPt">Baixar currículo</a>
-    <a href="assets/cv-samantha-barreto-en.pdf" download class="btn btn-outline" data-lang-block="en" style="display:none" data-field="index.contact.links.cvEn">Download resume</a>
-  </div>
-</section>
+    <div class="v1-alternar" role="radiogroup" aria-label="Ver a conversa" data-label-pt="Ver a conversa" data-label-en="Show the conversation">
+      <button type="button" role="radio" aria-checked="true" data-versao="antes" data-pt="Antes" data-en="Before">Antes</button>
+      <button type="button" role="radio" aria-checked="false" data-versao="depois" tabindex="-1" data-pt="Depois" data-en="After">Depois</button>
+    </div>
 
-<!-- FOOTER -->
-<footer>
-  <p data-field="interface.footer.copyrightMain">© 2026 Samantha Barreto · Diadema, SP</p>
-  <p data-field="interface.footer.languages" data-pt="Inglês fluente · Espanhol intermediário" data-en="Fluent English · Intermediate Spanish">Inglês fluente · Espanhol intermediário</p>
-  <p><a href="cases/index.html" data-pt="Ver todos os projetos" data-en="View all projects">Ver todos os projetos</a></p>
+    <div class="v1-pratica-grade">
+      <div class="v1-papel v1-conversa">
+        <span class="v1-fita" aria-hidden="true"></span>
+        <ol class="msgs" data-versao="antes" aria-label="Conversa antes da mudança" data-label-pt="Conversa antes da mudança" data-label-en="Conversation before the change">
+          <li class="cli"><span class="sr-only" data-pt="Cliente: " data-en="Customer: ">Cliente: </span><span data-pt="Tenho empréstimo disponível?" data-en="Is there a loan available for me?">Tenho empréstimo disponível?</span></li>
+          <li class="bot"><span class="sr-only">Chatbot: </span><span data-pt="Sabemos que o empréstimo pode fazer a diferença no seu negócio e é por isso que estamos fazendo melhorias. Por enquanto, apenas uma pequena base de clientes tem o produto disponível." data-en="We know that a loan can make a difference for your business and that's why we're making improvements. For now, only a small customer base has the product available.">Sabemos que o empréstimo pode fazer a diferença no seu negócio e é por isso que estamos fazendo melhorias. Por enquanto, apenas uma pequena base de clientes tem o produto disponível.</span></li>
+          <li class="bot"><span class="sr-only">Chatbot: </span><span data-pt="A gente não consegue te garantir uma oferta no momento, mas temos algumas dicas que podem te ajudar a aumentar suas chances de passar pela análise de crédito." data-en="We can't guarantee you an offer right now, but we have some tips that can help you increase your chances of passing the credit analysis.">A gente não consegue te garantir uma oferta no momento, mas temos algumas dicas que podem te ajudar a aumentar suas chances de passar pela análise de crédito.</span></li>
+        </ol>
+        <ol class="msgs" data-versao="depois" hidden aria-label="Conversa depois da mudança" data-label-pt="Conversa depois da mudança" data-label-en="Conversation after the change">
+          <li class="cli"><span class="sr-only" data-pt="Cliente: " data-en="Customer: ">Cliente: </span><span data-pt="Tenho empréstimo disponível?" data-en="Is there a loan available for me?">Tenho empréstimo disponível?</span></li>
+          <li class="bot"><span class="sr-only">Chatbot: </span><span data-pt="Verifiquei aqui e no momento não há crédito disponível pra você. 😕 Assim que surgir uma oferta, a gente te avisa!" data-en="I checked and there's no credit available for you right now. 😕 As soon as an offer comes up, we'll let you know!">Verifiquei aqui e no momento não há crédito disponível pra você. 😕 Assim que surgir uma oferta, a gente te avisa!</span></li>
+        </ol>
+        <p class="nota" data-versao="antes" data-pt="Quatro mensagens. Sem responder se tem ou não tem. O cliente ainda perguntou de novo no final." data-en="Four messages. Without answering if available or not. The customer asked again at the end.">Quatro mensagens. Sem responder se tem ou não tem. O cliente ainda perguntou de novo no final.</p>
+        <p class="nota" data-versao="depois" hidden data-pt="Resposta direta primeiro. Sem dicas não solicitadas. Fechamento claro com próximo passo." data-en="Direct answer first. No unsolicited tips. Clear closing with next step.">Resposta direta primeiro. Sem dicas não solicitadas. Fechamento claro com próximo passo.</p>
+      </div>
+      <div class="v1-resultado">
+        <h3 data-pt="O resultado" data-en="The result">O resultado</h3>
+        <div class="barra-item">
+          <p><span>CSAT</span><span class="valor" data-antes="66%" data-depois="76%">66%</span></p>
+          <div class="barra" aria-hidden="true"><span style="--de: 66%; --para: 76%"></span></div>
+        </div>
+        <div class="barra-item">
+          <p><span data-pt="Retenção" data-en="Retention">Retenção</span><span class="valor" data-antes="76%" data-depois="79%">76%</span></p>
+          <div class="barra barra-2" aria-hidden="true"><span style="--de: 76%; --para: 79%"></span></div>
+        </div>
+        <p class="v1-sec-texto" data-pt="O que os clientes passaram a dizer: &quot;respostas mais claras&quot;, &quot;rapidez&quot;, &quot;agilidade&quot;, &quot;muito bom atendimento&quot;." data-en="What customers started saying: &quot;clearer responses&quot;, &quot;speed&quot;, &quot;agility&quot;, &quot;excellent service&quot;.">O que os clientes passaram a dizer: "respostas mais claras", "rapidez", "agilidade", "muito bom atendimento".</p>
+        <a href="cases/case-05.html" class="v1-pratica-link" data-pt="Ler o case completo do chatbot de crédito" data-en="Read the full credit chatbot case study">Ler o case completo do chatbot de crédito</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Depoimentos ────────────────────────────────────────── -->
+  <section id="depoimentos" class="v1-secao" data-rail="depoimentos" data-rail-pt="Depoimentos" data-rail-en="Testimonials" aria-labelledby="dep-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <h2 id="dep-titulo" class="v1-titulo v1-titulo-curto" data-pt="O que dizem sobre trabalhar comigo" data-en="What people say about working with me">O que dizem sobre trabalhar comigo</h2>
+    <p class="v1-dep-nota" data-pt="Os depoimentos abaixo estão em português, no idioma em que foram escritos originalmente." data-en="The testimonials below are kept in Portuguese, the language in which they were originally written.">Os depoimentos abaixo estão em português, no idioma em que foram escritos originalmente.</p>
+    <ul class="v1-depoimentos">
+      <li class="v1-papel v1-depoimento" style="transform: rotate(-0.8deg)">
+        <span class="v1-fita" aria-hidden="true"></span>
+        <figure>
+          <blockquote lang="pt-BR"><p>“Trabalhamos por quase 3 anos em projetos de chatbots, e ela sempre deu o melhor em todas as entregas, focando na centralidade no cliente, na solução de problemas e no aprendizado contínuo. Além de ótima UX Writer, ajuda muito também na frente de UX Research.”</p></blockquote>
+          <figcaption>
+            <p class="nome">Elísia Amaral</p>
+            <p class="cargo" data-pt="Designer de IA Conversacional, Knowledge Engineer, Content Ops" data-en="Conversational AI Designer, Knowledge Engineer, Content Ops">Designer de IA Conversacional, Knowledge Engineer, Content Ops</p>
+            <p class="relacao" data-pt="Quase 3 anos no mesmo time" data-en="Nearly 3 years on the same team">Quase 3 anos no mesmo time</p>
+            <a href="https://www.linkedin.com/in/elísiaamaral" target="_blank" rel="noopener" data-pt="Ver perfil de Elísia Amaral no LinkedIn" data-en="View Elísia Amaral's LinkedIn profile">Ver perfil de Elísia Amaral no LinkedIn</a>
+          </figcaption>
+        </figure>
+      </li>
+      <li class="v1-papel v1-depoimento" style="transform: rotate(0.6deg)">
+        <span class="v1-fita" aria-hidden="true"></span>
+        <figure>
+          <blockquote lang="pt-BR"><p>“Samantha é uma profissional dedicada e comprometida com as suas entregas. Se envolvia na jornada das pessoas usuárias de ponta a ponta, identificando pontos de dor e melhorias para os fluxos. Além disso, estava envolvida na construção de conteúdos consistentes, simples e acessíveis.”</p></blockquote>
+          <figcaption>
+            <p class="nome">Karina Miguel</p>
+            <p class="cargo" data-pt="Content Designer Sênior, Product Designer, Design Conversacional" data-en="Senior Content Designer, Product Designer, Conversational Design">Content Designer Sênior, Product Designer, Design Conversacional</p>
+            <p class="relacao" data-pt="Trabalhou no mesmo time" data-en="Worked on the same team">Trabalhou no mesmo time</p>
+            <a href="https://www.linkedin.com/in/karinamiguelkm" target="_blank" rel="noopener" data-pt="Ver perfil de Karina Miguel no LinkedIn" data-en="View Karina Miguel's LinkedIn profile">Ver perfil de Karina Miguel no LinkedIn</a>
+          </figcaption>
+        </figure>
+      </li>
+      <li class="v1-papel v1-depoimento" style="transform: rotate(0.4deg)">
+        <span class="v1-fita" aria-hidden="true"></span>
+        <figure>
+          <blockquote lang="pt-BR"><p>“Super recomendo essa profissional comprometida, responsável, esforçada, organizada e que possui grande agilidade em suas entregas. Além de todos os elogios profissionais, ela consegue cativar a todos por onde passa.”</p></blockquote>
+          <figcaption>
+            <p class="nome">Valéria Azevedo da Silveira</p>
+            <p class="cargo" data-pt="Coordenadora de Projetos de TI, PMO, Project Manager" data-en="IT Project Coordinator, PMO, Project Manager">Coordenadora de Projetos de TI, PMO, Project Manager</p>
+            <p class="relacao" data-pt="Supervisionou a Samantha diretamente" data-en="Directly supervised Samantha">Supervisionou a Samantha diretamente</p>
+            <a href="https://www.linkedin.com/in/valeria-azevedo" target="_blank" rel="noopener" data-pt="Ver perfil de Valéria Azevedo da Silveira no LinkedIn" data-en="View Valéria Azevedo da Silveira's LinkedIn profile">Ver perfil de Valéria Azevedo da Silveira no LinkedIn</a>
+          </figcaption>
+        </figure>
+      </li>
+      <li class="v1-papel v1-depoimento" style="transform: rotate(-0.5deg)">
+        <span class="v1-fita" aria-hidden="true"></span>
+        <figure>
+          <blockquote lang="pt-BR"><p>“Trabalhar com a Samy é incrível, ela é uma pessoa muito dedicada e topa qualquer desafio. Aprende super rápido e busca melhorar todos os dias, além de sempre pensar no que é melhor para os nossos clientes.”</p></blockquote>
+          <figcaption>
+            <p class="nome">Elisa Ribeiro</p>
+            <p class="cargo" data-pt="Líder de Design de Conteúdo em grande banco" data-en="Content Design Lead at a major bank">Líder de Design de Conteúdo em grande banco</p>
+            <p class="relacao" data-pt="Trabalhou no mesmo time" data-en="Worked on the same team">Trabalhou no mesmo time</p>
+            <a href="https://www.linkedin.com/in/elisa-ribeiro" target="_blank" rel="noopener" data-pt="Ver perfil de Elisa Ribeiro no LinkedIn" data-en="View Elisa Ribeiro's LinkedIn profile">Ver perfil de Elisa Ribeiro no LinkedIn</a>
+          </figcaption>
+        </figure>
+      </li>
+    </ul>
+    <a href="sobre.html#depoimentos" class="v1-botao-contorno v1-link-contorno v1-so-celular" data-pt="Ler mais depoimentos" data-en="Read more testimonials">Ler mais depoimentos</a>
+  </section>
+
+  <!-- ── Notas ──────────────────────────────────────────────── -->
+  <section id="notas" class="v1-secao" data-rail="notas" data-rail-pt="Notas" data-rail-en="Notes" aria-labelledby="notas-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <p class="v1-rotulo" data-pt="Notas" data-en="Notes">Notas</p>
+    <h2 id="notas-titulo" class="v1-titulo v1-titulo-curto" data-pt="Textos sobre design, linguagem e tecnologia." data-en="Writing on design, language and technology.">Textos sobre design, linguagem e tecnologia.</h2>
+    <p class="v1-notas-intro" data-pt="Reflexões que não cabem em case. Escritas para pensar junto, não para convencer." data-en="Reflections that don't fit in a case study. Written to think together, not to persuade.">Reflexões que não cabem em case. Escritas para pensar junto, não para convencer.</p>
+    <p class="sr-only" aria-live="polite" id="v1-notas-status"></p>
+    <ul class="v1-notas" id="v1-notas" hidden></ul>
+    <p class="v1-notas-vazio" id="v1-notas-vazio" hidden data-pt="Os textos aparecem aqui assim que forem publicados no Substack." data-en="Posts will show up here as soon as they're published on Substack.">Os textos aparecem aqui assim que forem publicados no Substack.</p>
+    <a href="https://samanthabarreto1.substack.com" class="v1-botao-contorno v1-link-contorno" target="_blank" rel="noopener" data-pt="Ler todas as notas no Substack" data-en="Read all notes on Substack">Ler todas as notas no Substack</a>
+  </section>
+
+  <!-- ── Contato ────────────────────────────────────────────── -->
+  <section id="contato" class="v1-secao v1-contato" data-rail="contato" data-rail-pt="Contato" data-rail-en="Contact" aria-labelledby="contato-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <p class="v1-rotulo" data-field="index.contact.availability" data-pt="Atualmente na Avenue Securities" data-en="Currently at Avenue Securities">Atualmente na Avenue Securities</p>
+    <h2 id="contato-titulo" class="v1-contato-titulo" data-field="index.contact.title" data-pt="Vamos construir algo <em>juntos</em>?" data-en="Let's build something <em>together</em>?">Vamos construir algo <em>juntos</em>?</h2>
+    <p class="v1-contato-sub" data-field="index.contact.sub" data-pt="Atualmente na Avenue Securities. Aberta a freelas e conversas sobre Content Design, Design Conversacional e IA Generativa, no Brasil ou internacionalmente." data-en="Currently at Avenue Securities. Open to freelance work and conversations about Content Design, Conversational Design, and Generative AI, in Brazil or internationally.">Atualmente na Avenue Securities. Aberta a freelas e conversas sobre Content Design, Design Conversacional e IA Generativa, no Brasil ou internacionalmente.</p>
+    <div class="v1-contato-links">
+      <a href="mailto:silvabsamantha@gmail.com" class="v1-botao" data-field="index.contact.links.email">silvabsamantha@gmail.com</a>
+      <a href="https://www.linkedin.com/in/samanthabarretoux/" class="v1-botao-contorno" target="_blank" rel="noopener" data-field="index.contact.links.linkedin">LinkedIn</a>
+      <a href="https://wa.me/5511952054102?text=Oi%2C%20Samantha!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar" class="v1-botao-contorno" target="_blank" rel="noopener" data-field="index.contact.links.whatsapp">WhatsApp</a>
+      <a href="assets/cv-samantha-barreto-pt.pdf" download class="v1-botao-contorno" data-lang-block="pt" data-field="index.contact.links.cvPt">Baixar currículo</a>
+      <a href="assets/cv-samantha-barreto-en.pdf" download class="v1-botao-contorno" data-lang-block="en" style="display:none" data-field="index.contact.links.cvEn">Download resume</a>
+    </div>
+  </section>
+
+</main>
+
+<svg class="v1-grao" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><filter id="v1-grao-filtro"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#v1-grao-filtro)"/></svg>
+<footer class="v1-rodape">
+  <div class="v1-rodape-in">
+    <p data-field="interface.footer.copyrightMain">© 2026 Samantha Barreto · Diadema, SP</p>
+    <p data-field="interface.footer.languages" data-pt="Inglês fluente · Espanhol intermediário" data-en="Fluent English · Intermediate Spanish">Inglês fluente · Espanhol intermediário</p>
+    <p><a href="cases/index.html" data-pt="Ver todos os projetos" data-en="View all projects">Ver todos os projetos</a></p>
+  </div>
 </footer>
 
-<script src="assets/theme.js"></script>
+<button type="button" class="v1-topo-volta" aria-label="Voltar ao início da página" data-label-pt="Voltar ao início da página" data-label-en="Back to top of page">
+  <svg viewBox="0 0 56 56" width="56" height="56" fill="none" aria-hidden="true">
+    <circle class="anel-fundo" cx="28" cy="28" r="24" stroke-width="2"/>
+    <circle class="anel" cx="28" cy="28" r="24" stroke="#E07A2E" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="150.8" stroke-dashoffset="150.8" transform="rotate(-90 28 28)"/>
+    <g transform="translate(13 13) rotate(-90 15 15) scale(0.94)" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17c6-1 14-1 21-1M20 10l7 6-7 6"/></g>
+    <g transform="translate(34.5 9) scale(0.36)" stroke="#C2412D" stroke-width="2.4" stroke-linejoin="round"><path d="M16 3l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/></g>
+  </svg>
+</button>
+<script src="assets/v1-nav.js"></script>
+<script src="assets/v1-aurora.js"></script>
+<script src="assets/v1-home.js"></script>
 <script src="assets/shared.js"></script>
-<script src="assets/menu.js"></script>
-<script src="assets/aurora.js"></script>
-<script>
-  // Counter trigger on intersection
-  const counterEls = document.querySelectorAll('.counter');
-  const counterObs = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting && !entry.target.dataset.counted) {
-        entry.target.dataset.counted = true;
-        const el = entry.target;
-        const target = parseFloat(el.dataset.target);
-        const suffix = el.dataset.suffix || '';
-        const duration = 1800;
-        const start = performance.now();
-        const isFloat = target % 1 !== 0;
-        function step(now) {
-          const p = Math.min((now - start) / duration, 1);
-          const eased = 1 - Math.pow(1 - p, 3);
-          const val = isFloat ? (eased * target).toFixed(1) : Math.round(eased * target);
-          el.textContent = val + suffix;
-          if (p < 1) requestAnimationFrame(step);
-        }
-        requestAnimationFrame(step);
-      }
-    });
-  }, { threshold: 0.5 });
-  counterEls.forEach(el => counterObs.observe(el));
-
-  // Nav dark/light based on hero visibility
-  const heroEl = document.querySelector('.hero');
-  const navEl = document.getElementById('main-nav');
-  const navObs = new IntersectionObserver(([entry]) => {
-    navEl.classList.toggle('nav-on-dark', entry.isIntersecting);
-  }, { threshold: 0.1 });
-  navObs.observe(heroEl);
-</script>
-
-<script>
-// ── Carrossel do processo ─────────────────────────────────────────
-let curSlide = 0;
-const cslides = document.querySelectorAll('.carousel-slide');
-const cdots   = document.querySelectorAll('.cdot');
-
-function goSlide(n) {
-  cslides[curSlide].classList.remove('active');
-  cdots[curSlide].classList.remove('active');
-  cdots[curSlide].setAttribute('aria-selected', 'false');
-  curSlide = n;
-  cslides[curSlide].classList.add('active');
-  cdots[curSlide].classList.add('active');
-  cdots[curSlide].setAttribute('aria-selected', 'true');
-  document.getElementById('cprev').disabled = curSlide === 0;
-  document.getElementById('cnext').disabled = curSlide === cslides.length - 1;
-}
-
-function navSlide(d) {
-  goSlide(Math.max(0, Math.min(cslides.length - 1, curSlide + d)));
-}
-
-// Teclado no carrossel
-document.addEventListener('keydown', (e) => {
-  if (!document.activeElement.closest('.process-carousel')) return;
-  if (e.key === 'ArrowRight') navSlide(1);
-  if (e.key === 'ArrowLeft')  navSlide(-1);
-});
-</script>
-
 </body>
 </html>

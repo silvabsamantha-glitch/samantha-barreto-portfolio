@@ -1,778 +1,279 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="v1 light-mode">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title data-field="seo.sobre.title" data-pt="Sobre: Samantha Barreto · Content Designer &amp; Conversational AI Designer" data-en="About: Samantha Barreto · Content Designer &amp; Conversational AI Designer">Sobre: Samantha Barreto · Content Designer &amp; Conversational AI Designer</title>
 <meta name="description" data-field="seo.sobre.metaDescription" content="Samantha Barreto: Content Designer, Conversational AI Designer e Designer Conversacional. Diadema, SP. Apaixonada por tecnologia, escrita e gente.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Hanken+Grotesk:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/shared.css">
-<style>
-/* ── INTRO BLOCK ──────────────────────────────────────────────── */
-.sobre-intro {
-  background: var(--navy-mid);
-  padding: calc(var(--nav-height) + 4rem) 4rem 5rem;
-  position: relative;
-  overflow: hidden;
-}
-.sobre-intro::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(ellipse 55% 70% at 10% 90%, rgba(15,110,86,0.18) 0%, transparent 60%),
-    radial-gradient(ellipse 40% 50% at 85% 15%, rgba(26,26,46,0.5) 0%, transparent 60%);
-  pointer-events: none;
-}
-.sobre-intro::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(255,255,255,0.018) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.018) 1px, transparent 1px);
-  background-size: 60px 60px;
-  pointer-events: none;
-}
-.sobre-intro-inner {
-  position: relative;
-  z-index: 1;
-  max-width: 1100px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1fr 420px;
-  gap: 5rem;
-  align-items: center;
-}
-.sobre-intro-text .sec-label-light {
-  font-size: 0.68rem; font-weight: 600;
-  letter-spacing: 0.18em; text-transform: uppercase;
-  color: var(--green-2); margin-bottom: 1.5rem;
-}
-.sobre-intro-text h1 {
-  font-family: var(--font-display);
-  font-size: clamp(2.5rem, 4vw, 4rem);
-  color: var(--white);
-  font-weight: 500;
-  line-height: 1.05;
-  letter-spacing: -0.02em;
-  margin-bottom: 0.75rem;
-}
-.sobre-intro-text h1 em {
-  font-style: normal;
-  color: var(--green-2);
-}
-.sobre-roles {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  margin-bottom: 2rem;
-}
-.sobre-role {
-  font-size: 0.95rem;
-  color: rgba(255,255,255,0.78);
-  font-weight: 300;
-}
-.sobre-role.hi { color: rgba(255,255,255,0.92); font-weight: 400; }
-.sobre-bio {
-  font-size: 1rem;
-  color: rgba(255,255,255,0.82);
-  line-height: 1.8;
-  font-weight: 300;
-  max-width: 540px;
-  margin-bottom: 1.75rem;
-}
-.sobre-bio strong { color: var(--white); font-weight: 400; }
-.sobre-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.25rem;
-  font-size: 0.8rem;
-  color: rgba(255,255,255,0.68);
-  font-weight: 300;
-}
-.sobre-meta span { display: flex; align-items: center; gap: 5px; }
-.sobre-meta svg { opacity: 0.6; }
-
-.sobre-photo-col {
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-}
-.sobre-photo-frame {
-  width: 100%;
-  max-width: 380px;
-  aspect-ratio: 3/4;
-  border-radius: 200px 200px 60px 60px;
-  overflow: hidden;
-  border: 1.5px solid rgba(255,255,255,0.1);
-  background: var(--navy-soft);
-}
-.sobre-photo {
-  width: 100%; height: 100%;
-  object-fit: cover; object-position: top center;
-  display: block;
-}
-.sobre-photo-placeholder {
-  width: 100%; height: 100%;
-  display: flex; align-items: center; justify-content: center;
-  color: rgba(255,255,255,0.2); font-size: 0.75rem;
-  text-align: center; padding: 2rem;
-  line-height: 1.6;
-}
-
-@media (max-width: 900px) {
-  .sobre-intro { padding: calc(var(--nav-height) + 2.5rem) 2rem 3.5rem; }
-  .sobre-intro-inner {
-    grid-template-columns: 1fr;
-    gap: 3rem;
-  }
-  .sobre-photo-col { justify-content: flex-start; }
-  .sobre-photo-frame { max-width: 280px; }
-}
-@media (max-width: 600px) {
-  .sobre-intro { padding: calc(var(--nav-height) + 2rem) 1.5rem 3rem; }
-  .sobre-photo-frame { max-width: 240px; }
-}
-
-/* ── PERSONAL BLOCK ──────────────────────────────────────────── */
-.sobre-personal {
-  background: var(--bg-secondary);
-  padding: 5rem 4rem;
-}
-.sobre-personal-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 5rem;
-  align-items: start;
-}
-.personal-text .sec-label {
-  font-size: 0.68rem; font-weight: 600;
-  letter-spacing: 0.18em; text-transform: uppercase;
-  color: var(--green-dm); margin-bottom: 1.25rem;
-  display: block;
-}
-.personal-text h2 {
-  font-family: var(--font-display);
-  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
-  color: var(--text-primary);
-  font-weight: 500;
-  margin-bottom: 1.25rem;
-  line-height: 1.2;
-}
-.personal-text h2 em { font-style: italic; color: var(--green-dm); }
-.personal-text p {
-  font-size: 1rem; color: var(--text-secondary);
-  line-height: 1.8; font-weight: 300;
-  margin-bottom: 1.25rem;
-}
-.interests-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 1.5rem;
-}
-.interest-pill {
-  display: inline-flex; align-items: center; gap: 5px;
-  padding: 0.4rem 0.875rem;
-  border-radius: var(--r-full);
-  background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  font-size: 0.8rem;
-  color: var(--text-primary);
-  font-weight: 400;
-}
-
-.personal-photo-col {
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-}
-.personal-photo-frame {
-  width: 100%;
-  max-width: 380px;
-  aspect-ratio: 1/1;
-  border-radius: var(--r-lg);
-  overflow: hidden;
-  background: var(--gray-line);
-}
-.personal-photo {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  display: block;
-}
-.personal-photo-placeholder {
-  width: 100%; height: 100%;
-  display: flex; align-items: center; justify-content: center;
-  color: var(--gray); font-size: 0.75rem;
-  text-align: center; padding: 2rem; line-height: 1.6;
-}
-
-@media (max-width: 900px) {
-  .sobre-personal { padding: 3.5rem 2rem; }
-  .sobre-personal-inner {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-  }
-  .personal-photo-frame { max-width: 260px; }
-}
-@media (max-width: 600px) {
-  .sobre-personal { padding: 2.5rem 1.5rem; }
-}
-
-/* ── EDUCATION BLOCK ─────────────────────────────────────────── */
-.sobre-edu {
-  background: var(--bg-primary);
-  padding: 5rem 4rem;
-}
-.sobre-edu-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-}
-.sobre-edu .sec-label {
-  font-size: 0.68rem; font-weight: 600;
-  letter-spacing: 0.18em; text-transform: uppercase;
-  color: var(--green-dm); margin-bottom: 1.25rem;
-  display: block;
-}
-.sobre-edu h2 {
-  font-family: var(--font-display);
-  font-size: clamp(1.4rem, 2.2vw, 2rem);
-  color: var(--text-primary);
-  font-weight: 500;
-  margin-bottom: 2.5rem;
-}
-.edu-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-}
-.edu-item {
-  display: grid;
-  grid-template-columns: 3fr 1fr;
-  gap: 1rem;
-  padding: 1.5rem 0;
-  border-bottom: 1px solid var(--border-subtle);
-  align-items: start;
-}
-.edu-item:first-child { border-top: 1px solid var(--border-subtle); }
-.edu-name {
-  font-size: 1rem; color: var(--text-primary);
-  font-weight: 500; margin-bottom: 0.25rem;
-}
-.edu-inst {
-  font-size: 0.875rem; color: var(--text-secondary);
-  font-weight: 300; line-height: 1.5;
-}
-.edu-badge {
-  display: inline-block;
-  font-size: 0.65rem; font-weight: 600;
-  letter-spacing: 0.1em; text-transform: uppercase;
-  padding: 3px 10px; border-radius: var(--r-full);
-  background: var(--green-mist); color: var(--green);
-  border: 1px solid rgba(15,110,86,0.2);
-  white-space: nowrap;
-  justify-self: end;
-  align-self: start;
-  margin-top: 4px;
-}
-html.dark-mode .edu-badge {
-  background: rgba(15,110,86,0.2);
-  color: var(--green-dm);
-  border-color: rgba(15,110,86,0.3);
-}
-.edu-badge.done {
-  background: var(--gray-light); color: var(--text-muted);
-  border-color: var(--border-subtle);
-}
-html.dark-mode .edu-badge.done {
-  background: var(--bg-surface); color: var(--text-secondary);
-  border-color: var(--border-subtle);
-}
-
-@media (max-width: 900px) {
-  .sobre-edu { padding: 3.5rem 2rem; }
-  .edu-item { grid-template-columns: 1fr; gap: 0.5rem; }
-  .edu-badge { justify-self: start; }
-}
-@media (max-width: 600px) {
-  .sobre-edu { padding: 2.5rem 1.5rem; }
-}
-
-/* ── CERTIFICATIONS BLOCK ────────────────────────────────────── */
-.sobre-certs {
-  background: var(--navy);
-  padding: 5rem 4rem;
-}
-.sobre-certs-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-}
-.sobre-certs .sec-label-light {
-  font-size: 0.68rem; font-weight: 600;
-  letter-spacing: 0.18em; text-transform: uppercase;
-  color: var(--green-2); margin-bottom: 1.25rem;
-  display: block;
-}
-.sobre-certs h2 {
-  font-family: var(--font-display);
-  font-size: clamp(1.4rem, 2.2vw, 2rem);
-  color: var(--white);
-  font-weight: 500;
-  margin-bottom: 2.5rem;
-}
-.certs-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 1px;
-  background: rgba(255,255,255,0.06);
-  border-radius: var(--r-lg);
-  overflow: hidden;
-}
-.cert-item {
-  background: rgba(255,255,255,0.02);
-  padding: 1.5rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.375rem;
-  transition: background 0.2s;
-}
-.cert-item:hover { background: rgba(255,255,255,0.05); }
-.cert-name {
-  font-size: 0.9rem; color: var(--white);
-  font-weight: 400; line-height: 1.45;
-}
-.cert-org {
-  font-size: 0.75rem; color: rgba(255,255,255,0.68);
-  font-weight: 300;
-}
-.cert-date {
-  font-size: 0.7rem; color: var(--green-2);
-  font-weight: 600; letter-spacing: 0.06em;
-  margin-top: auto; padding-top: 0.75rem;
-}
-
-@media (max-width: 900px) {
-  .sobre-certs { padding: 3.5rem 2rem; }
-  .certs-grid { grid-template-columns: 1fr 1fr; }
-}
-@media (max-width: 600px) {
-  .sobre-certs { padding: 2.5rem 1.5rem; }
-  .certs-grid { grid-template-columns: 1fr; }
-}
-
-/* ── CAUSES BLOCK ────────────────────────────────────────────── */
-.sobre-causes {
-  background: var(--bg-primary);
-  padding: 5rem 4rem;
-}
-.sobre-causes-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-}
-.sobre-causes .sec-label {
-  font-size: 0.68rem; font-weight: 600;
-  letter-spacing: 0.18em; text-transform: uppercase;
-  color: var(--green-dm); margin-bottom: 1.25rem;
-  display: block;
-}
-.sobre-causes h2 {
-  font-family: var(--font-display);
-  font-size: clamp(1.4rem, 2.2vw, 2rem);
-  color: var(--text-primary);
-  font-weight: 500;
-  margin-bottom: 2rem;
-}
-.causes-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.625rem;
-}
-.cause-pill {
-  display: inline-flex; align-items: center;
-  padding: 0.5rem 1rem;
-  border-radius: var(--r-full);
-  background: var(--green-mist);
-  border: 1px solid rgba(15,110,86,0.2);
-  font-size: 0.85rem; color: var(--green);
-  font-weight: 400;
-  transition: background 0.2s, border-color 0.2s;
-}
-.cause-pill:hover { background: rgba(15,110,86,0.12); border-color: var(--green); }
-
-@media (max-width: 900px) { .sobre-causes { padding: 3.5rem 2rem; } }
-@media (max-width: 600px) { .sobre-causes { padding: 2.5rem 1.5rem; } }
-
-/* ── CTA BLOCK ───────────────────────────────────────────────── */
-.sobre-cta {
-  background: var(--navy-mid);
-  padding: 6rem 4rem;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-}
-.sobre-cta::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse 60% 80% at 50% 100%, rgba(15,110,86,0.15) 0%, transparent 60%);
-  pointer-events: none;
-}
-.sobre-cta-inner {
-  position: relative;
-  z-index: 1;
-  max-width: 600px;
-  margin: 0 auto;
-}
-.sobre-cta h2 {
-  font-family: var(--font-display);
-  font-size: clamp(1.8rem, 3vw, 2.8rem);
-  color: var(--white);
-  font-weight: 500;
-  line-height: 1.15;
-  margin-bottom: 1rem;
-}
-.sobre-cta h2 em { font-style: italic; color: var(--green-2); }
-.sobre-cta p {
-  font-size: 1rem; color: rgba(255,255,255,0.78);
-  font-weight: 300; line-height: 1.7; margin-bottom: 2.5rem;
-}
-.sobre-cta-btns {
-  display: flex; gap: 0.875rem;
-  justify-content: center; flex-wrap: wrap;
-}
-
-@media (max-width: 900px) { .sobre-cta { padding: 4rem 2rem; } }
-@media (max-width: 600px) {
-  .sobre-cta { padding: 3rem 1.5rem; }
-  .sobre-cta-btns { flex-direction: column; align-items: center; }
-  .sobre-cta-btns .btn { width: 100%; justify-content: center; max-width: 320px; }
-}
-
-@media (max-width: 1024px) {
-  .sobre-intro-inner { grid-template-columns: 1fr 340px; gap: 3rem; }
-  .sobre-intro { padding: calc(var(--nav-height) + 3.5rem) 3rem 4.5rem; }
-  .sobre-personal { padding: 4rem 3rem; }
-  .sobre-personal-inner { gap: 3rem; }
-  .sobre-edu { padding: 4rem 3rem; }
-  .sobre-certs { padding: 4rem 3rem; }
-  .sobre-causes { padding: 4rem 3rem; }
-  .sobre-cta { padding: 5rem 3rem; }
-}
-
-@media (max-width: 768px) {
-  .sobre-intro { padding: calc(var(--nav-height) + 2rem) 1.25rem 3rem; }
-  /* Corrige cascata: 1024px override do grid volta a coluna única no mobile */
-  .sobre-intro-inner { grid-template-columns: 1fr; gap: 2rem; }
-  .sobre-photo-col { justify-content: center; }
-  .sobre-photo-frame { max-width: 220px; width: 100%; overflow: hidden; }
-  .sobre-personal { padding: 2.5rem 1.25rem; }
-  .sobre-personal-inner { grid-template-columns: 1fr; gap: 2rem; }
-  .personal-photo-col { justify-content: center; }
-  .personal-photo-frame { max-width: 220px; width: 100%; overflow: hidden; }
-  .sobre-edu { padding: 2.5rem 1.25rem; }
-  .sobre-certs { padding: 2.5rem 1.25rem; }
-  .sobre-certs .certs-grid { grid-template-columns: 1fr; }
-  .sobre-causes { padding: 2.5rem 1.25rem; }
-  .sobre-cta { padding: 3rem 1.25rem; }
-  .sobre-meta { flex-direction: column; gap: 0.375rem; }
-  .sobre-cta-btns { flex-direction: column; align-items: center; }
-  .sobre-cta-btns .btn { width: 100%; justify-content: center; max-width: 320px; min-height: 44px; }
-}
-.case-back{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:400;color:rgba(255,255,255,.72);text-decoration:none;margin-bottom:1.75rem;transition:color .2s;letter-spacing:.01em}
-.case-back:hover{color:rgba(255,255,255,.8)}.case-back:focus-visible{outline:2px solid var(--green-2);outline-offset:3px;border-radius:4px}
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/v1.css">
+<link rel="stylesheet" href="assets/v1-home.css">
+<link rel="stylesheet" href="assets/v1-sobre.css">
+<script src="assets/theme.js"></script>
+<script src="assets/movimento.js"></script>
 </head>
-<body>
-<a href="#main-content" class="skip-link" data-field="interface.skipLink" data-pt="Pular para o conteúdo principal" data-en="Skip to main content">Pular para o conteúdo principal</a>
+<body data-case="sobre">
+<a href="#conteudo" class="skip-link" data-field="interface.skipLink" data-pt="Pular para o conteúdo principal" data-en="Skip to main content">Pular para o conteúdo principal</a>
 
-<!-- NAV -->
-<nav id="main-nav" class="nav-dark" aria-label="Navegação principal">
-  <a href="index.html" class="nav-logo">Samantha</a>
-  <ul class="nav-center">
-    <li><a href="sobre.html" data-field="interface.nav.sobre" data-pt="Sobre" data-en="About" aria-current="page">Sobre</a></li>
-    <li><a href="index.html#cases" data-field="interface.nav.cases" data-pt="Cases" data-en="Work">Cases</a></li>
-    <li><a href="index.html#processo" data-field="interface.nav.processo" data-pt="Processo" data-en="Process">Processo</a></li>
-    <li><a href="notas/index.html" data-field="interface.nav.notas" data-pt="Notas" data-en="Notes">Notas</a></li>
-    <li><a href="index.html#contato" data-field="interface.nav.contato" data-pt="Contato" data-en="Contact">Contato</a></li>
-  </ul>
-  <div class="nav-right">
-  <button type="button" class="menu-toggle" id="menu-toggle-btn" aria-expanded="false" aria-controls="mobile-menu-panel" data-field="interface.menu" aria-label="Abrir menu" data-label-pt="Abrir menu" data-label-en="Open menu" data-label-close-pt="Fechar menu" data-label-close-en="Close menu">
-    <span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
-  </button>
-
-    <button
-        class="theme-toggle"
-        id="theme-toggle-btn"
-        aria-label="Ativar modo escuro"
-        data-label-pt="Ativar modo escuro"
-        data-label-en="Enable dark mode"
-        aria-pressed="false">
-        ☾
+<header class="v1-topo">
+  <div class="v1-topo-in">
+    <a class="v1-topo-nome" href="index.html" aria-label="Samantha Barreto, página inicial" data-label-pt="Samantha Barreto, página inicial" data-label-en="Samantha Barreto, home page"><span class="longo">Samantha Barreto</span><span class="curto">Samantha</span></a>
+    <nav class="v1-topo-nav" aria-label="Navegação principal" data-label-pt="Navegação principal" data-label-en="Main navigation">
+      <ul>
+        <li><a href="sobre.html" aria-current="page" data-field="interface.nav.sobre" data-pt="Sobre" data-en="About">Sobre</a></li>
+        <li><a href="index.html#cases" data-field="interface.nav.cases" data-pt="Cases" data-en="Work">Cases</a></li>
+        <li><a href="index.html#freelas" data-field="interface.nav.freelas" data-pt="Freelas" data-en="Freelance">Freelas</a></li>
+        <li data-so-largo><a href="index.html#processo" data-field="interface.nav.processo" data-pt="Processo" data-en="Process">Processo</a></li>
+        <li><a href="notas/index.html" data-href-cel="https://samanthabarreto1.substack.com" data-field="interface.nav.notas" data-pt="Notas" data-en="Notes">Notas</a></li>
+        <li><a href="index.html#contato" data-field="interface.nav.contato" data-pt="Contato" data-en="Contact">Contato</a></li>
+      </ul>
+    </nav>
+    <button type="button" class="v1-icone-btn v1-menu-btn" aria-expanded="false" aria-controls="v1-menu" aria-label="Abrir menu" data-label-pt="Abrir menu" data-label-en="Open menu" hidden>
+      <svg class="v1-icone so-fechado" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10c7-2 15-2 22 0M5 17c7 1 15 1 22 0M5 24c7-2 15-2 22 0"/></svg>
+      <svg class="v1-icone so-aberto" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 7c6 5 12 12 18 18M25 7C19 12 13 19 7 25"/></svg>
+    </button>
+    <div class="v1-controles">
+      <button type="button" class="v1-icone-btn v1-calmo-topo" data-calmo-toggle aria-pressed="false" aria-label="Menos movimento: desligado"><svg class="v1-icone so-movimento" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12.5c4-4 8-4 12 0s8 4 12 0M4 20c4-4 8-4 12 0s8 4 12 0"/></svg><svg class="v1-icone so-calmo" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12.5c7-1 15-1 22 0M5 20c7 1 15 1 22 0"/></svg></button>
+      <button type="button" class="v1-icone-btn" data-theme-toggle aria-pressed="false" aria-label="Mudar para o modo noite">
+        <svg class="v1-icone so-dia" viewBox="0 0 32 32" aria-hidden="true"><path d="M19 4a12 12 0 1 0 9 17 10 10 0 1 1-9-17z"/></svg>
+        <svg class="v1-icone so-noite" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 10.5a5.5 5.5 0 1 0 0.1 0zM16 3.5v3M16 25.5v3M3.5 16h3M25.5 16h3M7.2 7.2l2.1 2.1M22.7 22.7l2.1 2.1M24.8 7.2l-2.1 2.1M9.3 22.7l-2.1 2.1"/></svg>
       </button>
-    <div class="lang-toggle">
-      <button class="lang-btn active" data-lang="pt" aria-pressed="true">
-        <span aria-hidden="true">🇧🇷</span>
-        <span>PT</span>
+      <div class="v1-idioma" role="group" aria-label="Idioma do site" data-label-pt="Idioma do site" data-label-en="Site language">
+      <button type="button" class="lang-btn active" data-lang="pt" lang="pt-BR" aria-pressed="true" aria-label="PT, português do Brasil">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><defs><clipPath id="br"><circle cx="12" cy="12" r="11"/></clipPath></defs><g clip-path="url(#br)"><rect width="24" height="24" fill="#009C3B"/><path d="M12 3.5L21.5 12 12 20.5 2.5 12z" fill="#FFDF00"/><circle cx="12" cy="12" r="4.6" fill="#002776"/><path d="M7.6 11.2c3-0.9 6-0.6 8.8 0.9" stroke="#FFFFFF" stroke-width="1" fill="none"/></g><circle cx="12" cy="12" r="11" fill="none" stroke="rgba(0,0,0,0.25)" stroke-width="0.8"/></svg><span>PT</span>
       </button>
-      <button class="lang-btn" data-lang="en" aria-pressed="false">
-        <span aria-hidden="true">🇺🇸</span>
-        <span>EN</span>
+      <button type="button" class="lang-btn" data-lang="en" lang="en-US" aria-pressed="false" aria-label="EN, English (United States)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><defs><clipPath id="us"><circle cx="12" cy="12" r="11"/></clipPath></defs><g clip-path="url(#us)"><rect width="24" height="24" fill="#FFFFFF"/><rect y="0" width="24" height="1.85" fill="#B22234"/><rect y="3.7" width="24" height="1.85" fill="#B22234"/><rect y="7.4" width="24" height="1.85" fill="#B22234"/><rect y="11.1" width="24" height="1.85" fill="#B22234"/><rect y="14.8" width="24" height="1.85" fill="#B22234"/><rect y="18.5" width="24" height="1.85" fill="#B22234"/><rect y="22.2" width="24" height="1.85" fill="#B22234"/><rect width="12" height="12.95" fill="#3C3B6E"/><circle cx="3.5" cy="3.5" r="0.75" fill="#FFF"/><circle cx="6.5" cy="3.5" r="0.75" fill="#FFF"/><circle cx="9.5" cy="3.5" r="0.75" fill="#FFF"/><circle cx="5" cy="6.5" r="0.75" fill="#FFF"/><circle cx="8" cy="6.5" r="0.75" fill="#FFF"/><circle cx="3.5" cy="9.5" r="0.75" fill="#FFF"/><circle cx="6.5" cy="9.5" r="0.75" fill="#FFF"/><circle cx="9.5" cy="9.5" r="0.75" fill="#FFF"/></g><circle cx="12" cy="12" r="11" fill="none" stroke="rgba(0,0,0,0.25)" stroke-width="0.8"/></svg><span>EN</span>
       </button>
     </div>
-  </div>
-</nav>
-<div class="mobile-menu-panel" id="mobile-menu-panel" aria-hidden="true">
-  <ul class="mobile-menu-links">
-    <li><a href="sobre.html" data-field="interface.nav.sobre" data-pt="Sobre" data-en="About" aria-current="page">Sobre</a></li>
-    <li><a href="index.html#cases" data-field="interface.nav.cases" data-pt="Cases" data-en="Work">Cases</a></li>
-    <li><a href="index.html#processo" data-field="interface.nav.processo" data-pt="Processo" data-en="Process">Processo</a></li>
-    <li><a href="notas/index.html" data-field="interface.nav.notas" data-pt="Notas" data-en="Notes">Notas</a></li>
-    <li><a href="index.html#contato" data-field="interface.nav.contato" data-pt="Contato" data-en="Contact">Contato</a></li>
-  </ul>
-  <div class="mobile-menu-controls">
-    <div class="lang-toggle" role="group" aria-label="Selecionar idioma">
-      <button class="lang-btn active" data-lang="pt" aria-pressed="true"><span aria-hidden="true">🇧🇷</span><span>PT</span></button>
-      <button class="lang-btn" data-lang="en" aria-pressed="false"><span aria-hidden="true">🇺🇸</span><span>EN</span></button>
     </div>
-    <button type="button" class="theme-toggle" id="theme-toggle-btn-mobile" aria-label="Ativar modo escuro" data-label-pt="Ativar modo escuro" data-label-en="Enable dark mode" aria-pressed="false">☾</button>
   </div>
-</div>
-
-
-<!-- BLOCK 1: INTRO -->
-<section class="sobre-intro" id="main-content" aria-label="Apresentação de Samantha Barreto">
-  <div class="sobre-intro-inner">
-    <div class="sobre-intro-text fade">
-      <a class="case-back" href="index.html" aria-label="Voltar à página inicial" data-pt="← Voltar ao início" data-en="← Back to home">← Voltar ao início</a>
-      <div class="sec-label-light" data-pt="Content Designer · Designer Conversacional" data-en="Content Designer · Conversational Designer">Content Designer · Designer Conversacional</div>
-      <h1>Samantha<br><em>Barreto</em></h1>
-      <div class="sobre-roles">
-        <span class="sobre-role hi" data-field="sobre.hero.roles.0" data-pt="Content Designer" data-en="Content Designer">Content Designer</span>
-        <span class="sobre-role hi" data-field="sobre.hero.roles.1" data-pt="Conversational AI Designer" data-en="Conversational AI Designer">Conversational AI Designer</span>
-        <span class="sobre-role hi" data-field="sobre.hero.roles.2" data-pt="Designer Conversacional" data-en="Conversational Designer">Designer Conversacional</span>
-        <span class="sobre-role" data-field="sobre.hero.roles.3" data-pt="IA Generativa · Fintech · 6+ anos" data-en="Generative AI · Fintech · 6+ years">IA Generativa · Fintech · 6+ anos</span>
-      </div>
-      <p class="sobre-bio" data-field="sobre.hero.bio" data-pt="Apaixonada por tecnologia, escrita e por tudo que envolve gente de verdade. Minha especialidade está na interseção entre <strong>linguagem, comportamento e dados</strong>. É ali que eu desenho experiências que fazem sentido, que fluem e que não precisam ser explicadas duas vezes." data-en="Passionate about technology, writing, and everything that involves real people. My specialty lies at the intersection of <strong>language, behavior, and data</strong>. That's where I design experiences that make sense, that flow, and that don't need to be explained twice.">Apaixonada por tecnologia, escrita e por tudo que envolve gente de verdade. Minha especialidade está na interseção entre <strong>linguagem, comportamento e dados</strong>. É ali que eu desenho experiências que fazem sentido, que fluem e que não precisam ser explicadas duas vezes.</p>
-      <div class="sobre-meta">
-        <span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          <span data-field="sobre.hero.location" data-pt="Diadema, SP · Brasil" data-en="Diadema, SP · Brazil">Diadema, SP · Brasil</span>
-        </span>
-        <span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
-          <span data-field="sobre.hero.languages" data-pt="Português nativo · Inglês fluente C2 · Espanhol intermediário" data-en="Native Portuguese · Fluent English C2 · Intermediate Spanish">Português nativo · Inglês fluente C2 · Espanhol intermediário</span>
-        </span>
-      </div>
-    </div>
-
-    <div class="sobre-photo-col fade" data-delay="100">
-      <div class="sobre-photo-frame">
-        <img class="sobre-photo" src="assets/foto-sobre.jpg" data-field="seo.images.sobrePhoto.alt" data-alt-pt="Samantha Barreto" data-alt-en="Samantha Barreto" alt="Samantha Barreto" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
-        <div class="sobre-photo-placeholder" style="display:none;" aria-hidden="true">foto-sobre.jpg</div>
+  <div id="v1-menu" class="v1-menu" hidden>
+    <div class="v1-listras" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="v1-menu-in">
+      <nav class="v1-menu-links" aria-label="Mais seções"><ul></ul></nav>
+      <div class="v1-menu-pref" hidden>
+        <p data-pt="Preferência de leitura" data-en="Reading preference">Preferência de leitura</p>
+        <ul><li><span aria-hidden="true" data-pt="Menos movimento" data-en="Reduce motion">Menos movimento</span><button type="button" class="v1-icone-btn" data-calmo-toggle aria-pressed="false" aria-label="Menos movimento: desligado"><svg class="v1-icone so-movimento" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12.5c4-4 8-4 12 0s8 4 12 0M4 20c4-4 8-4 12 0s8 4 12 0"/></svg><svg class="v1-icone so-calmo" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12.5c7-1 15-1 22 0M5 20c7 1 15 1 22 0"/></svg></button></li></ul>
       </div>
     </div>
   </div>
-</section>
+</header>
 
-<!-- BLOCK 2: PERSONAL -->
-<section class="sobre-personal" aria-label="Espaço pessoal">
-  <div class="sobre-personal-inner">
-    <div class="personal-text fade">
-      <span class="sec-label" data-pt="Fora do trabalho" data-en="Outside work">Fora do trabalho</span>
-      <h2 data-pt="O que me move <em>além</em> das palavras." data-en="What moves me <em>beyond</em> words.">O que me move <em>além</em> das palavras.</h2>
-      <p data-field="sobre.interests.para1" data-pt="Gatos, cachorros e qualquer animal que apareça. True crime e psicologia como formas de entender comportamento humano. Astrologia e astronomia, o micro e o macro do universo me fascinam igualmente." data-en="Cats, dogs, and any animal that shows up. True crime and psychology as ways to understand human behavior. Astrology and astronomy, the micro and macro of the universe fascinate me equally.">Gatos, cachorros e qualquer animal que apareça. True crime e psicologia como formas de entender comportamento humano. Astrologia e astronomia, o micro e o macro do universo me fascinam igualmente.</p>
-      <p data-field="sobre.interests.para2" data-pt="Viagens, Pilates, poesia, misticismo, espiritualidade e autoconhecimento. Acredito que entender a si mesma é o caminho mais curto para entender qualquer usuário." data-en="Travel, Pilates, poetry, mysticism, spirituality, and self-knowledge. I believe that understanding yourself is the shortest path to understanding any user.">Viagens, Pilates, poesia, misticismo, espiritualidade e autoconhecimento. Acredito que entender a si mesma é o caminho mais curto para entender qualquer usuário.</p>
-      <div class="interests-grid">
-        <span class="interest-pill" data-field="sobre.interests.pills.0" data-pt="🐱 Gatos" data-en="🐱 Cats">🐱 Gatos</span>
-        <span class="interest-pill" data-field="sobre.interests.pills.1" data-pt="🐶 Cachorros" data-en="🐶 Dogs">🐶 Cachorros</span>
-        <span class="interest-pill" data-field="sobre.interests.pills.2" data-pt="🔍 True Crime" data-en="🔍 True Crime">🔍 True Crime</span>
-        <span class="interest-pill" data-field="sobre.interests.pills.3" data-pt="🧠 Psicologia" data-en="🧠 Psychology">🧠 Psicologia</span>
-        <span class="interest-pill" data-field="sobre.interests.pills.4" data-pt="♈ Astrologia" data-en="♈ Astrology">♈ Astrologia</span>
-        <span class="interest-pill" data-field="sobre.interests.pills.5" data-pt="🌌 Astronomia" data-en="🌌 Astronomy">🌌 Astronomia</span>
-        <span class="interest-pill" data-field="sobre.interests.pills.6" data-pt="✈️ Viagens" data-en="✈️ Travel">✈️ Viagens</span>
-        <span class="interest-pill" data-field="sobre.interests.pills.7" data-pt="🧘 Pilates" data-en="🧘 Pilates">🧘 Pilates</span>
-        <span class="interest-pill" data-field="sobre.interests.pills.8" data-pt="📖 Poesia" data-en="📖 Poetry">📖 Poesia</span>
-        <span class="interest-pill" data-field="sobre.interests.pills.9" data-pt="🔮 Misticismo" data-en="🔮 Mysticism">🔮 Misticismo</span>
-        <span class="interest-pill" data-field="sobre.interests.pills.10" data-pt="🌿 Espiritualidade" data-en="🌿 Spirituality">🌿 Espiritualidade</span>
-        <span class="interest-pill" data-field="sobre.interests.pills.11" data-pt="🪞 Autoconhecimento" data-en="🪞 Self-knowledge">🪞 Autoconhecimento</span>
-        <span class="interest-pill" data-field="sobre.interests.pills.12" data-pt="♾️ Autismo" data-en="♾️ Autism">♾️ Autismo</span>
-      </div>
-    </div>
+<main id="conteudo" class="v1-home v1-sobre">
 
-    <div class="personal-photo-col fade" data-delay="120">
-      <div class="personal-photo-frame">
-        <img class="personal-photo" src="assets/foto-3d.jpg" alt="" aria-hidden="true" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
-        <div class="personal-photo-placeholder" style="display:none;" aria-hidden="true">foto-3d.jpg</div>
-      </div>
+  <section id="inicio" class="v1-sobre-intro" data-rail="inicio" data-rail-pt="Sobre mim" data-rail-en="About me" aria-labelledby="sobre-h1">
+    <div class="v1-aurora-ceu" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="v1-sobre-intro-texto">
+      <a class="v1-voltar" href="index.html" data-field="interface.caseBack" data-pt="← Voltar ao início" data-en="← Back to home">← Voltar ao início</a>
+      <p class="v1-rotulo"><span data-field="sobre.hero.roles.0" data-pt="Content Designer" data-en="Content Designer">Content Designer</span> · <span data-field="sobre.hero.roles.1" data-pt="Conversational AI Designer" data-en="Conversational AI Designer">Conversational AI Designer</span> · <span data-field="sobre.hero.roles.2" data-pt="Designer Conversacional" data-en="Conversational Designer">Designer Conversacional</span> · <span data-field="sobre.hero.roles.3" data-pt="IA Generativa · Fintech · 6+ anos" data-en="Generative AI · Fintech · 6+ years">IA Generativa · Fintech · 6+ anos</span></p>
+      <h1 id="sobre-h1" class="v1-nome v1-sobre-h1" data-pt="Sobre mim" data-en="About me">Sobre mim</h1>
+      <p class="v1-sobre-bio" data-field="sobre.hero.bio" data-pt="Apaixonada por tecnologia, escrita e por tudo que envolve gente de verdade. Minha especialidade está na interseção entre <strong>linguagem, comportamento e dados</strong>. É ali que eu desenho experiências que fazem sentido, que fluem e que não precisam ser explicadas duas vezes." data-en="Passionate about technology, writing, and everything that involves real people. My specialty lies at the intersection of <strong>language, behavior, and data</strong>. That's where I design experiences that make sense, that flow, and that don't need to be explained twice.">Apaixonada por tecnologia, escrita e por tudo que envolve gente de verdade. Minha especialidade está na interseção entre <strong>linguagem, comportamento e dados</strong>. É ali que eu desenho experiências que fazem sentido, que fluem e que não precisam ser explicadas duas vezes.</p>
+      <p class="v1-sobre-meta"><span data-field="sobre.hero.location" data-pt="Diadema, SP · Brasil" data-en="Diadema, SP · Brazil">Diadema, SP · Brasil</span><br><span data-field="sobre.hero.languages" data-pt="Português nativo · Inglês fluente C2 · Espanhol intermediário" data-en="Native Portuguese · Fluent English C2 · Intermediate Spanish">Português nativo · Inglês fluente C2 · Espanhol intermediário</span></p>
     </div>
+    <figure class="v1-sobre-polaroid">
+      <span class="v1-fita" aria-hidden="true"></span>
+      <img class="v1-sobre-foto" width="1086" height="1448" src="assets/foto-sobre.jpg" data-field="seo.images.sobrePhoto.alt" data-alt-pt="Samantha Barreto" data-alt-en="Samantha Barreto" alt="Samantha Barreto">
+      <div class="rodape" aria-hidden="true"><span style="background: var(--listra-1)"></span><span style="background: var(--listra-2)"></span><span style="background: var(--listra-3)"></span><span style="background: var(--listra-4)"></span><span style="background: var(--listra-5)"></span></div>
+    </figure>
+  </section>
+
+  <section id="experiencia" class="v1-secao" data-rail="trajetoria" data-rail-pt="Experiência" data-rail-en="Experience" aria-labelledby="exp-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <h2 id="exp-titulo" class="v1-titulo v1-titulo-curto" data-pt="Experiência" data-en="Experience">Experiência</h2>
+    <p class="v1-sobre-intro-sec" data-pt="Onde trabalhei e o que fiz em cada lugar." data-en="Where I've worked and what I did at each place.">Onde trabalhei e o que fiz em cada lugar.</p>
+    <ol class="v1-linha-tempo">
+      <li><span class="marco" aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18"><path d="M10 0l2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4z"/></svg></span><span class="periodo"><span>2025 – </span><span data-field="index.timeline.0.period" data-pt="presente" data-en="present">presente</span></span><span class="onde"><span class="empresa" data-field="index.timeline.0.company">Avenue Securities</span><span class="desc" data-field="index.timeline.0.desc" data-pt="IA generativa, governança de conteúdo e voz de marca." data-en="Generative AI, content governance and brand voice.">IA generativa, governança de conteúdo e voz de marca.</span></span></li>
+      <li><span class="marco" aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18"><path d="M10 0l2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4z"/></svg></span><span class="periodo" data-field="index.timeline.1.period">2023 – 2025</span><span class="onde"><span class="empresa" data-field="index.timeline.1.company">Stone &amp; Co</span><span class="desc" data-field="index.timeline.1.desc" data-pt="Design conversacional orientado a resultados e métricas." data-en="Conversational design driven by outcomes and metrics.">Design conversacional orientado a resultados e métricas.</span></span></li>
+      <li><span class="marco" aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18"><path d="M10 0l2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4z"/></svg></span><span class="periodo" data-field="index.timeline.2.period">2019 – 2023</span><span class="onde"><span class="empresa" data-field="index.timeline.2.company" data-pt="Banco Itaú (via IBM e Cognizant)" data-en="Itaú Bank (via IBM and Cognizant)">Banco Itaú (via IBM e Cognizant)</span><span class="desc" data-field="index.timeline.2.desc" data-pt="UX Writing, chatbots e assistentes virtuais em escala." data-en="UX Writing, chatbots and virtual assistants at scale.">UX Writing, chatbots e assistentes virtuais em escala.</span></span></li>
+      <li><span class="marco" aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18"><path d="M10 0l2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4z"/></svg></span><span class="periodo" data-field="index.timeline.3.period">2017 – 2019</span><span class="onde"><span class="empresa" data-field="index.timeline.3.company">Cognizant</span><span class="desc" data-field="index.timeline.3.desc" data-pt="Conteúdo digital e revisão de conteúdo para plataformas globais." data-en="Digital content and content review for global platforms.">Conteúdo digital e revisão de conteúdo para plataformas globais.</span></span></li>
+    </ol>
+  </section>
+
+  <section id="habilidades" class="v1-secao" data-rail="principios" data-rail-pt="Habilidades" data-rail-en="Skills" aria-labelledby="hab-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <h2 id="hab-titulo" class="v1-titulo v1-titulo-curto" data-pt="Habilidades" data-en="Skills">Habilidades</h2>
+    <p class="v1-sobre-intro-sec" data-pt="Com o que eu trabalho no dia a dia." data-en="What I work with day to day.">Com o que eu trabalho no dia a dia.</p>
+    <dl class="v1-habilidades">
+          <div><dt data-pt="Conversacional" data-en="Conversational">Conversacional</dt><dd data-pt="Chatbot, NLP e Intents, NLU, NLG, Fluxos" data-en="Chatbot, NLP and Intents, NLU, NLG, Flows">Chatbot, NLP e Intents, NLU, NLG, Fluxos</dd></div>
+          <div><dt data-pt="IA Generativa" data-en="Generative AI">IA Generativa</dt><dd data-pt="Engenharia de Prompt, Base de conhecimento (KB), LLM, Curadoria" data-en="Prompt Engineering, Knowledge Base (KB), LLM, Curation">Engenharia de Prompt, Base de conhecimento (KB), LLM, Curadoria</dd></div>
+          <div><dt data-pt="UX Writing" data-en="UX Writing">UX Writing</dt><dd data-pt="Microcopy, Tom de Voz, Personas, Guidelines" data-en="Microcopy, Tone of Voice, Personas, Guidelines">Microcopy, Tom de Voz, Personas, Guidelines</dd></div>
+          <div><dt data-pt="Pesquisa" data-en="Research">Pesquisa</dt><dd data-pt="Entrevistas, Card Sorting, Testes de conteúdo, CSAT" data-en="Interviews, Card Sorting, Content testing, CSAT">Entrevistas, Card Sorting, Testes de conteúdo, CSAT</dd></div>
+          <div><dt data-pt="Métricas" data-en="Metrics">Métricas</dt><dd data-pt="KPIs, Teste A/B, Análise de dados, Retenção" data-en="KPIs, A/B Testing, Data analysis, Retention">KPIs, Teste A/B, Análise de dados, Retenção</dd></div>
+          <div><dt data-pt="Metodologias" data-en="Methodologies">Metodologias</dt><dd data-pt="Scrum, Agile, Kanban, Content First, Estratégia de Conteúdo, Design de Tom e Voz, Design Conversacional" data-en="Scrum, Agile, Kanban, Content First, Content Strategy, Tone of Voice Design, Conversational Design">Scrum, Agile, Kanban, Content First, Estratégia de Conteúdo, Design de Tom e Voz, Design Conversacional</dd></div>
+          <div><dt data-pt="Idiomas" data-en="Languages">Idiomas</dt><dd data-pt="Português nativo, Inglês fluente, Espanhol intermediário" data-en="Native Portuguese, Fluent English, Intermediate Spanish">Português nativo, Inglês fluente, Espanhol intermediário</dd></div>
+        </dl>
+    <div class="v1-sub">
+      <h3 data-pt="Ferramentas" data-en="Tools">Ferramentas</h3>
+      <p data-pt="O que uso no dia a dia para pesquisar, desenhar, documentar e acompanhar entregas." data-en="What I use every day to research, design, document and track deliverables.">O que uso no dia a dia para pesquisar, desenhar, documentar e acompanhar entregas.</p>
+      <ul class="v1-ferramentas">
+          <li><svg viewBox="0 0 120 120" aria-hidden="true" style="transform: rotate(-6deg)"><circle cx="60" cy="60" r="57" fill="#16110E" stroke="#2E8B8B" stroke-width="3"/><circle cx="60" cy="60" r="49" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="43" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="37" fill="none" stroke="#3A2C22" stroke-width="0.8"/><path d="M60 14a46 46 0 0 1 34 15" stroke="#F1EBDD" stroke-width="1.2" stroke-linecap="round" opacity="0.25" fill="none"/><circle class="rotulo" cx="60" cy="60" r="27" stroke="#2E8B8B" stroke-width="1.5"/><text class="inicial" x="60" y="62" text-anchor="middle">F</text><circle cx="60" cy="71" r="1.8" fill="#16110E"/></svg><span>Figma</span></li>
+          <li><svg viewBox="0 0 120 120" aria-hidden="true" style="transform: rotate(4deg)"><circle cx="60" cy="60" r="57" fill="#16110E" stroke="#6BAF5A" stroke-width="3"/><circle cx="60" cy="60" r="49" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="43" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="37" fill="none" stroke="#3A2C22" stroke-width="0.8"/><path d="M60 14a46 46 0 0 1 34 15" stroke="#F1EBDD" stroke-width="1.2" stroke-linecap="round" opacity="0.25" fill="none"/><circle class="rotulo" cx="60" cy="60" r="27" stroke="#6BAF5A" stroke-width="1.5"/><text class="inicial" x="60" y="62" text-anchor="middle">M</text><circle cx="60" cy="71" r="1.8" fill="#16110E"/></svg><span>Miro</span></li>
+          <li><svg viewBox="0 0 120 120" aria-hidden="true" style="transform: rotate(-3deg)"><circle cx="60" cy="60" r="57" fill="#16110E" stroke="#B8862A" stroke-width="3"/><circle cx="60" cy="60" r="49" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="43" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="37" fill="none" stroke="#3A2C22" stroke-width="0.8"/><path d="M60 14a46 46 0 0 1 34 15" stroke="#F1EBDD" stroke-width="1.2" stroke-linecap="round" opacity="0.25" fill="none"/><circle class="rotulo" cx="60" cy="60" r="27" stroke="#B8862A" stroke-width="1.5"/><text class="inicial" x="60" y="62" text-anchor="middle">J</text><circle cx="60" cy="71" r="1.8" fill="#16110E"/></svg><span>Jira</span></li>
+          <li><svg viewBox="0 0 120 120" aria-hidden="true" style="transform: rotate(5deg)"><circle cx="60" cy="60" r="57" fill="#16110E" stroke="#E07A2E" stroke-width="3"/><circle cx="60" cy="60" r="49" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="43" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="37" fill="none" stroke="#3A2C22" stroke-width="0.8"/><path d="M60 14a46 46 0 0 1 34 15" stroke="#F1EBDD" stroke-width="1.2" stroke-linecap="round" opacity="0.25" fill="none"/><circle class="rotulo" cx="60" cy="60" r="27" stroke="#E07A2E" stroke-width="1.5"/><text class="inicial" x="60" y="62" text-anchor="middle">C</text><circle cx="60" cy="71" r="1.8" fill="#16110E"/></svg><span>Confluence</span></li>
+          <li><svg viewBox="0 0 120 120" aria-hidden="true" style="transform: rotate(-4deg)"><circle cx="60" cy="60" r="57" fill="#16110E" stroke="#C2412D" stroke-width="3"/><circle cx="60" cy="60" r="49" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="43" fill="none" stroke="#3A2C22" stroke-width="0.8"/><circle cx="60" cy="60" r="37" fill="none" stroke="#3A2C22" stroke-width="0.8"/><path d="M60 14a46 46 0 0 1 34 15" stroke="#F1EBDD" stroke-width="1.2" stroke-linecap="round" opacity="0.25" fill="none"/><circle class="rotulo" cx="60" cy="60" r="27" stroke="#C2412D" stroke-width="1.5"/><text class="inicial" x="60" y="62" text-anchor="middle">S</text><circle cx="60" cy="71" r="1.8" fill="#16110E"/></svg><span>Salesforce</span></li>
+        </ul>
+    </div>
+  </section>
+
+  <section id="fora" class="v1-secao" data-rail="sobre" data-rail-pt="Fora do trabalho" data-rail-en="Outside work" aria-labelledby="fora-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <div class="v1-sobre-fora">
+      <div class="texto">
+        <p class="v1-rotulo" data-pt="Fora do trabalho" data-en="Outside work">Fora do trabalho</p>
+        <h2 id="fora-titulo" class="v1-titulo v1-titulo-curto" data-pt="O que me move além das palavras." data-en="What moves me beyond words.">O que me move além das palavras.</h2>
+        <p data-field="sobre.interests.para1" data-pt="Gatos, cachorros e qualquer animal que apareça. True crime e psicologia como formas de entender comportamento humano. Astrologia e astronomia, o micro e o macro do universo me fascinam igualmente." data-en="Cats, dogs, and any animal that shows up. True crime and psychology as ways to understand human behavior. Astrology and astronomy, the micro and macro of the universe fascinate me equally.">Gatos, cachorros e qualquer animal que apareça. True crime e psicologia como formas de entender comportamento humano. Astrologia e astronomia, o micro e o macro do universo me fascinam igualmente.</p>
+        <p data-field="sobre.interests.para2" data-pt="Viagens, Pilates, poesia, misticismo, espiritualidade e autoconhecimento. Acredito que entender a si mesma é o caminho mais curto para entender qualquer usuário." data-en="Travel, Pilates, poetry, mysticism, spirituality, and self-knowledge. I believe that understanding yourself is the shortest path to understanding any user.">Viagens, Pilates, poesia, misticismo, espiritualidade e autoconhecimento. Acredito que entender a si mesma é o caminho mais curto para entender qualquer usuário.</p>
+        <ul class="v1-pilulas" aria-label="Interesses" data-label-pt="Interesses" data-label-en="Interests">
+        <li data-field="sobre.interests.pills.0" data-pt="🐱 Gatos" data-en="🐱 Cats">🐱 Gatos</li>
+        <li data-field="sobre.interests.pills.1" data-pt="🐶 Cachorros" data-en="🐶 Dogs">🐶 Cachorros</li>
+        <li data-field="sobre.interests.pills.2" data-pt="🔍 True Crime" data-en="🔍 True Crime">🔍 True Crime</li>
+        <li data-field="sobre.interests.pills.3" data-pt="🧠 Psicologia" data-en="🧠 Psychology">🧠 Psicologia</li>
+        <li data-field="sobre.interests.pills.4" data-pt="♈ Astrologia" data-en="♈ Astrology">♈ Astrologia</li>
+        <li data-field="sobre.interests.pills.5" data-pt="🌌 Astronomia" data-en="🌌 Astronomy">🌌 Astronomia</li>
+        <li data-field="sobre.interests.pills.6" data-pt="✈️ Viagens" data-en="✈️ Travel">✈️ Viagens</li>
+        <li data-field="sobre.interests.pills.7" data-pt="🧘 Pilates" data-en="🧘 Pilates">🧘 Pilates</li>
+        <li data-field="sobre.interests.pills.8" data-pt="📖 Poesia" data-en="📖 Poetry">📖 Poesia</li>
+        <li data-field="sobre.interests.pills.9" data-pt="🔮 Misticismo" data-en="🔮 Mysticism">🔮 Misticismo</li>
+        <li data-field="sobre.interests.pills.10" data-pt="🌿 Espiritualidade" data-en="🌿 Spirituality">🌿 Espiritualidade</li>
+        <li data-field="sobre.interests.pills.11" data-pt="🪞 Autoconhecimento" data-en="🪞 Self-knowledge">🪞 Autoconhecimento</li>
+        <li data-field="sobre.interests.pills.12" data-pt="♾️ Autismo" data-en="♾️ Autism">♾️ Autismo</li>
+        </ul>
+      </div>
+      <figure class="v1-sobre-foto2"><img src="assets/foto-3d.jpg" alt="" width="1122" height="1402"></figure>
+    </div>
+  </section>
+
+  <section id="formacao" class="v1-secao" data-rail="cases" data-rail-pt="Formação" data-rail-en="Education" aria-labelledby="edu-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <p class="v1-rotulo" data-pt="Formação" data-en="Education">Formação</p>
+    <h2 id="edu-titulo" class="v1-titulo" data-pt="Sempre aprendendo." data-en="Always learning.">Sempre aprendendo.</h2>
+    <ul class="v1-formacao">
+        <li><span class="nome" data-pt="Pós-Graduação em UX Design" data-en="Postgraduate in UX Design">Pós-Graduação em UX Design</span><span class="inst" data-pt="Universidade Presbiteriana Mackenzie · jan 2025, em andamento" data-en="Mackenzie Presbyterian University · Jan 2025, ongoing">Universidade Presbiteriana Mackenzie · jan 2025, em andamento</span><span class="selo" data-pt="Em andamento" data-en="Ongoing">Em andamento</span></li>
+        <li><span class="nome" data-pt="Digital Product Design" data-en="Digital Product Design">Digital Product Design</span><span class="inst" data-pt="Tera · em andamento" data-en="Tera · ongoing">Tera · em andamento</span><span class="selo" data-pt="Em andamento" data-en="Ongoing">Em andamento</span></li>
+        <li><span class="nome" data-pt="ComunicaSimples: Escrita e Comunicação" data-en="ComunicaSimples: Writing and Communication">ComunicaSimples: Escrita e Comunicação</span><span class="inst" data-pt="Heloísa Fischer · em andamento" data-en="Heloísa Fischer · ongoing">Heloísa Fischer · em andamento</span><span class="selo" data-pt="Em andamento" data-en="Ongoing">Em andamento</span></li>
+        <li><span class="nome" data-pt="UX Writing" data-en="UX Writing">UX Writing</span><span class="inst" data-pt="Mergo · 2019" data-en="Mergo · 2019">Mergo · 2019</span><span class="selo feito" data-pt="Concluído" data-en="Completed">Concluído</span></li>
+        <li><span class="nome" data-pt="Comunicação Social: Publicidade e Propaganda" data-en="Social Communication: Advertising and Propaganda">Comunicação Social: Publicidade e Propaganda</span><span class="inst" data-pt="FAM, Faculdade das Américas · 2016/2019" data-en="FAM, College of the Americas · 2016/2019">FAM, Faculdade das Américas · 2016/2019</span><span class="selo feito" data-pt="Concluído" data-en="Completed">Concluído</span></li>
+    </ul>
+    <div class="v1-sub">
+      <h3 data-pt="Credenciais e aprendizados formais" data-en="Credentials and formal learning">Credenciais e aprendizados formais</h3>
+      <ul class="v1-certificados">
+        <li class="v1-papel"><span class="nome" data-pt="EF SET English Certificate C2 Proficient" data-en="EF SET English Certificate C2 Proficient">EF SET English Certificate C2 Proficient</span><span class="org">EF Standard English Test</span><span class="data" data-pt="mar 2024" data-en="Mar 2024">mar 2024</span></li>
+        <li class="v1-papel"><span class="nome" data-pt="Enterprise Design Thinking Practitioner" data-en="Enterprise Design Thinking Practitioner">Enterprise Design Thinking Practitioner</span><span class="org">IBM</span><span class="data" data-pt="mai 2021" data-en="May 2021">mai 2021</span></li>
+        <li class="v1-papel"><span class="nome" data-pt="Advancing Accessibility" data-en="Advancing Accessibility">Advancing Accessibility</span><span class="org">IBM</span><span class="data" data-pt="abr 2023" data-en="Apr 2023">abr 2023</span></li>
+        <li class="v1-papel"><span class="nome" data-pt="Design &amp; UX Essentials" data-en="Design &amp; UX Essentials">Design &amp; UX Essentials</span><span class="org">IBM</span><span class="data" data-pt="jan 2023" data-en="Jan 2023">jan 2023</span></li>
+        <li class="v1-papel"><span class="nome" data-pt="iOS Design Essentials" data-en="iOS Design Essentials">iOS Design Essentials</span><span class="org">IBM</span><span class="data" data-pt="abr 2023" data-en="Apr 2023">abr 2023</span></li>
+        <li class="v1-papel"><span class="nome" data-pt="Comunicação e Oratória" data-en="Communication and Public Speaking">Comunicação e Oratória</span><span class="org">Conquer</span><span class="data" data-pt="ago 2023" data-en="Aug 2023">ago 2023</span></li>
+        <li class="v1-papel"><span class="nome" data-pt="Inteligência Emocional 2.0" data-en="Emotional Intelligence 2.0">Inteligência Emocional 2.0</span><span class="org">Conquer</span><span class="data" data-pt="ago 2023" data-en="Aug 2023">ago 2023</span></li>
+        <li class="v1-papel"><span class="nome" data-pt="Watson Assistant Foundations" data-en="Watson Assistant Foundations">Watson Assistant Foundations</span><span class="org">IBM</span><span class="data" data-pt="abr 2021" data-en="Apr 2021">abr 2021</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="causas" class="v1-secao" data-rail="freelas" data-rail-pt="Causas" data-rail-en="Causes" aria-labelledby="causas-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <p class="v1-rotulo" data-pt="Causas" data-en="Causes">Causas</p>
+    <h2 id="causas-titulo" class="v1-titulo" data-pt="O que importa além do trabalho." data-en="What matters beyond work.">O que importa além do trabalho.</h2>
+    <ul class="v1-pilulas">
+        <li data-pt="Bem-estar Animal" data-en="Animal Welfare">Bem-estar Animal</li>
+        <li data-pt="Artes e Cultura" data-en="Arts and Culture">Artes e Cultura</li>
+        <li data-pt="Direitos Civis" data-en="Civil Rights">Direitos Civis</li>
+        <li data-pt="Educação" data-en="Education">Educação</li>
+        <li data-pt="Meio Ambiente" data-en="Environment">Meio Ambiente</li>
+        <li data-pt="Saúde" data-en="Health">Saúde</li>
+        <li data-pt="Direitos Humanos" data-en="Human Rights">Direitos Humanos</li>
+        <li data-pt="Tecnologia e Ciência" data-en="Technology and Science">Tecnologia e Ciência</li>
+        <li data-pt="Empoderamento Econômico" data-en="Economic Empowerment">Empoderamento Econômico</li>
+    </ul>
+  </section>
+
+  <section id="depoimentos" class="v1-secao" data-rail="depoimentos" data-rail-pt="Depoimentos" data-rail-en="Testimonials" aria-labelledby="dep-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <h2 id="dep-titulo" class="v1-titulo v1-titulo-curto" data-pt="O que dizem sobre trabalhar comigo" data-en="What people say about working with me">O que dizem sobre trabalhar comigo</h2>
+    <p class="v1-dep-nota" data-pt="Os depoimentos abaixo estão em português, no idioma em que foram escritos originalmente." data-en="The testimonials below are kept in Portuguese, the language in which they were originally written.">Os depoimentos abaixo estão em português, no idioma em que foram escritos originalmente.</p>
+    <ul class="v1-depoimentos v1-depoimentos-todos">
+      <li class="v1-papel v1-depoimento" style="transform: rotate(-0.8deg)">
+        <span class="v1-fita" aria-hidden="true"></span>
+        <figure>
+          <blockquote lang="pt-BR"><p>“Trabalhamos por quase 3 anos em projetos de chatbots, e ela sempre deu o melhor em todas as entregas, focando na centralidade no cliente, na solução de problemas e no aprendizado contínuo. Além de ótima UX Writer, ajuda muito também na frente de UX Research.”</p></blockquote>
+          <figcaption>
+            <p class="nome">Elísia Amaral</p>
+            <p class="cargo" data-pt="Designer de IA Conversacional, Knowledge Engineer, Content Ops" data-en="Conversational AI Designer, Knowledge Engineer, Content Ops">Designer de IA Conversacional, Knowledge Engineer, Content Ops</p>
+            <p class="relacao" data-pt="Quase 3 anos no mesmo time" data-en="Nearly 3 years on the same team">Quase 3 anos no mesmo time</p>
+            <a href="https://www.linkedin.com/in/elísiaamaral" target="_blank" rel="noopener" data-pt="Ver perfil de Elísia Amaral no LinkedIn" data-en="View Elísia Amaral's LinkedIn profile">Ver perfil de Elísia Amaral no LinkedIn</a>
+          </figcaption>
+        </figure>
+      </li>
+      <li class="v1-papel v1-depoimento" style="transform: rotate(0.6deg)">
+        <span class="v1-fita" aria-hidden="true"></span>
+        <figure>
+          <blockquote lang="pt-BR"><p>“Samantha é uma profissional dedicada e comprometida com as suas entregas. Se envolvia na jornada das pessoas usuárias de ponta a ponta, identificando pontos de dor e melhorias para os fluxos. Além disso, estava envolvida na construção de conteúdos consistentes, simples e acessíveis.”</p></blockquote>
+          <figcaption>
+            <p class="nome">Karina Miguel</p>
+            <p class="cargo" data-pt="Content Designer Sênior, Product Designer, Design Conversacional" data-en="Senior Content Designer, Product Designer, Conversational Design">Content Designer Sênior, Product Designer, Design Conversacional</p>
+            <p class="relacao" data-pt="Trabalhou no mesmo time" data-en="Worked on the same team">Trabalhou no mesmo time</p>
+            <a href="https://www.linkedin.com/in/karinamiguelkm" target="_blank" rel="noopener" data-pt="Ver perfil de Karina Miguel no LinkedIn" data-en="View Karina Miguel's LinkedIn profile">Ver perfil de Karina Miguel no LinkedIn</a>
+          </figcaption>
+        </figure>
+      </li>
+      <li class="v1-papel v1-depoimento" style="transform: rotate(0.4deg)">
+        <span class="v1-fita" aria-hidden="true"></span>
+        <figure>
+          <blockquote lang="pt-BR"><p>“Super recomendo essa profissional comprometida, responsável, esforçada, organizada e que possui grande agilidade em suas entregas. Além de todos os elogios profissionais, ela consegue cativar a todos por onde passa.”</p></blockquote>
+          <figcaption>
+            <p class="nome">Valéria Azevedo da Silveira</p>
+            <p class="cargo" data-pt="Coordenadora de Projetos de TI, PMO, Project Manager" data-en="IT Project Coordinator, PMO, Project Manager">Coordenadora de Projetos de TI, PMO, Project Manager</p>
+            <p class="relacao" data-pt="Supervisionou a Samantha diretamente" data-en="Directly supervised Samantha">Supervisionou a Samantha diretamente</p>
+            <a href="https://www.linkedin.com/in/valeria-azevedo" target="_blank" rel="noopener" data-pt="Ver perfil de Valéria Azevedo da Silveira no LinkedIn" data-en="View Valéria Azevedo da Silveira's LinkedIn profile">Ver perfil de Valéria Azevedo da Silveira no LinkedIn</a>
+          </figcaption>
+        </figure>
+      </li>
+      <li class="v1-papel v1-depoimento" style="transform: rotate(-0.5deg)">
+        <span class="v1-fita" aria-hidden="true"></span>
+        <figure>
+          <blockquote lang="pt-BR"><p>“Trabalhar com a Samy é incrível, ela é uma pessoa muito dedicada e topa qualquer desafio. Aprende super rápido e busca melhorar todos os dias, além de sempre pensar no que é melhor para os nossos clientes.”</p></blockquote>
+          <figcaption>
+            <p class="nome">Elisa Ribeiro</p>
+            <p class="cargo" data-pt="Líder de Design de Conteúdo em grande banco" data-en="Content Design Lead at a major bank">Líder de Design de Conteúdo em grande banco</p>
+            <p class="relacao" data-pt="Trabalhou no mesmo time" data-en="Worked on the same team">Trabalhou no mesmo time</p>
+            <a href="https://www.linkedin.com/in/elisa-ribeiro" target="_blank" rel="noopener" data-pt="Ver perfil de Elisa Ribeiro no LinkedIn" data-en="View Elisa Ribeiro's LinkedIn profile">Ver perfil de Elisa Ribeiro no LinkedIn</a>
+          </figcaption>
+        </figure>
+      </li>
+    </ul>
+  </section>
+
+  <section id="contato" class="v1-secao v1-contato" data-rail="contato" data-rail-pt="Contato" data-rail-en="Contact" aria-labelledby="contato-titulo">
+    <svg class="v1-onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 150 2, 300 40, 450 20 S 750 2, 900 22 S 1100 40, 1200 18"/></svg>
+    <h2 id="contato-titulo" class="v1-contato-titulo" data-pt="Vamos construir algo <em>juntos</em>?" data-en="Let's build something <em>together</em>?">Vamos construir algo <em>juntos</em>?</h2>
+    <p class="v1-contato-sub" data-pt="Atualmente na Avenue Securities. Aberta a freelas e conversas sobre Content Design, Design Conversacional e IA Generativa." data-en="Currently at Avenue Securities. Open to freelance work and conversations about Content Design, Conversational Design, and Generative AI.">Atualmente na Avenue Securities. Aberta a freelas e conversas sobre Content Design, Design Conversacional e IA Generativa.</p>
+    <div class="v1-contato-links">
+      <a href="mailto:silvabsamantha@gmail.com" class="v1-botao">silvabsamantha@gmail.com</a>
+      <a href="cases/index.html" class="v1-botao-contorno" data-field="interface.footer.allProjectsLink" data-pt="Ver todos os projetos" data-en="View all projects">Ver todos os projetos</a>
+    </div>
+  </section>
+</main>
+
+<svg class="v1-grao" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><filter id="v1-grao-filtro"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#v1-grao-filtro)"/></svg>
+<footer class="v1-rodape">
+  <div class="v1-rodape-in">
+    <p data-field="interface.footer.copyrightMain">© 2026 Samantha Barreto · Diadema, SP</p>
+    <p data-field="interface.footer.languages" data-pt="Inglês fluente · Espanhol intermediário" data-en="Fluent English · Intermediate Spanish">Inglês fluente · Espanhol intermediário</p>
+    <p><a href="cases/index.html" data-pt="Ver todos os projetos" data-en="View all projects">Ver todos os projetos</a></p>
   </div>
-</section>
-
-<!-- BLOCK 3: EDUCATION -->
-<section class="sobre-edu" aria-label="Formação">
-  <div class="sobre-edu-inner fade">
-    <span class="sec-label" data-pt="Formação" data-en="Education">Formação</span>
-    <h2 data-pt="Sempre aprendendo." data-en="Always learning.">Sempre aprendendo.</h2>
-    <div class="edu-list">
-
-      <div class="edu-item">
-        <div>
-          <div class="edu-name" data-pt="Pós-Graduação em UX Design" data-en="Postgraduate in UX Design">Pós-Graduação em UX Design</div>
-          <div class="edu-inst" data-pt="Universidade Presbiteriana Mackenzie · jan 2025, em andamento" data-en="Mackenzie Presbyterian University · Jan 2025, ongoing">Universidade Presbiteriana Mackenzie · jan 2025, em andamento</div>
-        </div>
-        <span class="edu-badge" data-pt="Em andamento" data-en="Ongoing">Em andamento</span>
-      </div>
-
-      <div class="edu-item">
-        <div>
-          <div class="edu-name" data-pt="Digital Product Design" data-en="Digital Product Design">Digital Product Design</div>
-          <div class="edu-inst" data-pt="Tera · em andamento" data-en="Tera · ongoing">Tera · em andamento</div>
-        </div>
-        <span class="edu-badge" data-pt="Em andamento" data-en="Ongoing">Em andamento</span>
-      </div>
-
-      <div class="edu-item">
-        <div>
-          <div class="edu-name" data-pt="ComunicaSimples: Escrita e Comunicação" data-en="ComunicaSimples: Writing and Communication">ComunicaSimples: Escrita e Comunicação</div>
-          <div class="edu-inst" data-pt="Heloísa Fischer · em andamento" data-en="Heloísa Fischer · ongoing">Heloísa Fischer · em andamento</div>
-        </div>
-        <span class="edu-badge" data-pt="Em andamento" data-en="Ongoing">Em andamento</span>
-      </div>
-
-      <div class="edu-item">
-        <div>
-          <div class="edu-name" data-pt="UX Writing" data-en="UX Writing">UX Writing</div>
-          <div class="edu-inst" data-pt="Mergo · 2019" data-en="Mergo · 2019">Mergo · 2019</div>
-        </div>
-        <span class="edu-badge done" data-pt="Concluído" data-en="Completed">Concluído</span>
-      </div>
-
-      <div class="edu-item">
-        <div>
-          <div class="edu-name" data-pt="Comunicação Social: Publicidade e Propaganda" data-en="Social Communication: Advertising and Propaganda">Comunicação Social: Publicidade e Propaganda</div>
-          <div class="edu-inst" data-pt="FAM, Faculdade das Américas · 2016/2019" data-en="FAM, College of the Americas · 2016/2019">FAM, Faculdade das Américas · 2016/2019</div>
-        </div>
-        <span class="edu-badge done" data-pt="Concluído" data-en="Completed">Concluído</span>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- BLOCK 4: CERTIFICATIONS -->
-<section class="sobre-certs" aria-label="Certificações">
-  <div class="sobre-certs-inner fade">
-    <span class="sec-label-light" data-pt="Certificações" data-en="Certifications">Certificações</span>
-    <h2 data-pt="Credenciais e aprendizados formais." data-en="Credentials and formal learning.">Credenciais e aprendizados formais.</h2>
-    <div class="certs-grid">
-
-      <div class="cert-item">
-        <div class="cert-name" data-pt="EF SET English Certificate C2 Proficient" data-en="EF SET English Certificate C2 Proficient">EF SET English Certificate C2 Proficient</div>
-        <div class="cert-org">EF Standard English Test</div>
-        <div class="cert-date" data-pt="mar 2024" data-en="Mar 2024">mar 2024</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-name" data-pt="Enterprise Design Thinking Practitioner" data-en="Enterprise Design Thinking Practitioner">Enterprise Design Thinking Practitioner</div>
-        <div class="cert-org">IBM</div>
-        <div class="cert-date" data-pt="mai 2021" data-en="May 2021">mai 2021</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-name" data-pt="Advancing Accessibility" data-en="Advancing Accessibility">Advancing Accessibility</div>
-        <div class="cert-org">IBM</div>
-        <div class="cert-date" data-pt="abr 2023" data-en="Apr 2023">abr 2023</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-name" data-pt="Design &amp; UX Essentials" data-en="Design &amp; UX Essentials">Design &amp; UX Essentials</div>
-        <div class="cert-org">IBM</div>
-        <div class="cert-date" data-pt="jan 2023" data-en="Jan 2023">jan 2023</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-name" data-pt="iOS Design Essentials" data-en="iOS Design Essentials">iOS Design Essentials</div>
-        <div class="cert-org">IBM</div>
-        <div class="cert-date" data-pt="abr 2023" data-en="Apr 2023">abr 2023</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-name" data-pt="Comunicação e Oratória" data-en="Communication and Public Speaking">Comunicação e Oratória</div>
-        <div class="cert-org">Conquer</div>
-        <div class="cert-date" data-pt="ago 2023" data-en="Aug 2023">ago 2023</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-name" data-pt="Inteligência Emocional 2.0" data-en="Emotional Intelligence 2.0">Inteligência Emocional 2.0</div>
-        <div class="cert-org">Conquer</div>
-        <div class="cert-date" data-pt="ago 2023" data-en="Aug 2023">ago 2023</div>
-      </div>
-
-      <div class="cert-item">
-        <div class="cert-name" data-pt="Watson Assistant Foundations" data-en="Watson Assistant Foundations">Watson Assistant Foundations</div>
-        <div class="cert-org">IBM</div>
-        <div class="cert-date" data-pt="abr 2021" data-en="Apr 2021">abr 2021</div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- BLOCK 5: CAUSES -->
-<section class="sobre-causes" aria-label="Causas que apoio">
-  <div class="sobre-causes-inner fade">
-    <span class="sec-label" data-pt="Causas" data-en="Causes">Causas</span>
-    <h2 data-pt="O que importa além do trabalho." data-en="What matters beyond work.">O que importa além do trabalho.</h2>
-    <div class="causes-pills">
-      <span class="cause-pill" data-pt="Bem-estar Animal" data-en="Animal Welfare">Bem-estar Animal</span>
-      <span class="cause-pill" data-pt="Artes e Cultura" data-en="Arts and Culture">Artes e Cultura</span>
-      <span class="cause-pill" data-pt="Direitos Civis" data-en="Civil Rights">Direitos Civis</span>
-      <span class="cause-pill" data-pt="Educação" data-en="Education">Educação</span>
-      <span class="cause-pill" data-pt="Meio Ambiente" data-en="Environment">Meio Ambiente</span>
-      <span class="cause-pill" data-pt="Saúde" data-en="Health">Saúde</span>
-      <span class="cause-pill" data-pt="Direitos Humanos" data-en="Human Rights">Direitos Humanos</span>
-      <span class="cause-pill" data-pt="Tecnologia e Ciência" data-en="Technology and Science">Tecnologia e Ciência</span>
-      <span class="cause-pill" data-pt="Empoderamento Econômico" data-en="Economic Empowerment">Empoderamento Econômico</span>
-    </div>
-  </div>
-</section>
-
-<!-- BLOCK 6: CTA -->
-<section class="sobre-cta" aria-label="Call to action">
-  <div class="sobre-cta-inner fade">
-    <h2 data-pt="Vamos construir algo <em>juntos</em>?" data-en="Let's build something <em>together</em>?">Vamos construir algo <em>juntos</em>?</h2>
-    <p data-pt="Atualmente na Avenue Securities. Aberta a freelas e conversas sobre Content Design, Design Conversacional e IA Generativa." data-en="Currently at Avenue Securities. Open to freelance work and conversations about Content Design, Conversational Design, and Generative AI.">Atualmente na Avenue Securities. Aberta a freelas e conversas sobre Content Design, Design Conversacional e IA Generativa.</p>
-    <div class="sobre-cta-btns">
-      <a href="cases/index.html" class="btn btn-outline" data-pt="← Ver todos os projetos" data-en="← View all projects">← Ver todos os projetos</a>
-      <a href="mailto:silvabsamantha@gmail.com" class="btn btn-primary">silvabsamantha@gmail.com</a>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <p data-field="interface.footer.copyrightMain">© 2026 Samantha Barreto · Diadema, SP</p>
-  <p data-field="interface.footer.languages" data-pt="Inglês fluente · Espanhol intermediário" data-en="Fluent English · Intermediate Spanish">Inglês fluente · Espanhol intermediário</p>
-  <p><a href="cases/index.html" data-field="interface.footer.allProjectsLink" data-pt="Ver todos os projetos" data-en="View all projects">Ver todos os projetos</a></p>
 </footer>
 
-<script src="assets/theme.js"></script>
+<button type="button" class="v1-topo-volta" aria-label="Voltar ao início da página" data-label-pt="Voltar ao início da página" data-label-en="Back to top of page">
+  <svg viewBox="0 0 56 56" width="56" height="56" fill="none" aria-hidden="true">
+    <circle class="anel-fundo" cx="28" cy="28" r="24" stroke-width="2"/>
+    <circle class="anel" cx="28" cy="28" r="24" stroke="#E07A2E" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="150.8" stroke-dashoffset="150.8" transform="rotate(-90 28 28)"/>
+    <g transform="translate(13 13) rotate(-90 15 15) scale(0.94)" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17c6-1 14-1 21-1M20 10l7 6-7 6"/></g>
+    <g transform="translate(34.5 9) scale(0.36)" stroke="#C2412D" stroke-width="2.4" stroke-linejoin="round"><path d="M16 3l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/></g>
+  </svg>
+</button>
+<script src="assets/v1-nav.js"></script>
+<script src="assets/v1-home.js"></script>
 <script src="assets/shared.js"></script>
-<script src="assets/menu.js"></script>
-<script>
-  // Nav dark based on intro section
-  const introEl = document.querySelector('.sobre-intro');
-  const navEl = document.getElementById('main-nav');
-  if (introEl && navEl) {
-    const navObs = new IntersectionObserver(([entry]) => {
-      navEl.classList.toggle('nav-on-dark', entry.isIntersecting);
-    }, { threshold: 0.1 });
-    navObs.observe(introEl);
-  }
-</script>
 </body>
 </html>
