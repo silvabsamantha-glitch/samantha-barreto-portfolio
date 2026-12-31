@@ -169,6 +169,10 @@ Cartões mostram título e 1 número; descrições e tags ficam para as páginas
   páginas voltam ao fluxo normal (a V0 fixava todo `<nav>`). `menu.js` não é mais carregado nas páginas V1.
 - Bloco `<style>` "V1: ajustes de contraste AAA" no `<head>` de alguns cases, do acervo e de Notas: cores
   fixas da V0 escurecidas até 7:1, geradas por checagem automática. Mantém a variação de cor de cada tom.
+- Decap (`admin/config.yml`), campos novos na Home: **Cartas de tarô** (`index.tarot`, 3 itens) e
+  **Freelas** (`index.freelas`: rótulo, título, abertura e 4 cartões). No menu: `interface.nav.freelas`.
+  As métricas dos cards 06 e 10 usam o campo Métricas que os cases já tinham. Sem esses campos no
+  `config.yml`, o Decap apagaria o conteúdo ao salvar a Home: não remover.
 - `estilo-v1.html`: página interna de validação da base visual. **Sai antes do merge na `main`.**
 
 

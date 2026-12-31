@@ -85,6 +85,26 @@
       "cvEn": "assets/cv-samantha-barreto-en.pdf"
     }
   },
+  "tarot": [
+    {
+      "texto": {
+        "pt": "Tenho um mapa de lugares que ainda quero conhecer. Viajar o mundo é o sonho que mais me move, logo depois de escrever.",
+        "en": "I keep a map of places I still want to see. Traveling the world is the dream that moves me most, right after writing."
+      }
+    },
+    {
+      "texto": {
+        "pt": "Sou fascinada por true crime e psicologia. Quero sempre entender o porquê por trás das escolhas das pessoas. No trabalho, isso tem outro nome: pesquisa.",
+        "en": "I'm fascinated by true crime and psychology. I always want to understand the why behind people's choices. At work, that has another name: research."
+      }
+    },
+    {
+      "texto": {
+        "pt": "Divido a casa com seis gatos: Anubis, Tueris, Milly, Nemo, Dory e Goose. Cada um tem uma personalidade, e eu juro que todos têm tom de voz.",
+        "en": "I share my home with six cats: Anubis, Tueris, Milly, Nemo, Dory and Goose. Each one has a personality, and I swear they all have a tone of voice."
+      }
+    }
+  ],
   "freelas": {
     "eyebrow": {
       "pt": "Freelas",

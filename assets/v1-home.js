@@ -20,13 +20,16 @@
   }
 
   /* ── Cartas de tarô ─────────────────────────────────────────── */
+  // O texto da curiosidade vem do verso da carta (campo index.tarot.N.texto do Decap).
   function rotularCarta(b) {
     var l = idioma();
     var nome = b.getAttribute('data-carta-' + l);
     var virada = b.getAttribute('aria-pressed') === 'true';
+    var verso = b.querySelector('.verso .texto');
+    var texto = verso ? (verso.getAttribute('data-' + l) || verso.textContent) : '';
     var rotulo = l === 'en'
-      ? 'Card ' + nome + (virada ? ': ' + b.getAttribute('data-texto-en') : ', flip to read the fun fact')
-      : 'Carta ' + nome + (virada ? ': ' + b.getAttribute('data-texto-pt') : ', virar para ler a curiosidade');
+      ? 'Card ' + nome + (virada ? ': ' + texto : ', flip to read the fun fact')
+      : 'Carta ' + nome + (virada ? ': ' + texto : ', virar para ler a curiosidade');
     b.setAttribute('aria-label', rotulo);
   }
   function iniciarTarot() {
