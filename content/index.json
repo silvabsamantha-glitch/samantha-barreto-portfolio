@@ -1,40 +1,82 @@
 {
   "currentCompany": "Avenue Securities",
   "hero": {
-    "greet": { "pt": "Content Designer na {{company}}", "en": "Content Designer at {{company}}" },
+    "greet": {
+      "pt": "Content Designer na {{company}}",
+      "en": "Content Designer at {{company}}"
+    },
     "roles": [
-      { "pt": "Content Designer", "en": "Content Designer" },
-      { "pt": "Designer Conversacional", "en": "Conversational Designer" },
-      { "pt": "Conversational AI Designer", "en": "Conversational AI Designer" },
-      { "pt": "IA Generativa · Fintech · 6+ anos", "en": "Generative AI · Fintech · 6+ years" }
+      {
+        "pt": "Content Designer",
+        "en": "Content Designer"
+      },
+      {
+        "pt": "Designer Conversacional",
+        "en": "Conversational Designer"
+      },
+      {
+        "pt": "Conversational AI Designer",
+        "en": "Conversational AI Designer"
+      },
+      {
+        "pt": "IA Generativa · Fintech · 6+ anos",
+        "en": "Generative AI · Fintech · 6+ years"
+      }
     ]
   },
   "timeline": [
     {
-      "period": { "pt": "presente", "en": "present" },
+      "period": {
+        "pt": "presente",
+        "en": "present"
+      },
       "company": "{{company}}",
-      "desc": { "pt": "IA generativa, governança de conteúdo e voz de marca.", "en": "Generative AI, content governance and brand voice." }
+      "desc": {
+        "pt": "IA generativa, governança de conteúdo e voz de marca.",
+        "en": "Generative AI, content governance and brand voice."
+      }
     },
     {
       "period": "2023 – 2025",
       "company": "Stone & Co",
-      "desc": { "pt": "Design conversacional orientado a resultados e métricas.", "en": "Conversational design driven by outcomes and metrics." }
+      "desc": {
+        "pt": "Design conversacional orientado a resultados e métricas.",
+        "en": "Conversational design driven by outcomes and metrics."
+      }
     },
     {
       "period": "2019 – 2023",
-      "company": { "pt": "Banco Itaú (via IBM e Cognizant)", "en": "Itaú Bank (via IBM and Cognizant)" },
-      "desc": { "pt": "UX Writing, chatbots e assistentes virtuais em escala.", "en": "UX Writing, chatbots and virtual assistants at scale." }
+      "company": {
+        "pt": "Banco Itaú (via IBM e Cognizant)",
+        "en": "Itaú Bank (via IBM and Cognizant)"
+      },
+      "desc": {
+        "pt": "UX Writing, chatbots e assistentes virtuais em escala.",
+        "en": "UX Writing, chatbots and virtual assistants at scale."
+      }
     },
     {
       "period": "2017 – 2019",
       "company": "Cognizant",
-      "desc": { "pt": "Conteúdo digital e revisão de conteúdo para plataformas globais.", "en": "Digital content and content review for global platforms." }
+      "desc": {
+        "pt": "Conteúdo digital e revisão de conteúdo para plataformas globais.",
+        "en": "Digital content and content review for global platforms."
+      }
     }
   ],
   "contact": {
-    "availability": { "pt": "Atualmente na {{company}}", "en": "Currently at {{company}}" },
-    "title": { "pt": "Vamos construir algo <em>juntos</em>?", "en": "Let's build something <em>together</em>?" },
-    "sub": { "pt": "Atualmente na {{company}}. Aberta a freelas e conversas sobre Content Design, Design Conversacional e IA Generativa, no Brasil ou internacionalmente.", "en": "Currently at {{company}}. Open to freelance work and conversations about Content Design, Conversational Design, and Generative AI, in Brazil or internationally." },
+    "availability": {
+      "pt": "Atualmente na {{company}}",
+      "en": "Currently at {{company}}"
+    },
+    "title": {
+      "pt": "Vamos construir algo <em>juntos</em>?",
+      "en": "Let's build something <em>together</em>?"
+    },
+    "sub": {
+      "pt": "Atualmente na {{company}}. Aberta a freelas e conversas sobre Content Design, Design Conversacional e IA Generativa, no Brasil ou internacionalmente.",
+      "en": "Currently at {{company}}. Open to freelance work and conversations about Content Design, Conversational Design, and Generative AI, in Brazil or internationally."
+    },
     "links": {
       "email": "silvabsamantha@gmail.com",
       "linkedin": "https://www.linkedin.com/in/samanthabarretoux/",
@@ -42,5 +84,213 @@
       "cvPt": "assets/cv-samantha-barreto-pt.pdf",
       "cvEn": "assets/cv-samantha-barreto-en.pdf"
     }
+  },
+  "freelas": {
+    "eyebrow": {
+      "pt": "Freelas",
+      "en": "Freelance"
+    },
+    "title": {
+      "pt": "Quando o conteúdo foi além e virou marca.",
+      "en": "When content went further and became a brand."
+    },
+    "intro": {
+      "pt": "A Aurevo nasceu do meu trabalho com conteúdo. Hoje ajuda outros negócios a se comunicarem melhor e a construírem a própria estratégia de comunicação.",
+      "en": "Aurevo grew out of my content work. Today it helps other businesses communicate better and build their own communication strategy."
+    },
+    "items": [
+      {
+        "type": {
+          "pt": "Conteúdo B2B · Blog, redes e e-mail",
+          "en": "B2B content · Blog, social and email"
+        },
+        "client": {
+          "pt": "Empresa de brindes e kits corporativos",
+          "en": "Corporate gifts and kits company"
+        },
+        "period": {
+          "pt": "out/2026 a jan/2027",
+          "en": "Oct 2026 to Jan 2027"
+        },
+        "title": {
+          "pt": "Conteúdo para quem compra brinde corporativo",
+          "en": "Content for people who buy corporate gifts"
+        },
+        "desc": {
+          "pt": "O desafio era falar de brinde sem virar catálogo. Cada post parte da dúvida de um público, RH, Marketing ou Compras, e só depois mostra o que a empresa faz.",
+          "en": "The challenge was talking about gifts without turning into a catalog. Every post starts from a real question from HR, Marketing or Procurement, and only then shows what the company does."
+        },
+        "numbers": [
+          {
+            "value": {
+              "pt": "33",
+              "en": "33"
+            },
+            "label": {
+              "pt": "carrosséis",
+              "en": "carousels"
+            }
+          },
+          {
+            "value": {
+              "pt": "11",
+              "en": "11"
+            },
+            "label": {
+              "pt": "artigos de blog",
+              "en": "blog articles"
+            }
+          }
+        ],
+        "status": {
+          "pt": "Em produção",
+          "en": "In production"
+        }
+      },
+      {
+        "type": {
+          "pt": "Marca e Instagram do zero",
+          "en": "Brand and Instagram from scratch"
+        },
+        "client": {
+          "pt": "Enfermeira obstetra",
+          "en": "Obstetric nurse"
+        },
+        "period": {
+          "pt": "2026",
+          "en": "2026"
+        },
+        "title": {
+          "pt": "Cuidar de quem cuida",
+          "en": "Caring for those who care"
+        },
+        "desc": {
+          "pt": "Como convidar uma mulher a se cuidar sem dizer que há algo errado com ela? Estratégia, voz, textos, roteiros e identidade visual para falar de estrias sem culpa e sem prometer resultado.",
+          "en": "How do you invite a woman to take care of herself without implying something is wrong with her? Strategy, voice, copy, scripts and visual identity to talk about stretch marks without guilt and without promising results."
+        },
+        "numbers": [
+          {
+            "value": {
+              "pt": "9",
+              "en": "9"
+            },
+            "label": {
+              "pt": "publicações",
+              "en": "posts"
+            }
+          },
+          {
+            "value": {
+              "pt": "2",
+              "en": "2"
+            },
+            "label": {
+              "pt": "roteiros de Reels",
+              "en": "Reels scripts"
+            }
+          }
+        ],
+        "status": {
+          "pt": "Lançamento em janeiro",
+          "en": "Launching in January"
+        }
+      },
+      {
+        "type": {
+          "pt": "Estratégia e redação para Instagram",
+          "en": "Instagram strategy and copywriting"
+        },
+        "client": {
+          "pt": "Espaço de terapias integrativas",
+          "en": "Integrative therapy practice"
+        },
+        "period": {
+          "pt": "dez/2026",
+          "en": "Dec 2026"
+        },
+        "title": {
+          "pt": "Um caminho claro do post ao agendamento",
+          "en": "A clear path from post to booking"
+        },
+        "desc": {
+          "pt": "Um perfil parado desde 2024, com serviços demais em destaque. Tarô, radiestesia e produtos viraram uma jornada de cuidado, com bio, guia de voz e roteiro de WhatsApp.",
+          "en": "A profile inactive since 2024, with too many services competing for attention. Tarot, radiesthesia and products became one care journey, with a new bio, a voice guide and a WhatsApp script."
+        },
+        "numbers": [
+          {
+            "value": {
+              "pt": "12",
+              "en": "12"
+            },
+            "label": {
+              "pt": "temas de posts",
+              "en": "post topics"
+            }
+          },
+          {
+            "value": {
+              "pt": "5",
+              "en": "5"
+            },
+            "label": {
+              "pt": "pilares de conteúdo",
+              "en": "content pillars"
+            }
+          }
+        ],
+        "status": {
+          "pt": "Estratégia entregue",
+          "en": "Strategy delivered"
+        }
+      },
+      {
+        "type": {
+          "pt": "Gestão de Instagram",
+          "en": "Instagram management"
+        },
+        "client": {
+          "pt": "Confeitaria artesanal",
+          "en": "Artisan bakery"
+        },
+        "period": {
+          "pt": "nov a dez/2026",
+          "en": "Nov to Dec 2026"
+        },
+        "title": {
+          "pt": "Produto lindo, mas difícil de encomendar",
+          "en": "Beautiful product, hard to order"
+        },
+        "desc": {
+          "pt": "O perfil funcionava como álbum de fotos. Em cinco semanas: diagnóstico, cardápio de Natal publicado, perfil reorganizado e um plano para 2027.",
+          "en": "The profile worked like a photo album. In five weeks: an audit, a published Christmas menu, a reorganized profile and a plan for 2027."
+        },
+        "numbers": [
+          {
+            "value": {
+              "pt": "8",
+              "en": "8"
+            },
+            "label": {
+              "pt": "telas de cardápio",
+              "en": "menu slides"
+            }
+          },
+          {
+            "value": {
+              "pt": "36",
+              "en": "36"
+            },
+            "label": {
+              "pt": "posts planejados",
+              "en": "planned posts"
+            }
+          }
+        ],
+        "status": {
+          "pt": "Gestão em andamento",
+          "en": "Ongoing management"
+        }
+      }
+    ]
   }
 }

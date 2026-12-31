@@ -106,8 +106,7 @@ html.v1 body {
 :where(html.v1) img { display: block; max-width: 100%; }
 
 /* Títulos */
-.v1-titulo,
-html.v1 h2.v1-titulo {
+.v1-titulo {
   margin: 0;
   font-family: var(--fonte-titulo);
   font-weight: 400;
@@ -170,6 +169,7 @@ html.v1 h2.v1-titulo {
 /* ── Botões ──────────────────────────────────────────────────── */
 .v1-botao,
 .v1-botao-contorno {
+  box-sizing: border-box;
   display: inline-flex;
   align-items: center;
   justify-content: center;

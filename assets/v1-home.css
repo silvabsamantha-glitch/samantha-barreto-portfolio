@@ -373,3 +373,68 @@ html.light-mode .v1-principios .n { color: var(--acento); } /* --linha não serv
   .v1-home > #notas,
   .v1-so-completo { display: none; }
 }
+
+/* ── Cases ───────────────────────────────────────────────────── */
+.v1-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+  gap: 44px 36px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.v1-card { padding: 30px 30px 26px; }
+.v1-card .tipo,
+.v1-freela .tipo { margin: 0; font-style: italic; }
+.v1-card .empresa,
+.v1-freela .empresa { margin: 2px 0 14px; font-size: 16px; }
+.v1-card h3,
+.v1-freela h3 { margin: 0 0 12px; font-weight: 420; font-variation-settings: 'SOFT' 100, 'WONK' 1; line-height: 1.2; }
+.v1-card h3 { font-size: 26px; }
+.v1-freela h3 { font-size: 24px; line-height: 1.22; }
+.v1-card h3 a { text-decoration: none; }
+.v1-card h3 a:hover { text-decoration: underline; text-underline-offset: 5px; }
+/* O card inteiro é clicável pelo link do título, sem aninhar links */
+.v1-card h3 a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+.v1-card .desc { margin: 0 0 20px; font-size: 18px; }
+.v1-metricas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--sec-papel);
+}
+.v1-metricas p { margin: 0; display: flex; flex-direction: column; }
+.v1-metricas .valor { font-size: 36px; line-height: 1.1; color: var(--acento-papel); }
+.v1-freela .v1-metricas .valor { font-size: 30px; }
+.v1-metricas .rotulo { font-size: 16px; color: var(--sec-papel); }
+.v1-card .tags { margin: 14px 0 0; font-size: 16px; }
+
+/* ── Freelas ─────────────────────────────────────────────────── */
+.v1-freelas-intro { margin: -24px 0 44px; max-width: 46ch; color: var(--sec); }
+.v1-freelas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.v1-freela { display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 14px 30px rgba(5, 8, 18, 0.32); }
+.v1-freela .faixa { display: flex; height: 8px; }
+.v1-freela .faixa span { flex: 1; }
+.v1-freela .corpo { display: flex; flex-direction: column; flex: 1; padding: 24px 26px; }
+.v1-freela .desc { margin: 0 0 18px; font-size: 17px; }
+.v1-freela .v1-metricas { gap: 8px 28px; margin-top: auto; padding-top: 14px; }
+.v1-freela .status {
+  align-self: flex-start;
+  margin: 16px 0 0;
+  padding: 4px 14px;
+  border: 1.5px solid var(--ink-papel);
+  border-radius: var(--pilula);
+  font-size: 15px;
+}
+
+@media (max-width: 599px) {
+  .v1-metricas > p:nth-child(n+2) { display: none; }
+}

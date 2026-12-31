@@ -3,7 +3,7 @@
   "card": {
     "eyebrow": {
       "pt": "Case 06 · IA Generativa",
-      "en": "Case 06 · IA Generativa"
+      "en": "Case 06 · Generative AI"
     },
     "company": {
       "pt": "grande empresa financeira de investimentos nos estados unidos · 2026",
@@ -14,13 +14,13 @@
       "en": "One voice, multiple channels"
     },
     "desc": {
-      "pt": "Copiloto com IA para garantir consistência de voz em todos os canais, adaptado por segmento e momento de jornada.",
-      "en": "AI copilot to ensure voice consistency across all channels, adapted by segment and journey moment."
+      "pt": "De um teste de fim de semana a duas skills liberadas para o time de Design: uma régua única, dentro do Claude, para criar e revisar tudo o que a empresa escreve.",
+      "en": "From a weekend experiment to two skills released to the Design team: a single standard, inside Claude, for creating and reviewing everything the company writes."
     },
     "tags": [
       {
-        "pt": "Em piloto",
-        "en": "In pilot"
+        "pt": "Tom de Voz",
+        "en": "Tone of Voice"
       },
       {
         "pt": "Gen AI",
@@ -30,7 +30,29 @@
     "resultChip": {
       "pt": " ",
       "en": " "
-    }
+    },
+    "metrics": [
+      {
+        "value": {
+          "pt": "2 skills",
+          "en": "2 skills"
+        },
+        "label": {
+          "pt": "criação e revisão",
+          "en": "creation and review"
+        }
+      },
+      {
+        "value": {
+          "pt": "6 meses",
+          "en": "6 months"
+        },
+        "label": {
+          "pt": "do protótipo ao lançamento",
+          "en": "from prototype to launch"
+        }
+      }
+    ]
   },
   "page": {
     "pill": {
